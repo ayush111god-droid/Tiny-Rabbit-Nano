@@ -11,7 +11,7 @@
 ## Track 2: Tier-1 On-Chip Neural Engine (ESP32-CAM 4 MB PSRAM)
 - [x] M06: Binary Model Format (TRM1) & Streaming SD-to-PSRAM Weight Loader
 - [x] M07: Zero-Malloc Byte-Level BPE Tokenizer (UTF-8 / Hinglish safe)
-- [ ] M08: Quantized Math Kernels (RMSNorm, RoPE, SwiGLU, INT8/Q4/1.58-bit)
+- [x] M08: Quantized Math Kernels (RMSNorm, RoPE, SwiGLU, INT8/Q4/1.58-bit)
 - [ ] M09: Multi-Head / GQA Attention & Fixed-Ring KV-Cache
 - [ ] M10: Complete Transformer Forward Pass & Sampler (temp, top-p, rep-penalty)
 - [ ] M11: Gear-3 Integration in tr_engine.hpp + Real Trained Micro-Model Smoke Test

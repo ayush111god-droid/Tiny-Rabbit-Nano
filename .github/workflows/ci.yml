@@ -41,3 +41,5 @@ jobs:
           ./build/test_m06_model_format
           g++ $FLAGS tests/test_m07_tokenizer.cpp -o build/test_m07_tokenizer
           ./build/test_m07_tokenizer
+          g++ $FLAGS tests/test_m08_kernels.cpp -o build/test_m08_kernels
+          ./build/test_m08_kernels
