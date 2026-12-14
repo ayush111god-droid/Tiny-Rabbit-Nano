@@ -28,3 +28,6 @@ jobs:
           ./build/test_slice2b_vault
           python3 tools/sd_setup.py build/tr_e2e_test
           ./build/test_engine_e2e
+          g++ $FLAGS tests/test_slice3_webui.cpp -o build/test_slice3_webui
+          python3 tools/sd_setup.py build/tr_m3_test
+          ./build/test_slice3_webui
