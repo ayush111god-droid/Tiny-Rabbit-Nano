@@ -39,3 +39,5 @@ jobs:
           python3 tests/test_slice5_gluttony.py
           g++ $FLAGS tests/test_m06_model_format.cpp -o build/test_m06_model_format
           ./build/test_m06_model_format
+          g++ $FLAGS tests/test_m07_tokenizer.cpp -o build/test_m07_tokenizer
+          ./build/test_m07_tokenizer
