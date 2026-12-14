@@ -1,0 +1,30 @@
+name: Tiny Rabbit Nano CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile and run all C++17 unit & E2E suites
+        run: |
+          mkdir -p build
+          FLAGS="-std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Iinclude"
+          g++ $FLAGS tests/test_slice1a.cpp -o build/test_slice1a
+          g++ $FLAGS tests/test_slice1b.cpp -o build/test_slice1b
+          g++ $FLAGS tests/test_slice2a_lz4.cpp -o build/test_slice2a_lz4
+          g++ $FLAGS tests/test_slice2b_vault.cpp -o build/test_slice2b_vault
+          g++ $FLAGS tests/test_engine_e2e.cpp -o build/test_engine_e2e
+          g++ $FLAGS sim/main_sim.cpp -o build/tiny_rabbit_sim
+          ./build/test_slice1a
+          ./build/test_slice1b
+          ./build/test_slice2a_lz4
+          python3 tools/sd_setup.py build/tr_vault_test
+          ./build/test_slice2b_vault
+          python3 tools/sd_setup.py build/tr_e2e_test
+          ./build/test_engine_e2e
