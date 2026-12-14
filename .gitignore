@@ -1,0 +1,12 @@
+build/
+*.o
+*.out
+tiny_rabbit_sim
+test_runner
+.pio/
+__pycache__/
+*.pyc
+sim_sd/
+*.gguf
+*.safetensors
+*.bin
