@@ -37,3 +37,5 @@ jobs:
           python3 tools/sd_setup.py build/tr_m4b_test
           ./build/test_slice4b_router
           python3 tests/test_slice5_gluttony.py
+          g++ $FLAGS tests/test_m06_model_format.cpp -o build/test_m06_model_format
+          ./build/test_m06_model_format
