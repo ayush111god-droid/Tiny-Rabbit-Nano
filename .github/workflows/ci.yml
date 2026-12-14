@@ -31,3 +31,5 @@ jobs:
           g++ $FLAGS tests/test_slice3_webui.cpp -o build/test_slice3_webui
           python3 tools/sd_setup.py build/tr_m3_test
           ./build/test_slice3_webui
+          g++ $FLAGS tests/test_slice4a_bus.cpp -o build/test_slice4a_bus
+          ./build/test_slice4a_bus
