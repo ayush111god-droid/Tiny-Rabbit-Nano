@@ -36,3 +36,4 @@ jobs:
           g++ $FLAGS tests/test_slice4b_router.cpp -o build/test_slice4b_router
           python3 tools/sd_setup.py build/tr_m4b_test
           ./build/test_slice4b_router
+          python3 tests/test_slice5_gluttony.py
