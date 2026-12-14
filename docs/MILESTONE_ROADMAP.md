@@ -12,7 +12,7 @@
 - [x] M06: Binary Model Format (TRM1) & Streaming SD-to-PSRAM Weight Loader
 - [x] M07: Zero-Malloc Byte-Level BPE Tokenizer (UTF-8 / Hinglish safe)
 - [x] M08: Quantized Math Kernels (RMSNorm, RoPE, SwiGLU, INT8/Q4/1.58-bit)
-- [ ] M09: Multi-Head / GQA Attention & Fixed-Ring KV-Cache
+- [x] M09: Multi-Head / GQA Attention & Fixed-Ring KV-Cache
 - [ ] M10: Complete Transformer Forward Pass & Sampler (temp, top-p, rep-penalty)
 - [ ] M11: Gear-3 Integration in tr_engine.hpp + Real Trained Micro-Model Smoke Test
 
