@@ -49,3 +49,5 @@ jobs:
           python3 tests/test_m10a_domains.py
           g++ $FLAGS tests/test_p004_d02a.cpp -o build/test_p004_d02a
           ./build/test_p004_d02a
+          g++ $FLAGS tests/test_p005_d02b.cpp -o build/test_p005_d02b
+          ./build/test_p005_d02b
