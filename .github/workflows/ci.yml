@@ -45,3 +45,4 @@ jobs:
           ./build/test_m08_kernels
           g++ $FLAGS tests/test_m09_attention.cpp -o build/test_m09_attention
           ./build/test_m09_attention
+          python3 tests/test_m10a_matrix.py
