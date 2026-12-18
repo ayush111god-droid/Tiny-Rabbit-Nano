@@ -72,3 +72,4 @@ jobs:
       - run: clang++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -I. tests/test_p018_d06c.cpp -o build/test_p018_d06c && ./build/test_p018_d06c
       - run: clang++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/07_memory_bandwidth/parts tests/test_p019_d07a.cpp -o build/test_p019_d07a && ./build/test_p019_d07a
       - run: clang++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/07_memory_bandwidth/parts tests/test_p020_d07b.cpp -o build/test_p020_d07b && ./build/test_p020_d07b
+      - run: clang++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/07_memory_bandwidth/parts tests/test_p021_d07c.cpp -o build/test_p021_d07c && ./build/test_p021_d07c
