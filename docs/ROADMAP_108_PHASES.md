@@ -15,7 +15,7 @@ Seeded foundation: M00-M09 + M10A (30x60 hybrid scaffold) complete.
 - [x] Phase 009 (D03-C): Token Generation — Parts 41-60: Optimization, Adversarial Tests & Benchmarks
 - [x] Phase 010 (D04-A): Speculative Decoding — Parts 01-20: Core Structures & Primitives
 - [x] Phase 011 (D04-B): Speculative Decoding — Parts 21-40: Deep Algorithms & Ancient Formalisms
-- [ ] Phase 012 (D04-C): Speculative Decoding — Parts 41-60: Optimization, Adversarial Tests & Benchmarks
+- [x] Phase 012 (D04-C): Speculative Decoding — Parts 41-60: Optimization, Adversarial Tests & Benchmarks
 - [ ] Phase 013 (D05-A): Quantization — Parts 01-20: Core Structures & Primitives
 - [ ] Phase 014 (D05-B): Quantization — Parts 21-40: Deep Algorithms & Ancient Formalisms
 - [ ] Phase 015 (D05-C): Quantization — Parts 41-60: Optimization, Adversarial Tests & Benchmarks
