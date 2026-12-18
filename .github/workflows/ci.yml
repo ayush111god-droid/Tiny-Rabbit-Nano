@@ -76,3 +76,4 @@ jobs:
       - run: clang++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/08_cpu_optimization/parts tests/test_p022_d08a.cpp -o build/test_p022_d08a && ./build/test_p022_d08a
       - run: clang++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/08_cpu_optimization/parts tests/test_p024_d08c.cpp -o build/test_p024_d08c && ./build/test_p024_d08c
       - run: clang++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/09_gpu_npu_optimization/parts tests/test_p025_d09a.cpp -o build/test_p025_d09a && ./build/test_p025_d09a
+      - run: clang++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/09_gpu_npu_optimization/parts tests/test_p026_d09b.cpp -o build/test_p026_d09b && ./build/test_p026_d09b
