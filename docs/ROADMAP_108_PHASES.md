@@ -20,7 +20,7 @@ Seeded foundation: M00-M09 + M10A (30x60 hybrid scaffold) complete.
 - [x] Phase 014 (D05-B): Quantization — Parts 21-40: Deep Algorithms & Ancient Formalisms
 - [x] Phase 015 (D05-C): Quantization — Parts 41-60: Optimization, Adversarial Tests & Benchmarks
 - [x] Phase 016 (D06-A): KV-Cache — Parts 01-20: Core Structures & Primitives
-- [ ] Phase 017 (D06-B): KV-Cache — Parts 21-40: Deep Algorithms & Ancient Formalisms
+- [x] Phase 017 (D06-B): KV-Cache — Parts 21-40: Deep Algorithms & Ancient Formalisms
 - [ ] Phase 018 (D06-C): KV-Cache — Parts 41-60: Optimization, Adversarial Tests & Benchmarks
 - [ ] Phase 019 (D07-A): Memory Bandwidth — Parts 01-20: Core Structures & Primitives
 - [ ] Phase 020 (D07-B): Memory Bandwidth — Parts 21-40: Deep Algorithms & Ancient Formalisms
