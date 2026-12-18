@@ -57,3 +57,5 @@ jobs:
           ./build/test_p007_d03a
           g++ $FLAGS tests/test_p008_d03b.cpp -o build/test_p008_d03b
           ./build/test_p008_d03b
+          g++ $FLAGS tests/test_p009_d03c.cpp -o build/test_p009_d03c
+          ./build/test_p009_d03c
