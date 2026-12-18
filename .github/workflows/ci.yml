@@ -64,3 +64,4 @@ jobs:
           g++ $FLAGS tests/test_p011_d04b.cpp -o build/test_p011_d04b
           ./build/test_p011_d04b
       - run: clang++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -I. tests/test_p012_d04c.cpp -o build/test_p012_d04c && ./build/test_p012_d04c
+      - run: clang++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -I. tests/test_p013_d05a.cpp -o build/test_p013_d05a && ./build/test_p013_d05a
