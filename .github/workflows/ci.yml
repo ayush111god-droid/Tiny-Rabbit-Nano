@@ -47,3 +47,5 @@ jobs:
           ./build/test_m09_attention
           python3 tests/test_m10a_matrix.py
           python3 tests/test_m10a_domains.py
+          g++ $FLAGS tests/test_p004_d02a.cpp -o build/test_p004_d02a
+          ./build/test_p004_d02a
