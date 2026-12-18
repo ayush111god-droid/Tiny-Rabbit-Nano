@@ -726,5 +726,7 @@
       "evidence": ""
     }
   ],
-  "evolved_parts": []
+  "evolved_parts": [],
+  "verified_count": 0,
+  "status": "in_progress"
 }
