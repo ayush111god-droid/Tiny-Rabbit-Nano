@@ -1,0 +1,117 @@
+# Tiny Rabbit : Nano — Complete 108-Phase Master Roadmap
+
+Seeded foundation: M00-M09 + M10A (30x60 hybrid scaffold) complete.
+
+## Phases 001-090: 30 Domains x 3 Sub-Phases (1,800 Base Parts)
+
+- [ ] Phase 001 (D01-A): Core Architecture — Parts 01-20: Core Structures & Primitives
+- [ ] Phase 002 (D01-B): Core Architecture — Parts 21-40: Deep Algorithms & Ancient Formalisms
+- [ ] Phase 003 (D01-C): Core Architecture — Parts 41-60: Optimization, Adversarial Tests & Benchmarks
+- [ ] Phase 004 (D02-A): Inference Engine — Parts 01-20: Core Structures & Primitives
+- [ ] Phase 005 (D02-B): Inference Engine — Parts 21-40: Deep Algorithms & Ancient Formalisms
+- [ ] Phase 006 (D02-C): Inference Engine — Parts 41-60: Optimization, Adversarial Tests & Benchmarks
+- [ ] Phase 007 (D03-A): Token Generation — Parts 01-20: Core Structures & Primitives
+- [ ] Phase 008 (D03-B): Token Generation — Parts 21-40: Deep Algorithms & Ancient Formalisms
+- [ ] Phase 009 (D03-C): Token Generation — Parts 41-60: Optimization, Adversarial Tests & Benchmarks
+- [ ] Phase 010 (D04-A): Speculative Decoding — Parts 01-20: Core Structures & Primitives
+- [ ] Phase 011 (D04-B): Speculative Decoding — Parts 21-40: Deep Algorithms & Ancient Formalisms
+- [ ] Phase 012 (D04-C): Speculative Decoding — Parts 41-60: Optimization, Adversarial Tests & Benchmarks
+- [ ] Phase 013 (D05-A): Quantization — Parts 01-20: Core Structures & Primitives
+- [ ] Phase 014 (D05-B): Quantization — Parts 21-40: Deep Algorithms & Ancient Formalisms
+- [ ] Phase 015 (D05-C): Quantization — Parts 41-60: Optimization, Adversarial Tests & Benchmarks
+- [ ] Phase 016 (D06-A): KV-Cache — Parts 01-20: Core Structures & Primitives
+- [ ] Phase 017 (D06-B): KV-Cache — Parts 21-40: Deep Algorithms & Ancient Formalisms
+- [ ] Phase 018 (D06-C): KV-Cache — Parts 41-60: Optimization, Adversarial Tests & Benchmarks
+- [ ] Phase 019 (D07-A): Memory Bandwidth — Parts 01-20: Core Structures & Primitives
+- [ ] Phase 020 (D07-B): Memory Bandwidth — Parts 21-40: Deep Algorithms & Ancient Formalisms
+- [ ] Phase 021 (D07-C): Memory Bandwidth — Parts 41-60: Optimization, Adversarial Tests & Benchmarks
+- [ ] Phase 022 (D08-A): CPU Optimization — Parts 01-20: Core Structures & Primitives
+- [ ] Phase 023 (D08-B): CPU Optimization — Parts 21-40: Deep Algorithms & Ancient Formalisms
+- [ ] Phase 024 (D08-C): CPU Optimization — Parts 41-60: Optimization, Adversarial Tests & Benchmarks
+- [ ] Phase 025 (D09-A): GPU/NPU Optimization — Parts 01-20: Core Structures & Primitives
+- [ ] Phase 026 (D09-B): GPU/NPU Optimization — Parts 21-40: Deep Algorithms & Ancient Formalisms
+- [ ] Phase 027 (D09-C): GPU/NPU Optimization — Parts 41-60: Optimization, Adversarial Tests & Benchmarks
+- [ ] Phase 028 (D10-A): Android/Termux Optimization — Parts 01-20: Core Structures & Primitives
+- [ ] Phase 029 (D10-B): Android/Termux Optimization — Parts 21-40: Deep Algorithms & Ancient Formalisms
+- [ ] Phase 030 (D10-C): Android/Termux Optimization — Parts 41-60: Optimization, Adversarial Tests & Benchmarks
+- [ ] Phase 031 (D11-A): RAG — Parts 01-20: Core Structures & Primitives
+- [ ] Phase 032 (D11-B): RAG — Parts 21-40: Deep Algorithms & Ancient Formalisms
+- [ ] Phase 033 (D11-C): RAG — Parts 41-60: Optimization, Adversarial Tests & Benchmarks
+- [ ] Phase 034 (D12-A): CAG — Parts 01-20: Core Structures & Primitives
+- [ ] Phase 035 (D12-B): CAG — Parts 21-40: Deep Algorithms & Ancient Formalisms
+- [ ] Phase 036 (D12-C): CAG — Parts 41-60: Optimization, Adversarial Tests & Benchmarks
+- [ ] Phase 037 (D13-A): MAG / Personal Memory — Parts 01-20: Core Structures & Primitives
+- [ ] Phase 038 (D13-B): MAG / Personal Memory — Parts 21-40: Deep Algorithms & Ancient Formalisms
+- [ ] Phase 039 (D13-C): MAG / Personal Memory — Parts 41-60: Optimization, Adversarial Tests & Benchmarks
+- [ ] Phase 040 (D14-A): Episodic Memory — Parts 01-20: Core Structures & Primitives
+- [ ] Phase 041 (D14-B): Episodic Memory — Parts 21-40: Deep Algorithms & Ancient Formalisms
+- [ ] Phase 042 (D14-C): Episodic Memory — Parts 41-60: Optimization, Adversarial Tests & Benchmarks
+- [ ] Phase 043 (D15-A): Semantic Memory — Parts 01-20: Core Structures & Primitives
+- [ ] Phase 044 (D15-B): Semantic Memory — Parts 21-40: Deep Algorithms & Ancient Formalisms
+- [ ] Phase 045 (D15-C): Semantic Memory — Parts 41-60: Optimization, Adversarial Tests & Benchmarks
+- [ ] Phase 046 (D16-A): Procedural Memory — Parts 01-20: Core Structures & Primitives
+- [ ] Phase 047 (D16-B): Procedural Memory — Parts 21-40: Deep Algorithms & Ancient Formalisms
+- [ ] Phase 048 (D16-C): Procedural Memory — Parts 41-60: Optimization, Adversarial Tests & Benchmarks
+- [ ] Phase 049 (D17-A): Knowledge Graph — Parts 01-20: Core Structures & Primitives
+- [ ] Phase 050 (D17-B): Knowledge Graph — Parts 21-40: Deep Algorithms & Ancient Formalisms
+- [ ] Phase 051 (D17-C): Knowledge Graph — Parts 41-60: Optimization, Adversarial Tests & Benchmarks
+- [ ] Phase 052 (D18-A): Retrieval & Reranking — Parts 01-20: Core Structures & Primitives
+- [ ] Phase 053 (D18-B): Retrieval & Reranking — Parts 21-40: Deep Algorithms & Ancient Formalisms
+- [ ] Phase 054 (D18-C): Retrieval & Reranking — Parts 41-60: Optimization, Adversarial Tests & Benchmarks
+- [ ] Phase 055 (D19-A): Long-Context Management — Parts 01-20: Core Structures & Primitives
+- [ ] Phase 056 (D19-B): Long-Context Management — Parts 21-40: Deep Algorithms & Ancient Formalisms
+- [ ] Phase 057 (D19-C): Long-Context Management — Parts 41-60: Optimization, Adversarial Tests & Benchmarks
+- [ ] Phase 058 (D20-A): Reasoning — Parts 01-20: Core Structures & Primitives
+- [ ] Phase 059 (D20-B): Reasoning — Parts 21-40: Deep Algorithms & Ancient Formalisms
+- [ ] Phase 060 (D20-C): Reasoning — Parts 41-60: Optimization, Adversarial Tests & Benchmarks
+- [ ] Phase 061 (D21-A): Planning & Agents — Parts 01-20: Core Structures & Primitives
+- [ ] Phase 062 (D21-B): Planning & Agents — Parts 21-40: Deep Algorithms & Ancient Formalisms
+- [ ] Phase 063 (D21-C): Planning & Agents — Parts 41-60: Optimization, Adversarial Tests & Benchmarks
+- [ ] Phase 064 (D22-A): Tool Use — Parts 01-20: Core Structures & Primitives
+- [ ] Phase 065 (D22-B): Tool Use — Parts 21-40: Deep Algorithms & Ancient Formalisms
+- [ ] Phase 066 (D22-C): Tool Use — Parts 41-60: Optimization, Adversarial Tests & Benchmarks
+- [ ] Phase 067 (D23-A): Coding — Parts 01-20: Core Structures & Primitives
+- [ ] Phase 068 (D23-B): Coding — Parts 21-40: Deep Algorithms & Ancient Formalisms
+- [ ] Phase 069 (D23-C): Coding — Parts 41-60: Optimization, Adversarial Tests & Benchmarks
+- [ ] Phase 070 (D24-A): Mathematics — Parts 01-20: Core Structures & Primitives
+- [ ] Phase 071 (D24-B): Mathematics — Parts 21-40: Deep Algorithms & Ancient Formalisms
+- [ ] Phase 072 (D24-C): Mathematics — Parts 41-60: Optimization, Adversarial Tests & Benchmarks
+- [ ] Phase 073 (D25-A): Multimodal (UBRL + SHILPA) — Parts 01-20: Core Structures & Primitives
+- [ ] Phase 074 (D25-B): Multimodal (UBRL + SHILPA) — Parts 21-40: Deep Algorithms & Ancient Formalisms
+- [ ] Phase 075 (D25-C): Multimodal (UBRL + SHILPA) — Parts 41-60: Optimization, Adversarial Tests & Benchmarks
+- [ ] Phase 076 (D26-A): Learning & Distillation (GLUTTONY) — Parts 01-20: Core Structures & Primitives
+- [ ] Phase 077 (D26-B): Learning & Distillation (GLUTTONY) — Parts 21-40: Deep Algorithms & Ancient Formalisms
+- [ ] Phase 078 (D26-C): Learning & Distillation (GLUTTONY) — Parts 41-60: Optimization, Adversarial Tests & Benchmarks
+- [ ] Phase 079 (D27-A): Self-Evaluation (PRAMANA) — Parts 01-20: Core Structures & Primitives
+- [ ] Phase 080 (D27-B): Self-Evaluation (PRAMANA) — Parts 21-40: Deep Algorithms & Ancient Formalisms
+- [ ] Phase 081 (D27-C): Self-Evaluation (PRAMANA) — Parts 41-60: Optimization, Adversarial Tests & Benchmarks
+- [ ] Phase 082 (D28-A): Reliability & Safety (VAJRA) — Parts 01-20: Core Structures & Primitives
+- [ ] Phase 083 (D28-B): Reliability & Safety (VAJRA) — Parts 21-40: Deep Algorithms & Ancient Formalisms
+- [ ] Phase 084 (D28-C): Reliability & Safety (VAJRA) — Parts 41-60: Optimization, Adversarial Tests & Benchmarks
+- [ ] Phase 085 (D29-A): Observability & Benchmarking — Parts 01-20: Core Structures & Primitives
+- [ ] Phase 086 (D29-B): Observability & Benchmarking — Parts 21-40: Deep Algorithms & Ancient Formalisms
+- [ ] Phase 087 (D29-C): Observability & Benchmarking — Parts 41-60: Optimization, Adversarial Tests & Benchmarks
+- [ ] Phase 088 (D30-A): Self-Improvement & Governance — Parts 01-20: Core Structures & Primitives
+- [ ] Phase 089 (D30-B): Self-Improvement & Governance — Parts 21-40: Deep Algorithms & Ancient Formalisms
+- [ ] Phase 090 (D30-C): Self-Improvement & Governance — Parts 41-60: Optimization, Adversarial Tests & Benchmarks
+
+## Phases 091-108: Layer-2 Refinery, Self-Evolution, 5-Model GLUTTONY & Hardware
+
+- [ ] Phase 091: Layer-2 Refinery: Knowledge (565) + Memory (176) Chambers
+- [ ] Phase 092: Layer-2 Refinery: Reasoning (356) + Causal (91) Chambers
+- [ ] Phase 093: Layer-2 Refinery: Language (140) + Multilingual (49) Chambers
+- [ ] Phase 094: Layer-2 Refinery: Process (156) + Graph (100) Chambers
+- [ ] Phase 095: Layer-2 Refinery: Math (66) + Geometry (25) Chambers
+- [ ] Phase 096: Layer-2 Refinery: Optimization (39) + Classification (37) + 15 GB Harvester
+- [ ] Phase 097: DARWIN-GODEL Sandbox: Clone, Mutate & clang++ -Werror Gate
+- [ ] Phase 098: DARWIN-GODEL Promotion: PRAMANA Verifier & KALACHAKRA Rollback
+- [ ] Phase 099: Living Matrix Evolution: Auto-Register Verified E1801+ Capabilities
+- [ ] Phase 100: GLUTTONY Consumption 1/5: Devour, Refine & Verify Donor Model #1
+- [ ] Phase 101: GLUTTONY Consumption 2/5: Devour, Refine & Verify Donor Model #2
+- [ ] Phase 102: GLUTTONY Consumption 3/5: Devour, Refine & Verify Donor Model #3
+- [ ] Phase 103: GLUTTONY Consumption 4/5: Devour, Refine & Verify Donor Model #4
+- [ ] Phase 104: GLUTTONY Consumption 5/5: Devour, Refine & Verify Donor Model #5
+- [ ] Phase 105: Hardware Bring-Up 1: ESP32-CAM + SHILPA-KITBASH Image Gen + OV2640
+- [ ] Phase 106: Hardware Bring-Up 2: Board B/C 921.6K COBS Bus + VC-02 + ROBOT_STOP
+- [ ] Phase 107: Cross-Platform Parity: ESP32 <-> Termux <-> PC Mesh Acceptance
+- [ ] Phase 108: Final 1,800+ System Lock: Full Audit, Zero-Stub CI & Release Tag
