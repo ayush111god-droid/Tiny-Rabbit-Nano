@@ -32,7 +32,7 @@ Seeded foundation: M00-M09 + M10A (30x60 hybrid scaffold) complete.
 - [x] Phase 026 (D09-B): GPU/NPU Optimization — Parts 21-40: Deep Algorithms & Ancient Formalisms
 - [x] Phase 027 (D09-C): GPU/NPU Optimization — Parts 41-60: Optimization, Adversarial Tests & Benchmarks
 - [x] Phase 028 (D10-A): Android/Termux Optimization — Parts 01-20: Core Structures & Primitives
-- [ ] Phase 029 (D10-B): Android/Termux Optimization — Parts 21-40: Deep Algorithms & Ancient Formalisms
+- [x] Phase 029 (D10-B): Android/Termux Optimization — Parts 21-40: Deep Algorithms & Ancient Formalisms
 - [ ] Phase 030 (D10-C): Android/Termux Optimization — Parts 41-60: Optimization, Adversarial Tests & Benchmarks
 - [ ] Phase 031 (D11-A): RAG — Parts 01-20: Core Structures & Primitives
 - [ ] Phase 032 (D11-B): RAG — Parts 21-40: Deep Algorithms & Ancient Formalisms
