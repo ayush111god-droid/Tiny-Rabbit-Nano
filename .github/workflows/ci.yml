@@ -81,3 +81,4 @@ jobs:
       - run: clang++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/10_android_termux_optimization/parts tests/test_p028_d10a.cpp -o build/test_p028_d10a && ./build/test_p028_d10a
       - run: clang++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/10_android_termux_optimization/parts tests/test_p029_d10b.cpp -o build/test_p029_d10b && ./build/test_p029_d10b
       - run: clang++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/11_rag/parts tests/test_p031_d11a.cpp -o build/test_p031_d11a && ./build/test_p031_d11a
+      - run: clang++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/11_rag/parts tests/test_p032_d11b.cpp -o build/test_p032_d11b && ./build/test_p032_d11b
