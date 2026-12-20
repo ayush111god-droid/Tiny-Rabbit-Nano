@@ -85,3 +85,4 @@ jobs:
       - run: clang++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/11_rag/parts tests/test_p033_d11c.cpp -o build/test_p033_d11c && ./build/test_p033_d11c
       - run: clang++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/12_cag/parts tests/test_p034_d12a.cpp -o build/test_p034_d12a && ./build/test_p034_d12a
       - run: clang++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/12_cag/parts tests/test_p035_d12b.cpp -o build/test_p035_d12b && ./build/test_p035_d12b
+      - run: clang++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/12_cag/parts tests/test_p036_d12c.cpp -o build/test_p036_d12c && ./build/test_p036_d12c
