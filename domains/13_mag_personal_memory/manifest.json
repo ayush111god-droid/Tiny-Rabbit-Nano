@@ -289,241 +289,281 @@
       "part_id": "D13P21",
       "slot": 21,
       "name": "MAG / Personal Memory Part 21",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d13_mag_b1.hpp",
+      "test": "tests/test_p038_d13b.cpp"
     },
     {
       "part_id": "D13P22",
       "slot": 22,
       "name": "MAG / Personal Memory Part 22",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d13_mag_b1.hpp",
+      "test": "tests/test_p038_d13b.cpp"
     },
     {
       "part_id": "D13P23",
       "slot": 23,
       "name": "MAG / Personal Memory Part 23",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d13_mag_b1.hpp",
+      "test": "tests/test_p038_d13b.cpp"
     },
     {
       "part_id": "D13P24",
       "slot": 24,
       "name": "MAG / Personal Memory Part 24",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d13_mag_b1.hpp",
+      "test": "tests/test_p038_d13b.cpp"
     },
     {
       "part_id": "D13P25",
       "slot": 25,
       "name": "MAG / Personal Memory Part 25",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d13_mag_b1.hpp",
+      "test": "tests/test_p038_d13b.cpp"
     },
     {
       "part_id": "D13P26",
       "slot": 26,
       "name": "MAG / Personal Memory Part 26",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d13_mag_b1.hpp",
+      "test": "tests/test_p038_d13b.cpp"
     },
     {
       "part_id": "D13P27",
       "slot": 27,
       "name": "MAG / Personal Memory Part 27",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d13_mag_b1.hpp",
+      "test": "tests/test_p038_d13b.cpp"
     },
     {
       "part_id": "D13P28",
       "slot": 28,
       "name": "MAG / Personal Memory Part 28",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d13_mag_b1.hpp",
+      "test": "tests/test_p038_d13b.cpp"
     },
     {
       "part_id": "D13P29",
       "slot": 29,
       "name": "MAG / Personal Memory Part 29",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d13_mag_b1.hpp",
+      "test": "tests/test_p038_d13b.cpp"
     },
     {
       "part_id": "D13P30",
       "slot": 30,
       "name": "MAG / Personal Memory Part 30",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d13_mag_b1.hpp",
+      "test": "tests/test_p038_d13b.cpp"
     },
     {
       "part_id": "D13P31",
       "slot": 31,
       "name": "MAG / Personal Memory Part 31",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d13_mag_b2.hpp",
+      "test": "tests/test_p038_d13b.cpp"
     },
     {
       "part_id": "D13P32",
       "slot": 32,
       "name": "MAG / Personal Memory Part 32",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d13_mag_b2.hpp",
+      "test": "tests/test_p038_d13b.cpp"
     },
     {
       "part_id": "D13P33",
       "slot": 33,
       "name": "MAG / Personal Memory Part 33",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d13_mag_b2.hpp",
+      "test": "tests/test_p038_d13b.cpp"
     },
     {
       "part_id": "D13P34",
       "slot": 34,
       "name": "MAG / Personal Memory Part 34",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d13_mag_b2.hpp",
+      "test": "tests/test_p038_d13b.cpp"
     },
     {
       "part_id": "D13P35",
       "slot": 35,
       "name": "MAG / Personal Memory Part 35",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d13_mag_b2.hpp",
+      "test": "tests/test_p038_d13b.cpp"
     },
     {
       "part_id": "D13P36",
       "slot": 36,
       "name": "MAG / Personal Memory Part 36",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d13_mag_b2.hpp",
+      "test": "tests/test_p038_d13b.cpp"
     },
     {
       "part_id": "D13P37",
       "slot": 37,
       "name": "MAG / Personal Memory Part 37",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d13_mag_b2.hpp",
+      "test": "tests/test_p038_d13b.cpp"
     },
     {
       "part_id": "D13P38",
       "slot": 38,
       "name": "MAG / Personal Memory Part 38",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d13_mag_b2.hpp",
+      "test": "tests/test_p038_d13b.cpp"
     },
     {
       "part_id": "D13P39",
       "slot": 39,
       "name": "MAG / Personal Memory Part 39",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d13_mag_b2.hpp",
+      "test": "tests/test_p038_d13b.cpp"
     },
     {
       "part_id": "D13P40",
       "slot": 40,
       "name": "MAG / Personal Memory Part 40",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d13_mag_b2.hpp",
+      "test": "tests/test_p038_d13b.cpp"
     },
     {
       "part_id": "D13P41",
@@ -807,6 +847,6 @@
     }
   ],
   "evolved_parts": [],
-  "verified_count": 40,
-  "status": "in_progress"
+  "verified_count": 60,
+  "status": "verified"
 }
