@@ -44,7 +44,7 @@ Seeded foundation: M00-M09 + M10A (30x60 hybrid scaffold) complete.
 - [ ] Phase 038 (D13-B): MAG / Personal Memory — Parts 21-40: Deep Algorithms & Ancient Formalisms
 - [x] Phase 039 (D13-C): MAG / Personal Memory — Parts 41-60: Optimization, Adversarial Tests & Benchmarks
 - [x] Phase 040 (D14-A): Episodic Memory — Parts 01-20: Core Structures & Primitives
-- [ ] Phase 041 (D14-B): Episodic Memory — Parts 21-40: Deep Algorithms & Ancient Formalisms
+- [x] Phase 041 (D14-B): Episodic Memory — Parts 21-40: Deep Algorithms & Ancient Formalisms
 - [ ] Phase 042 (D14-C): Episodic Memory — Parts 41-60: Optimization, Adversarial Tests & Benchmarks
 - [ ] Phase 043 (D15-A): Semantic Memory — Parts 01-20: Core Structures & Primitives
 - [ ] Phase 044 (D15-B): Semantic Memory — Parts 21-40: Deep Algorithms & Ancient Formalisms

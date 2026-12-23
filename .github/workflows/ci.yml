@@ -89,3 +89,4 @@ jobs:
       - run: clang++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/13_mag_personal_memory/parts tests/test_p037_d13a.cpp -o build/test_p037_d13a && ./build/test_p037_d13a
       - run: clang++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/13_mag_personal_memory/parts tests/test_p039_d13c.cpp -o build/test_p039_d13c && ./build/test_p039_d13c
       - run: clang++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/14_episodic_memory/parts tests/test_p040_d14a.cpp -o build/test_p040_d14a && ./build/test_p040_d14a
+      - run: clang++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/14_episodic_memory/parts tests/test_p041_d14b.cpp -o build/test_p041_d14b && ./build/test_p041_d14b
