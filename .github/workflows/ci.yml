@@ -101,3 +101,4 @@ jobs:
       - run: clang++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/17_knowledge_graph/parts tests/test_p050_d17b.cpp -o build/test_p050_d17b && ./build/test_p050_d17b
       - run: clang++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/17_knowledge_graph/parts tests/test_p051_d17c.cpp -o build/test_p051_d17c && ./build/test_p051_d17c
       - run: clang++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/18_retrieval_reranking/parts tests/test_p052_d18a.cpp -o build/test_p052_d18a && ./build/test_p052_d18a
+      - run: clang++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/18_retrieval_reranking/parts tests/test_p053_d18b.cpp -o build/test_p053_d18b && ./build/test_p053_d18b
