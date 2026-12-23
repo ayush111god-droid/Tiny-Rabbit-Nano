@@ -9,241 +9,281 @@
       "part_id": "D18P01",
       "slot": 1,
       "name": "Retrieval & Reranking Part 01",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d18_rerank_a1.hpp",
+      "test": "tests/test_p052_d18a.cpp"
     },
     {
       "part_id": "D18P02",
       "slot": 2,
       "name": "Retrieval & Reranking Part 02",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d18_rerank_a1.hpp",
+      "test": "tests/test_p052_d18a.cpp"
     },
     {
       "part_id": "D18P03",
       "slot": 3,
       "name": "Retrieval & Reranking Part 03",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d18_rerank_a1.hpp",
+      "test": "tests/test_p052_d18a.cpp"
     },
     {
       "part_id": "D18P04",
       "slot": 4,
       "name": "Retrieval & Reranking Part 04",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d18_rerank_a1.hpp",
+      "test": "tests/test_p052_d18a.cpp"
     },
     {
       "part_id": "D18P05",
       "slot": 5,
       "name": "Retrieval & Reranking Part 05",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d18_rerank_a1.hpp",
+      "test": "tests/test_p052_d18a.cpp"
     },
     {
       "part_id": "D18P06",
       "slot": 6,
       "name": "Retrieval & Reranking Part 06",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d18_rerank_a1.hpp",
+      "test": "tests/test_p052_d18a.cpp"
     },
     {
       "part_id": "D18P07",
       "slot": 7,
       "name": "Retrieval & Reranking Part 07",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d18_rerank_a1.hpp",
+      "test": "tests/test_p052_d18a.cpp"
     },
     {
       "part_id": "D18P08",
       "slot": 8,
       "name": "Retrieval & Reranking Part 08",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d18_rerank_a1.hpp",
+      "test": "tests/test_p052_d18a.cpp"
     },
     {
       "part_id": "D18P09",
       "slot": 9,
       "name": "Retrieval & Reranking Part 09",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d18_rerank_a1.hpp",
+      "test": "tests/test_p052_d18a.cpp"
     },
     {
       "part_id": "D18P10",
       "slot": 10,
       "name": "Retrieval & Reranking Part 10",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d18_rerank_a1.hpp",
+      "test": "tests/test_p052_d18a.cpp"
     },
     {
       "part_id": "D18P11",
       "slot": 11,
       "name": "Retrieval & Reranking Part 11",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d18_rerank_a2.hpp",
+      "test": "tests/test_p052_d18a.cpp"
     },
     {
       "part_id": "D18P12",
       "slot": 12,
       "name": "Retrieval & Reranking Part 12",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d18_rerank_a2.hpp",
+      "test": "tests/test_p052_d18a.cpp"
     },
     {
       "part_id": "D18P13",
       "slot": 13,
       "name": "Retrieval & Reranking Part 13",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d18_rerank_a2.hpp",
+      "test": "tests/test_p052_d18a.cpp"
     },
     {
       "part_id": "D18P14",
       "slot": 14,
       "name": "Retrieval & Reranking Part 14",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d18_rerank_a2.hpp",
+      "test": "tests/test_p052_d18a.cpp"
     },
     {
       "part_id": "D18P15",
       "slot": 15,
       "name": "Retrieval & Reranking Part 15",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d18_rerank_a2.hpp",
+      "test": "tests/test_p052_d18a.cpp"
     },
     {
       "part_id": "D18P16",
       "slot": 16,
       "name": "Retrieval & Reranking Part 16",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d18_rerank_a2.hpp",
+      "test": "tests/test_p052_d18a.cpp"
     },
     {
       "part_id": "D18P17",
       "slot": 17,
       "name": "Retrieval & Reranking Part 17",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d18_rerank_a2.hpp",
+      "test": "tests/test_p052_d18a.cpp"
     },
     {
       "part_id": "D18P18",
       "slot": 18,
       "name": "Retrieval & Reranking Part 18",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d18_rerank_a2.hpp",
+      "test": "tests/test_p052_d18a.cpp"
     },
     {
       "part_id": "D18P19",
       "slot": 19,
       "name": "Retrieval & Reranking Part 19",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d18_rerank_a2.hpp",
+      "test": "tests/test_p052_d18a.cpp"
     },
     {
       "part_id": "D18P20",
       "slot": 20,
       "name": "Retrieval & Reranking Part 20",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d18_rerank_a2.hpp",
+      "test": "tests/test_p052_d18a.cpp"
     },
     {
       "part_id": "D18P21",
@@ -726,5 +766,7 @@
       "evidence": ""
     }
   ],
-  "evolved_parts": []
+  "evolved_parts": [],
+  "verified_count": 20,
+  "status": "in_progress"
 }
