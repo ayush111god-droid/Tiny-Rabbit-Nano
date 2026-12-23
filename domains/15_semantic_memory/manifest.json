@@ -9,241 +9,281 @@
       "part_id": "D15P01",
       "slot": 1,
       "name": "Semantic Memory Part 01",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d15_reason_a1.hpp",
+      "test": "tests/test_p043_d15a.cpp"
     },
     {
       "part_id": "D15P02",
       "slot": 2,
       "name": "Semantic Memory Part 02",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d15_reason_a1.hpp",
+      "test": "tests/test_p043_d15a.cpp"
     },
     {
       "part_id": "D15P03",
       "slot": 3,
       "name": "Semantic Memory Part 03",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d15_reason_a1.hpp",
+      "test": "tests/test_p043_d15a.cpp"
     },
     {
       "part_id": "D15P04",
       "slot": 4,
       "name": "Semantic Memory Part 04",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d15_reason_a1.hpp",
+      "test": "tests/test_p043_d15a.cpp"
     },
     {
       "part_id": "D15P05",
       "slot": 5,
       "name": "Semantic Memory Part 05",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d15_reason_a1.hpp",
+      "test": "tests/test_p043_d15a.cpp"
     },
     {
       "part_id": "D15P06",
       "slot": 6,
       "name": "Semantic Memory Part 06",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d15_reason_a1.hpp",
+      "test": "tests/test_p043_d15a.cpp"
     },
     {
       "part_id": "D15P07",
       "slot": 7,
       "name": "Semantic Memory Part 07",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d15_reason_a1.hpp",
+      "test": "tests/test_p043_d15a.cpp"
     },
     {
       "part_id": "D15P08",
       "slot": 8,
       "name": "Semantic Memory Part 08",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d15_reason_a1.hpp",
+      "test": "tests/test_p043_d15a.cpp"
     },
     {
       "part_id": "D15P09",
       "slot": 9,
       "name": "Semantic Memory Part 09",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d15_reason_a1.hpp",
+      "test": "tests/test_p043_d15a.cpp"
     },
     {
       "part_id": "D15P10",
       "slot": 10,
       "name": "Semantic Memory Part 10",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d15_reason_a1.hpp",
+      "test": "tests/test_p043_d15a.cpp"
     },
     {
       "part_id": "D15P11",
       "slot": 11,
       "name": "Semantic Memory Part 11",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d15_reason_a2.hpp",
+      "test": "tests/test_p043_d15a.cpp"
     },
     {
       "part_id": "D15P12",
       "slot": 12,
       "name": "Semantic Memory Part 12",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d15_reason_a2.hpp",
+      "test": "tests/test_p043_d15a.cpp"
     },
     {
       "part_id": "D15P13",
       "slot": 13,
       "name": "Semantic Memory Part 13",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d15_reason_a2.hpp",
+      "test": "tests/test_p043_d15a.cpp"
     },
     {
       "part_id": "D15P14",
       "slot": 14,
       "name": "Semantic Memory Part 14",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d15_reason_a2.hpp",
+      "test": "tests/test_p043_d15a.cpp"
     },
     {
       "part_id": "D15P15",
       "slot": 15,
       "name": "Semantic Memory Part 15",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d15_reason_a2.hpp",
+      "test": "tests/test_p043_d15a.cpp"
     },
     {
       "part_id": "D15P16",
       "slot": 16,
       "name": "Semantic Memory Part 16",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d15_reason_a2.hpp",
+      "test": "tests/test_p043_d15a.cpp"
     },
     {
       "part_id": "D15P17",
       "slot": 17,
       "name": "Semantic Memory Part 17",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d15_reason_a2.hpp",
+      "test": "tests/test_p043_d15a.cpp"
     },
     {
       "part_id": "D15P18",
       "slot": 18,
       "name": "Semantic Memory Part 18",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d15_reason_a2.hpp",
+      "test": "tests/test_p043_d15a.cpp"
     },
     {
       "part_id": "D15P19",
       "slot": 19,
       "name": "Semantic Memory Part 19",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d15_reason_a2.hpp",
+      "test": "tests/test_p043_d15a.cpp"
     },
     {
       "part_id": "D15P20",
       "slot": 20,
       "name": "Semantic Memory Part 20",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "file": "parts/d15_reason_a2.hpp",
+      "test": "tests/test_p043_d15a.cpp"
     },
     {
       "part_id": "D15P21",
@@ -726,5 +766,7 @@
       "evidence": ""
     }
   ],
-  "evolved_parts": []
+  "evolved_parts": [],
+  "verified_count": 20,
+  "status": "in_progress"
 }
