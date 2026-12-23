@@ -99,3 +99,4 @@ jobs:
       - run: clang++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/16_procedural_memory/parts tests/test_p048_d16c.cpp -o build/test_p048_d16c && ./build/test_p048_d16c
       - run: clang++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/17_knowledge_graph/parts tests/test_p049_d17a.cpp -o build/test_p049_d17a && ./build/test_p049_d17a
       - run: clang++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/17_knowledge_graph/parts tests/test_p050_d17b.cpp -o build/test_p050_d17b && ./build/test_p050_d17b
+      - run: clang++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/17_knowledge_graph/parts tests/test_p051_d17c.cpp -o build/test_p051_d17c && ./build/test_p051_d17c
