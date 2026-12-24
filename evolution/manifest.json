@@ -1,0 +1,25 @@
+{
+  "engine": "DARWIN_GODEL_SELF_EVOLUTION",
+  "base_parts_locked": 1800,
+  "next_expansion_id": "E1801",
+  "stages": [
+    {
+      "phase": "P097",
+      "id": "DG-01",
+      "header": "evolution/dg_genome_archive.hpp",
+      "status": "verified"
+    },
+    {
+      "phase": "P098",
+      "id": "DG-02",
+      "header": "evolution/dg_sandbox_evaluator.hpp",
+      "status": "pending"
+    },
+    {
+      "phase": "P099",
+      "id": "DG-03",
+      "header": "evolution/dg_live_loop_lock.hpp",
+      "status": "pending"
+    }
+  ]
+}
