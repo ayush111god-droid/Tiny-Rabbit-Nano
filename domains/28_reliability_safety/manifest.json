@@ -9,241 +9,261 @@
       "part_id": "D28P01",
       "slot": 1,
       "name": "Reliability & Safety (VAJRA) Part 01",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d28_safe_a1.hpp"
     },
     {
       "part_id": "D28P02",
       "slot": 2,
       "name": "Reliability & Safety (VAJRA) Part 02",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d28_safe_a1.hpp"
     },
     {
       "part_id": "D28P03",
       "slot": 3,
       "name": "Reliability & Safety (VAJRA) Part 03",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d28_safe_a1.hpp"
     },
     {
       "part_id": "D28P04",
       "slot": 4,
       "name": "Reliability & Safety (VAJRA) Part 04",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d28_safe_a1.hpp"
     },
     {
       "part_id": "D28P05",
       "slot": 5,
       "name": "Reliability & Safety (VAJRA) Part 05",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d28_safe_a1.hpp"
     },
     {
       "part_id": "D28P06",
       "slot": 6,
       "name": "Reliability & Safety (VAJRA) Part 06",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d28_safe_a1.hpp"
     },
     {
       "part_id": "D28P07",
       "slot": 7,
       "name": "Reliability & Safety (VAJRA) Part 07",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d28_safe_a1.hpp"
     },
     {
       "part_id": "D28P08",
       "slot": 8,
       "name": "Reliability & Safety (VAJRA) Part 08",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d28_safe_a1.hpp"
     },
     {
       "part_id": "D28P09",
       "slot": 9,
       "name": "Reliability & Safety (VAJRA) Part 09",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d28_safe_a1.hpp"
     },
     {
       "part_id": "D28P10",
       "slot": 10,
       "name": "Reliability & Safety (VAJRA) Part 10",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d28_safe_a1.hpp"
     },
     {
       "part_id": "D28P11",
       "slot": 11,
       "name": "Reliability & Safety (VAJRA) Part 11",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d28_safe_a2.hpp"
     },
     {
       "part_id": "D28P12",
       "slot": 12,
       "name": "Reliability & Safety (VAJRA) Part 12",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d28_safe_a2.hpp"
     },
     {
       "part_id": "D28P13",
       "slot": 13,
       "name": "Reliability & Safety (VAJRA) Part 13",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d28_safe_a2.hpp"
     },
     {
       "part_id": "D28P14",
       "slot": 14,
       "name": "Reliability & Safety (VAJRA) Part 14",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d28_safe_a2.hpp"
     },
     {
       "part_id": "D28P15",
       "slot": 15,
       "name": "Reliability & Safety (VAJRA) Part 15",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d28_safe_a2.hpp"
     },
     {
       "part_id": "D28P16",
       "slot": 16,
       "name": "Reliability & Safety (VAJRA) Part 16",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d28_safe_a2.hpp"
     },
     {
       "part_id": "D28P17",
       "slot": 17,
       "name": "Reliability & Safety (VAJRA) Part 17",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d28_safe_a2.hpp"
     },
     {
       "part_id": "D28P18",
       "slot": 18,
       "name": "Reliability & Safety (VAJRA) Part 18",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d28_safe_a2.hpp"
     },
     {
       "part_id": "D28P19",
       "slot": 19,
       "name": "Reliability & Safety (VAJRA) Part 19",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d28_safe_a2.hpp"
     },
     {
       "part_id": "D28P20",
       "slot": 20,
       "name": "Reliability & Safety (VAJRA) Part 20",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d28_safe_a2.hpp"
     },
     {
       "part_id": "D28P21",
