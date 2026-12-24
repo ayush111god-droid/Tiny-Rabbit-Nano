@@ -113,3 +113,5 @@ jobs:
       - run: clang++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/21_planning_agents/parts tests/test_p062_d21b.cpp -o build/test_p062_d21b && ./build/test_p062_d21b
       - name: Phase 063 (D21-C)
         run: mkdir -p build && g++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/21_planning_agents/parts tests/test_p063_d21c.cpp -o build/test_p063 && ./build/test_p063
+      - name: Phase 064 (D22-A)
+        run: mkdir -p build && g++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/22_tool_use/parts tests/test_p064_d22a.cpp -o build/test_p064 && ./build/test_p064
