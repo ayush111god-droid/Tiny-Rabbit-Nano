@@ -1,0 +1,34 @@
+{
+  "cluster": "TINY_RABBIT_NANO_3_BOARD_ESP32",
+  "spi_external_chip": "UNWIRED_UNTIL_VOLTAGE_CONFIRMED",
+  "stages": [
+    {
+      "phase": "P105",
+      "id": "HW-01",
+      "board": "Board A (ESP32-CAM)",
+      "header": "hardware/hw01_board_a_esp32cam.hpp",
+      "status": "verified"
+    },
+    {
+      "phase": "P106",
+      "id": "HW-02",
+      "board": "Board B (ESP32 DevKit V1 Bridge)",
+      "header": "hardware/hw02_board_b_bridge.hpp",
+      "status": "pending"
+    },
+    {
+      "phase": "P107",
+      "id": "HW-03",
+      "board": "Board C (ESP32 DevKit V1 VC-02 + GPIO4)",
+      "header": "hardware/hw03_board_c_vc02_safety.hpp",
+      "status": "pending"
+    },
+    {
+      "phase": "P108",
+      "id": "HW-04",
+      "board": "Tiny Rabbit Nano v3.1 FINAL RELEASE LOCK",
+      "header": "hardware/hw04_v31_final_release_lock.hpp",
+      "status": "pending"
+    }
+  ]
+}
