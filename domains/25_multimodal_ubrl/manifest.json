@@ -269,241 +269,261 @@
       "part_id": "D25P21",
       "slot": 21,
       "name": "Multimodal (UBRL + SHILPA) Part 21",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d25_ubrl_b1.hpp"
     },
     {
       "part_id": "D25P22",
       "slot": 22,
       "name": "Multimodal (UBRL + SHILPA) Part 22",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d25_ubrl_b1.hpp"
     },
     {
       "part_id": "D25P23",
       "slot": 23,
       "name": "Multimodal (UBRL + SHILPA) Part 23",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d25_ubrl_b1.hpp"
     },
     {
       "part_id": "D25P24",
       "slot": 24,
       "name": "Multimodal (UBRL + SHILPA) Part 24",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d25_ubrl_b1.hpp"
     },
     {
       "part_id": "D25P25",
       "slot": 25,
       "name": "Multimodal (UBRL + SHILPA) Part 25",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d25_ubrl_b1.hpp"
     },
     {
       "part_id": "D25P26",
       "slot": 26,
       "name": "Multimodal (UBRL + SHILPA) Part 26",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d25_ubrl_b1.hpp"
     },
     {
       "part_id": "D25P27",
       "slot": 27,
       "name": "Multimodal (UBRL + SHILPA) Part 27",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d25_ubrl_b1.hpp"
     },
     {
       "part_id": "D25P28",
       "slot": 28,
       "name": "Multimodal (UBRL + SHILPA) Part 28",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d25_ubrl_b1.hpp"
     },
     {
       "part_id": "D25P29",
       "slot": 29,
       "name": "Multimodal (UBRL + SHILPA) Part 29",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d25_ubrl_b1.hpp"
     },
     {
       "part_id": "D25P30",
       "slot": 30,
       "name": "Multimodal (UBRL + SHILPA) Part 30",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d25_ubrl_b1.hpp"
     },
     {
       "part_id": "D25P31",
       "slot": 31,
       "name": "Multimodal (UBRL + SHILPA) Part 31",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d25_ubrl_b2.hpp"
     },
     {
       "part_id": "D25P32",
       "slot": 32,
       "name": "Multimodal (UBRL + SHILPA) Part 32",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d25_ubrl_b2.hpp"
     },
     {
       "part_id": "D25P33",
       "slot": 33,
       "name": "Multimodal (UBRL + SHILPA) Part 33",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d25_ubrl_b2.hpp"
     },
     {
       "part_id": "D25P34",
       "slot": 34,
       "name": "Multimodal (UBRL + SHILPA) Part 34",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d25_ubrl_b2.hpp"
     },
     {
       "part_id": "D25P35",
       "slot": 35,
       "name": "Multimodal (UBRL + SHILPA) Part 35",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d25_ubrl_b2.hpp"
     },
     {
       "part_id": "D25P36",
       "slot": 36,
       "name": "Multimodal (UBRL + SHILPA) Part 36",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d25_ubrl_b2.hpp"
     },
     {
       "part_id": "D25P37",
       "slot": 37,
       "name": "Multimodal (UBRL + SHILPA) Part 37",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d25_ubrl_b2.hpp"
     },
     {
       "part_id": "D25P38",
       "slot": 38,
       "name": "Multimodal (UBRL + SHILPA) Part 38",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d25_ubrl_b2.hpp"
     },
     {
       "part_id": "D25P39",
       "slot": 39,
       "name": "Multimodal (UBRL + SHILPA) Part 39",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d25_ubrl_b2.hpp"
     },
     {
       "part_id": "D25P40",
       "slot": 40,
       "name": "Multimodal (UBRL + SHILPA) Part 40",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d25_ubrl_b2.hpp"
     },
     {
       "part_id": "D25P41",
