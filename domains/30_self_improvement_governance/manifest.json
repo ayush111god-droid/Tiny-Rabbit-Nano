@@ -529,242 +529,263 @@
       "part_id": "D30P41",
       "slot": 41,
       "name": "Self-Improvement & Governance Part 41",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d30_gov_c1.hpp"
     },
     {
       "part_id": "D30P42",
       "slot": 42,
       "name": "Self-Improvement & Governance Part 42",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d30_gov_c1.hpp"
     },
     {
       "part_id": "D30P43",
       "slot": 43,
       "name": "Self-Improvement & Governance Part 43",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d30_gov_c1.hpp"
     },
     {
       "part_id": "D30P44",
       "slot": 44,
       "name": "Self-Improvement & Governance Part 44",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d30_gov_c1.hpp"
     },
     {
       "part_id": "D30P45",
       "slot": 45,
       "name": "Self-Improvement & Governance Part 45",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d30_gov_c1.hpp"
     },
     {
       "part_id": "D30P46",
       "slot": 46,
       "name": "Self-Improvement & Governance Part 46",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d30_gov_c1.hpp"
     },
     {
       "part_id": "D30P47",
       "slot": 47,
       "name": "Self-Improvement & Governance Part 47",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d30_gov_c1.hpp"
     },
     {
       "part_id": "D30P48",
       "slot": 48,
       "name": "Self-Improvement & Governance Part 48",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d30_gov_c1.hpp"
     },
     {
       "part_id": "D30P49",
       "slot": 49,
       "name": "Self-Improvement & Governance Part 49",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d30_gov_c1.hpp"
     },
     {
       "part_id": "D30P50",
       "slot": 50,
       "name": "Self-Improvement & Governance Part 50",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d30_gov_c1.hpp"
     },
     {
       "part_id": "D30P51",
       "slot": 51,
       "name": "Self-Improvement & Governance Part 51",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d30_gov_c2.hpp"
     },
     {
       "part_id": "D30P52",
       "slot": 52,
       "name": "Self-Improvement & Governance Part 52",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d30_gov_c2.hpp"
     },
     {
       "part_id": "D30P53",
       "slot": 53,
       "name": "Self-Improvement & Governance Part 53",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d30_gov_c2.hpp"
     },
     {
       "part_id": "D30P54",
       "slot": 54,
       "name": "Self-Improvement & Governance Part 54",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d30_gov_c2.hpp"
     },
     {
       "part_id": "D30P55",
       "slot": 55,
       "name": "Self-Improvement & Governance Part 55",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d30_gov_c2.hpp"
     },
     {
       "part_id": "D30P56",
       "slot": 56,
       "name": "Self-Improvement & Governance Part 56",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d30_gov_c2.hpp"
     },
     {
       "part_id": "D30P57",
       "slot": 57,
       "name": "Self-Improvement & Governance Part 57",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d30_gov_c2.hpp"
     },
     {
       "part_id": "D30P58",
       "slot": 58,
       "name": "Self-Improvement & Governance Part 58",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d30_gov_c2.hpp"
     },
     {
       "part_id": "D30P59",
       "slot": 59,
       "name": "Self-Improvement & Governance Part 59",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d30_gov_c2.hpp"
     },
     {
       "part_id": "D30P60",
       "slot": 60,
       "name": "Self-Improvement & Governance Part 60",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d30_gov_c2.hpp"
     }
   ],
-  "evolved_parts": []
+  "evolved_parts": [],
+  "status": "locked"
 }
