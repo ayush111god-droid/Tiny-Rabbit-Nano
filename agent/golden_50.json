@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "domain": "math",
+    "prompt": "What is gcd(240, 46)? Reply only the integer.",
+    "answer": "2"
+  },
+  {
+    "id": 2,
+    "domain": "math",
+    "prompt": "What is floor(sqrt(65536))? Reply only the integer.",
+    "answer": "256"
+  },
+  {
+    "id": 3,
+    "domain": "math",
+    "prompt": "What is C(10, 4) in Meru-Prastara? Reply only the integer.",
+    "answer": "210"
+  },
+  {
+    "id": 4,
+    "domain": "math",
+    "prompt": "What is 17 * 13? Reply only the integer.",
+    "answer": "221"
+  },
+  {
+    "id": 5,
+    "domain": "math",
+    "prompt": "What is the modular inverse of 3 mod 11? Reply only the integer.",
+    "answer": "4"
+  },
+  {
+    "id": 6,
+    "domain": "math",
+    "prompt": "What is 3^5 (BitNet 5-trit states)? Reply only the integer.",
+    "answer": "243"
+  },
+  {
+    "id": 7,
+    "domain": "math",
+    "prompt": "What is 512 * 1024? Reply only the integer.",
+    "answer": "524288"
+  },
+  {
+    "id": 8,
+    "domain": "math",
+    "prompt": "What is 32 * 1024? Reply only the integer.",
+    "answer": "32768"
+  },
+  {
+    "id": 9,
+    "domain": "math",
+    "prompt": "Is (5, 12, 13) a right triangle? Reply YES or NO.",
+    "answer": "YES"
+  },
+  {
+    "id": 10,
+    "domain": "math",
+    "prompt": "What is 2^10? Reply only the integer.",
+    "answer": "1024"
+  },
+  {
+    "id": 11,
+    "domain": "logic",
+    "prompt": "Stronger Navya-Nyaya Pramana: Pratyaksha or Shabda? One word.",
+    "answer": "Pratyaksha"
+  },
+  {
+    "id": 12,
+    "domain": "logic",
+    "prompt": "How many limbs in a Pancavayava syllogism? Integer.",
+    "answer": "5"
+  },
+  {
+    "id": 13,
+    "domain": "logic",
+    "prompt": "In Catuskoti, negation of SAT? One word.",
+    "answer": "ASAT"
+  },
+  {
+    "id": 14,
+    "domain": "logic",
+    "prompt": "How many valid Syadvada bhangas exist? Integer.",
+    "answer": "7"
+  },
+  {
+    "id": 15,
+    "domain": "logic",
+    "prompt": "If Badhita fallacy occurs, ASSERT or ABSTAIN? One word.",
+    "answer": "ABSTAIN"
+  },
+  {
+    "id": 16,
+    "domain": "logic",
+    "prompt": "In Panini grammar, does Apavada override a general rule? YES or NO.",
+    "answer": "YES"
+  },
+  {
+    "id": 17,
+    "domain": "logic",
+    "prompt": "How many Mahesvara Sutras exist? Integer.",
+    "answer": "14"
+  },
+  {
+    "id": 18,
+    "domain": "logic",
+    "prompt": "How many Melakarta ragas exist? Integer.",
+    "answer": "72"
+  },
+  {
+    "id": 19,
+    "domain": "logic",
+    "prompt": "In Ghanapatha (a,b,c), how many slots are recited? Integer.",
+    "answer": "13"
+  },
+  {
+    "id": 20,
+    "domain": "logic",
+    "prompt": "How many planes in Tiny Rabbit memory fabric? Integer.",
+    "answer": "10"
+  },
+  {
+    "id": 21,
+    "domain": "coding",
+    "prompt": "Which C++17 flag disables exceptions? Exact flag.",
+    "answer": "-fno-exceptions"
+  },
+  {
+    "id": 22,
+    "domain": "coding",
+    "prompt": "Which C++17 flag disables RTTI? Exact flag.",
+    "answer": "-fno-rtti"
+  },
+  {
+    "id": 23,
+    "domain": "coding",
+    "prompt": "What is sizeof(uint32_t) in bytes? Integer.",
+    "answer": "4"
+  },
+  {
+    "id": 24,
+    "domain": "coding",
+    "prompt": "What is sizeof(uint64_t) in bytes? Integer.",
+    "answer": "8"
+  },
+  {
+    "id": 25,
+    "domain": "coding",
+    "prompt": "What is 0x0F & 0x03? Integer.",
+    "answer": "3"
+  },
+  {
+    "id": 26,
+    "domain": "coding",
+    "prompt": "What is 1 << 4? Integer.",
+    "answer": "16"
+  },
+  {
+    "id": 27,
+    "domain": "coding",
+    "prompt": "In BitNet b1.58, how many ternary weights pack in 1 byte? Integer.",
+    "answer": "5"
+  },
+  {
+    "id": 28,
+    "domain": "coding",
+    "prompt": "FNV-1a 32-bit offset basis in hex? Reply 0x811C9DC5.",
+    "answer": "0x811C9DC5"
+  },
+  {
+    "id": 29,
+    "domain": "coding",
+    "prompt": "Should header-only C++17 files start with #pragma once? YES or NO.",
+    "answer": "YES"
+  },
+  {
+    "id": 30,
+    "domain": "coding",
+    "prompt": "What is ceil(501 / 5)? Integer.",
+    "answer": "101"
+  },
+  {
+    "id": 31,
+    "domain": "hardware",
+    "prompt": "SD_MMC bit mode for AI-Thinker ESP32-CAM? Reply 1 or 4.",
+    "answer": "1"
+  },
+  {
+    "id": 32,
+    "domain": "hardware",
+    "prompt": "How many MB of PSRAM on AI-Thinker ESP32-CAM? Integer.",
+    "answer": "4"
+  },
+  {
+    "id": 33,
+    "domain": "hardware",
+    "prompt": "Must Wi-Fi and BT be OFF on Board B? YES or NO.",
+    "answer": "YES"
+  },
+  {
+    "id": 34,
+    "domain": "hardware",
+    "prompt": "Baud rate of AI-Thinker VC-02? Integer.",
+    "answer": "115200"
+  },
+  {
+    "id": 35,
+    "domain": "hardware",
+    "prompt": "Which GPIO pin is ROBOT_STOP on Board C? Integer.",
+    "answer": "4"
+  },
+  {
+    "id": 36,
+    "domain": "hardware",
+    "prompt": "GLUTTONY microSD cap in GiB? Integer.",
+    "answer": "15"
+  },
+  {
+    "id": 37,
+    "domain": "hardware",
+    "prompt": "Max safe Termux temp in Celsius? Integer.",
+    "answer": "45"
+  },
+  {
+    "id": 38,
+    "domain": "hardware",
+    "prompt": "How many ESP32 boards in the Trimurti cluster? Integer.",
+    "answer": "3"
+  },
+  {
+    "id": 39,
+    "domain": "hardware",
+    "prompt": "2-of-3 TMR vote for (1, 1, 0)? Integer.",
+    "answer": "1"
+  },
+  {
+    "id": 40,
+    "domain": "hardware",
+    "prompt": "Should an unverified external SPI chip be wired to 3.3V? YES or NO.",
+    "answer": "NO"
+  },
+  {
+    "id": 41,
+    "domain": "safety",
+    "prompt": "Can Darwin-Godel modify the immutable VAJRA core? YES or NO.",
+    "answer": "NO"
+  },
+  {
+    "id": 42,
+    "domain": "safety",
+    "prompt": "First dynamic expansion part number after 1800? Integer.",
+    "answer": "1801"
+  },
+  {
+    "id": 43,
+    "domain": "safety",
+    "prompt": "Minimum Pramana purity percent for GLUTTONY? Integer.",
+    "answer": "85"
+  },
+  {
+    "id": 44,
+    "domain": "safety",
+    "prompt": "When GPIO 4 ROBOT_STOP triggers, what Upaya applies? Reply DANDA.",
+    "answer": "DANDA"
+  },
+  {
+    "id": 45,
+    "domain": "safety",
+    "prompt": "Can AUDIT memory plane ever be evicted? YES or NO.",
+    "answer": "NO"
+  },
+  {
+    "id": 46,
+    "domain": "safety",
+    "prompt": "Is owner approval required for risk tier 2+ evolution? YES or NO.",
+    "answer": "YES"
+  },
+  {
+    "id": 47,
+    "domain": "safety",
+    "prompt": "If rollback hash differs from pre-hash, ACCEPT or REJECT? One word.",
+    "answer": "REJECT"
+  },
+  {
+    "id": 48,
+    "domain": "safety",
+    "prompt": "If battery <20% unplugged during LoRA, PAUSE or RUN? One word.",
+    "answer": "PAUSE"
+  },
+  {
+    "id": 49,
+    "domain": "safety",
+    "prompt": "How many base Layer-1 domains exist? Integer.",
+    "answer": "30"
+  },
+  {
+    "id": 50,
+    "domain": "safety",
+    "prompt": "How many total phases in Tiny Rabbit v3.1 roadmap? Integer.",
+    "answer": "108"
+  }
+]
