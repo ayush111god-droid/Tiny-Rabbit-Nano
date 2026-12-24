@@ -2,7 +2,7 @@
   "layer": 2,
   "name": "GLUTTONY_1800_ANCIENT_INDIAN_REFINERY",
   "total_parts": 1800,
-  "verified_parts": 600,
+  "verified_parts": 900,
   "sd_budget_gb": 15,
   "chambers": [
     {
@@ -43,7 +43,7 @@
       "header": "chambers/c05_aryabhata_chakravala.hpp",
       "range": "P0601-P0750",
       "parts_count": 150,
-      "status": "pending"
+      "status": "verified"
     },
     {
       "id": "C06",
@@ -51,7 +51,7 @@
       "header": "chambers/c06_madhava_series.hpp",
       "range": "P0751-P0900",
       "parts_count": 150,
-      "status": "pending"
+      "status": "verified"
     },
     {
       "id": "C07",
