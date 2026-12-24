@@ -21,7 +21,7 @@
       "id": "HW-03",
       "board": "Board C (ESP32 DevKit V1 VC-02 + GPIO4)",
       "header": "hardware/hw03_board_c_vc02_safety.hpp",
-      "status": "pending"
+      "status": "verified"
     },
     {
       "phase": "P108",

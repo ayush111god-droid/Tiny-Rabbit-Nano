@@ -197,3 +197,5 @@ jobs:
         run: mkdir -p build && g++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Ihardware tests/test_p105_hw01_board_a.cpp -o build/test_p105 && ./build/test_p105
       - name: Phase 106 (HW-02)
         run: mkdir -p build && g++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Ihardware tests/test_p106_hw02_board_b.cpp -o build/test_p106 && ./build/test_p106
+      - name: Phase 107 (HW-03)
+        run: mkdir -p build && g++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Ihardware tests/test_p107_hw03_board_c.cpp -o build/test_p107 && ./build/test_p107
