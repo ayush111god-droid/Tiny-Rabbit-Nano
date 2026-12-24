@@ -529,242 +529,263 @@
       "part_id": "D27P41",
       "slot": 41,
       "name": "Self-Evaluation (PRAMANA) Part 41",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d27_eval_c1.hpp"
     },
     {
       "part_id": "D27P42",
       "slot": 42,
       "name": "Self-Evaluation (PRAMANA) Part 42",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d27_eval_c1.hpp"
     },
     {
       "part_id": "D27P43",
       "slot": 43,
       "name": "Self-Evaluation (PRAMANA) Part 43",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d27_eval_c1.hpp"
     },
     {
       "part_id": "D27P44",
       "slot": 44,
       "name": "Self-Evaluation (PRAMANA) Part 44",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d27_eval_c1.hpp"
     },
     {
       "part_id": "D27P45",
       "slot": 45,
       "name": "Self-Evaluation (PRAMANA) Part 45",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d27_eval_c1.hpp"
     },
     {
       "part_id": "D27P46",
       "slot": 46,
       "name": "Self-Evaluation (PRAMANA) Part 46",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d27_eval_c1.hpp"
     },
     {
       "part_id": "D27P47",
       "slot": 47,
       "name": "Self-Evaluation (PRAMANA) Part 47",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d27_eval_c1.hpp"
     },
     {
       "part_id": "D27P48",
       "slot": 48,
       "name": "Self-Evaluation (PRAMANA) Part 48",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d27_eval_c1.hpp"
     },
     {
       "part_id": "D27P49",
       "slot": 49,
       "name": "Self-Evaluation (PRAMANA) Part 49",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d27_eval_c1.hpp"
     },
     {
       "part_id": "D27P50",
       "slot": 50,
       "name": "Self-Evaluation (PRAMANA) Part 50",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d27_eval_c1.hpp"
     },
     {
       "part_id": "D27P51",
       "slot": 51,
       "name": "Self-Evaluation (PRAMANA) Part 51",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d27_eval_c2.hpp"
     },
     {
       "part_id": "D27P52",
       "slot": 52,
       "name": "Self-Evaluation (PRAMANA) Part 52",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d27_eval_c2.hpp"
     },
     {
       "part_id": "D27P53",
       "slot": 53,
       "name": "Self-Evaluation (PRAMANA) Part 53",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d27_eval_c2.hpp"
     },
     {
       "part_id": "D27P54",
       "slot": 54,
       "name": "Self-Evaluation (PRAMANA) Part 54",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d27_eval_c2.hpp"
     },
     {
       "part_id": "D27P55",
       "slot": 55,
       "name": "Self-Evaluation (PRAMANA) Part 55",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d27_eval_c2.hpp"
     },
     {
       "part_id": "D27P56",
       "slot": 56,
       "name": "Self-Evaluation (PRAMANA) Part 56",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d27_eval_c2.hpp"
     },
     {
       "part_id": "D27P57",
       "slot": 57,
       "name": "Self-Evaluation (PRAMANA) Part 57",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d27_eval_c2.hpp"
     },
     {
       "part_id": "D27P58",
       "slot": 58,
       "name": "Self-Evaluation (PRAMANA) Part 58",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d27_eval_c2.hpp"
     },
     {
       "part_id": "D27P59",
       "slot": 59,
       "name": "Self-Evaluation (PRAMANA) Part 59",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d27_eval_c2.hpp"
     },
     {
       "part_id": "D27P60",
       "slot": 60,
       "name": "Self-Evaluation (PRAMANA) Part 60",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d27_eval_c2.hpp"
     }
   ],
-  "evolved_parts": []
+  "evolved_parts": [],
+  "status": "locked"
 }
