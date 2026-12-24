@@ -269,241 +269,261 @@
       "part_id": "D23P21",
       "slot": 21,
       "name": "Coding Part 21",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d23_code_b1.hpp"
     },
     {
       "part_id": "D23P22",
       "slot": 22,
       "name": "Coding Part 22",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d23_code_b1.hpp"
     },
     {
       "part_id": "D23P23",
       "slot": 23,
       "name": "Coding Part 23",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d23_code_b1.hpp"
     },
     {
       "part_id": "D23P24",
       "slot": 24,
       "name": "Coding Part 24",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d23_code_b1.hpp"
     },
     {
       "part_id": "D23P25",
       "slot": 25,
       "name": "Coding Part 25",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d23_code_b1.hpp"
     },
     {
       "part_id": "D23P26",
       "slot": 26,
       "name": "Coding Part 26",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d23_code_b1.hpp"
     },
     {
       "part_id": "D23P27",
       "slot": 27,
       "name": "Coding Part 27",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d23_code_b1.hpp"
     },
     {
       "part_id": "D23P28",
       "slot": 28,
       "name": "Coding Part 28",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d23_code_b1.hpp"
     },
     {
       "part_id": "D23P29",
       "slot": 29,
       "name": "Coding Part 29",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d23_code_b1.hpp"
     },
     {
       "part_id": "D23P30",
       "slot": 30,
       "name": "Coding Part 30",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d23_code_b1.hpp"
     },
     {
       "part_id": "D23P31",
       "slot": 31,
       "name": "Coding Part 31",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d23_code_b2.hpp"
     },
     {
       "part_id": "D23P32",
       "slot": 32,
       "name": "Coding Part 32",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d23_code_b2.hpp"
     },
     {
       "part_id": "D23P33",
       "slot": 33,
       "name": "Coding Part 33",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d23_code_b2.hpp"
     },
     {
       "part_id": "D23P34",
       "slot": 34,
       "name": "Coding Part 34",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d23_code_b2.hpp"
     },
     {
       "part_id": "D23P35",
       "slot": 35,
       "name": "Coding Part 35",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d23_code_b2.hpp"
     },
     {
       "part_id": "D23P36",
       "slot": 36,
       "name": "Coding Part 36",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d23_code_b2.hpp"
     },
     {
       "part_id": "D23P37",
       "slot": 37,
       "name": "Coding Part 37",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d23_code_b2.hpp"
     },
     {
       "part_id": "D23P38",
       "slot": 38,
       "name": "Coding Part 38",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d23_code_b2.hpp"
     },
     {
       "part_id": "D23P39",
       "slot": 39,
       "name": "Coding Part 39",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d23_code_b2.hpp"
     },
     {
       "part_id": "D23P40",
       "slot": 40,
       "name": "Coding Part 40",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d23_code_b2.hpp"
     },
     {
       "part_id": "D23P41",
