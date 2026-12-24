@@ -119,3 +119,5 @@ jobs:
         run: mkdir -p build && g++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/22_tool_use/parts tests/test_p065_d22b.cpp -o build/test_p065 && ./build/test_p065
       - name: Phase 066 (D22-C)
         run: mkdir -p build && g++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/22_tool_use/parts tests/test_p066_d22c.cpp -o build/test_p066 && ./build/test_p066
+      - name: Phase 067 (D23-A)
+        run: mkdir -p build && g++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/23_coding/parts tests/test_p067_d23a.cpp -o build/test_p067 && ./build/test_p067
