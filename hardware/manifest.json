@@ -28,7 +28,9 @@
       "id": "HW-04",
       "board": "Tiny Rabbit Nano v3.1 FINAL RELEASE LOCK",
       "header": "hardware/hw04_v31_final_release_lock.hpp",
-      "status": "pending"
+      "status": "verified"
     }
-  ]
+  ],
+  "status": "locked",
+  "release_version": "v3.1.0"
 }
