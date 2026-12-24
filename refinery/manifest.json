@@ -2,7 +2,7 @@
   "layer": 2,
   "name": "GLUTTONY_1800_ANCIENT_INDIAN_REFINERY",
   "total_parts": 1800,
-  "verified_parts": 1500,
+  "verified_parts": 1800,
   "sd_budget_gb": 15,
   "chambers": [
     {
@@ -91,7 +91,7 @@
       "header": "chambers/c11_chanakya_vajra.hpp",
       "range": "P1501-P1650",
       "parts_count": 150,
-      "status": "pending"
+      "status": "verified"
     },
     {
       "id": "C12",
@@ -99,7 +99,8 @@
       "header": "chambers/c12_gluttony_lock.hpp",
       "range": "P1651-P1800",
       "parts_count": 150,
-      "status": "pending"
+      "status": "verified"
     }
-  ]
+  ],
+  "status": "locked"
 }
