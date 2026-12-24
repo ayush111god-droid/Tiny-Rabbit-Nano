@@ -269,241 +269,261 @@
       "part_id": "D24P21",
       "slot": 21,
       "name": "Mathematics Part 21",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d24_math_b1.hpp"
     },
     {
       "part_id": "D24P22",
       "slot": 22,
       "name": "Mathematics Part 22",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d24_math_b1.hpp"
     },
     {
       "part_id": "D24P23",
       "slot": 23,
       "name": "Mathematics Part 23",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d24_math_b1.hpp"
     },
     {
       "part_id": "D24P24",
       "slot": 24,
       "name": "Mathematics Part 24",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d24_math_b1.hpp"
     },
     {
       "part_id": "D24P25",
       "slot": 25,
       "name": "Mathematics Part 25",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d24_math_b1.hpp"
     },
     {
       "part_id": "D24P26",
       "slot": 26,
       "name": "Mathematics Part 26",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d24_math_b1.hpp"
     },
     {
       "part_id": "D24P27",
       "slot": 27,
       "name": "Mathematics Part 27",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d24_math_b1.hpp"
     },
     {
       "part_id": "D24P28",
       "slot": 28,
       "name": "Mathematics Part 28",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d24_math_b1.hpp"
     },
     {
       "part_id": "D24P29",
       "slot": 29,
       "name": "Mathematics Part 29",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d24_math_b1.hpp"
     },
     {
       "part_id": "D24P30",
       "slot": 30,
       "name": "Mathematics Part 30",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d24_math_b1.hpp"
     },
     {
       "part_id": "D24P31",
       "slot": 31,
       "name": "Mathematics Part 31",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d24_math_b2.hpp"
     },
     {
       "part_id": "D24P32",
       "slot": 32,
       "name": "Mathematics Part 32",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d24_math_b2.hpp"
     },
     {
       "part_id": "D24P33",
       "slot": 33,
       "name": "Mathematics Part 33",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d24_math_b2.hpp"
     },
     {
       "part_id": "D24P34",
       "slot": 34,
       "name": "Mathematics Part 34",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d24_math_b2.hpp"
     },
     {
       "part_id": "D24P35",
       "slot": 35,
       "name": "Mathematics Part 35",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d24_math_b2.hpp"
     },
     {
       "part_id": "D24P36",
       "slot": 36,
       "name": "Mathematics Part 36",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d24_math_b2.hpp"
     },
     {
       "part_id": "D24P37",
       "slot": 37,
       "name": "Mathematics Part 37",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d24_math_b2.hpp"
     },
     {
       "part_id": "D24P38",
       "slot": 38,
       "name": "Mathematics Part 38",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d24_math_b2.hpp"
     },
     {
       "part_id": "D24P39",
       "slot": 39,
       "name": "Mathematics Part 39",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d24_math_b2.hpp"
     },
     {
       "part_id": "D24P40",
       "slot": 40,
       "name": "Mathematics Part 40",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d24_math_b2.hpp"
     },
     {
       "part_id": "D24P41",
