@@ -14,7 +14,7 @@
       "id": "HW-02",
       "board": "Board B (ESP32 DevKit V1 Bridge)",
       "header": "hardware/hw02_board_b_bridge.hpp",
-      "status": "pending"
+      "status": "verified"
     },
     {
       "phase": "P107",
