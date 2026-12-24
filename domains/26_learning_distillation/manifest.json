@@ -529,242 +529,263 @@
       "part_id": "D26P41",
       "slot": 41,
       "name": "Learning & Distillation (GLUTTONY) Part 41",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d26_learn_c1.hpp"
     },
     {
       "part_id": "D26P42",
       "slot": 42,
       "name": "Learning & Distillation (GLUTTONY) Part 42",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d26_learn_c1.hpp"
     },
     {
       "part_id": "D26P43",
       "slot": 43,
       "name": "Learning & Distillation (GLUTTONY) Part 43",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d26_learn_c1.hpp"
     },
     {
       "part_id": "D26P44",
       "slot": 44,
       "name": "Learning & Distillation (GLUTTONY) Part 44",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d26_learn_c1.hpp"
     },
     {
       "part_id": "D26P45",
       "slot": 45,
       "name": "Learning & Distillation (GLUTTONY) Part 45",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d26_learn_c1.hpp"
     },
     {
       "part_id": "D26P46",
       "slot": 46,
       "name": "Learning & Distillation (GLUTTONY) Part 46",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d26_learn_c1.hpp"
     },
     {
       "part_id": "D26P47",
       "slot": 47,
       "name": "Learning & Distillation (GLUTTONY) Part 47",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d26_learn_c1.hpp"
     },
     {
       "part_id": "D26P48",
       "slot": 48,
       "name": "Learning & Distillation (GLUTTONY) Part 48",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d26_learn_c1.hpp"
     },
     {
       "part_id": "D26P49",
       "slot": 49,
       "name": "Learning & Distillation (GLUTTONY) Part 49",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d26_learn_c1.hpp"
     },
     {
       "part_id": "D26P50",
       "slot": 50,
       "name": "Learning & Distillation (GLUTTONY) Part 50",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d26_learn_c1.hpp"
     },
     {
       "part_id": "D26P51",
       "slot": 51,
       "name": "Learning & Distillation (GLUTTONY) Part 51",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d26_learn_c2.hpp"
     },
     {
       "part_id": "D26P52",
       "slot": 52,
       "name": "Learning & Distillation (GLUTTONY) Part 52",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d26_learn_c2.hpp"
     },
     {
       "part_id": "D26P53",
       "slot": 53,
       "name": "Learning & Distillation (GLUTTONY) Part 53",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d26_learn_c2.hpp"
     },
     {
       "part_id": "D26P54",
       "slot": 54,
       "name": "Learning & Distillation (GLUTTONY) Part 54",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d26_learn_c2.hpp"
     },
     {
       "part_id": "D26P55",
       "slot": 55,
       "name": "Learning & Distillation (GLUTTONY) Part 55",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d26_learn_c2.hpp"
     },
     {
       "part_id": "D26P56",
       "slot": 56,
       "name": "Learning & Distillation (GLUTTONY) Part 56",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d26_learn_c2.hpp"
     },
     {
       "part_id": "D26P57",
       "slot": 57,
       "name": "Learning & Distillation (GLUTTONY) Part 57",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d26_learn_c2.hpp"
     },
     {
       "part_id": "D26P58",
       "slot": 58,
       "name": "Learning & Distillation (GLUTTONY) Part 58",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d26_learn_c2.hpp"
     },
     {
       "part_id": "D26P59",
       "slot": 59,
       "name": "Learning & Distillation (GLUTTONY) Part 59",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d26_learn_c2.hpp"
     },
     {
       "part_id": "D26P60",
       "slot": 60,
       "name": "Learning & Distillation (GLUTTONY) Part 60",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d26_learn_c2.hpp"
     }
   ],
-  "evolved_parts": []
+  "evolved_parts": [],
+  "status": "locked"
 }
