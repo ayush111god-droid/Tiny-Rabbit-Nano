@@ -191,3 +191,5 @@ jobs:
         run: mkdir -p build && g++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Igluttony tests/test_p102_g03_bitnet.cpp -o build/test_p102 && ./build/test_p102
       - name: Phase 103 (G04)
         run: mkdir -p build && g++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Igluttony tests/test_p103_g04_lora.cpp -o build/test_p103 && ./build/test_p103
+      - name: Phase 104 (G05)
+        run: mkdir -p build && g++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Igluttony tests/test_p104_g05_lock.cpp -o build/test_p104 && ./build/test_p104

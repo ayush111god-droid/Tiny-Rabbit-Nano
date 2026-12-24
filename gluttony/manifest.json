@@ -31,7 +31,8 @@
       "phase": "P104",
       "id": "G05",
       "header": "gluttony/g05_gluttony_campaign_lock.hpp",
-      "status": "pending"
+      "status": "verified"
     }
-  ]
+  ],
+  "status": "locked"
 }
