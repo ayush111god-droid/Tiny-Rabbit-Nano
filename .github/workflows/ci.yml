@@ -145,3 +145,5 @@ jobs:
         run: mkdir -p build && g++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/26_learning_distillation/parts tests/test_p078_d26c.cpp -o build/test_p078 && ./build/test_p078
       - name: Phase 079 (D27-A)
         run: mkdir -p build && g++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/27_self_evaluation/parts tests/test_p079_d27a.cpp -o build/test_p079 && ./build/test_p079
+      - name: Phase 080 (D27-B)
+        run: mkdir -p build && g++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/27_self_evaluation/parts tests/test_p080_d27b.cpp -o build/test_p080 && ./build/test_p080
