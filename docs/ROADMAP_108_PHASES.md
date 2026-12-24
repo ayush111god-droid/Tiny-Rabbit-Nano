@@ -115,3 +115,4 @@ Seeded foundation: M00-M09 + M10A (30x60 hybrid scaffold) complete.
 - [ ] Phase 106: Hardware Bring-Up 2: Board B/C 921.6K COBS Bus + VC-02 + ROBOT_STOP
 - [ ] Phase 107: Cross-Platform Parity: ESP32 <-> Termux <-> PC Mesh Acceptance
 - [ ] Phase 108: Final 1,800+ System Lock: Full Audit, Zero-Stub CI & Release Tag
+- [x] Phase 091 (Refinery C01-C02): Panini & Pingala Chambers verified (300/1800 Layer-2)

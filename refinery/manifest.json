@@ -1,0 +1,105 @@
+{
+  "layer": 2,
+  "name": "GLUTTONY_1800_ANCIENT_INDIAN_REFINERY",
+  "total_parts": 1800,
+  "verified_parts": 300,
+  "sd_budget_gb": 15,
+  "chambers": [
+    {
+      "id": "C01",
+      "slug": "panini_astadhyayi",
+      "header": "chambers/c01_panini_astadhyayi.hpp",
+      "range": "P0001-P0150",
+      "parts_count": 150,
+      "status": "verified"
+    },
+    {
+      "id": "C02",
+      "slug": "pingala_chandas",
+      "header": "chambers/c02_pingala_chandas.hpp",
+      "range": "P0151-P0300",
+      "parts_count": 150,
+      "status": "verified"
+    },
+    {
+      "id": "C03",
+      "slug": "navya_nyaya_pramana",
+      "header": "chambers/c03_navya_nyaya.hpp",
+      "range": "P0301-P0450",
+      "parts_count": 150,
+      "status": "pending"
+    },
+    {
+      "id": "C04",
+      "slug": "catuskoti_syadvada",
+      "header": "chambers/c04_catuskoti_syadvada.hpp",
+      "range": "P0451-P0600",
+      "parts_count": 150,
+      "status": "pending"
+    },
+    {
+      "id": "C05",
+      "slug": "aryabhata_chakravala",
+      "header": "chambers/c05_aryabhata_chakravala.hpp",
+      "range": "P0601-P0750",
+      "parts_count": 150,
+      "status": "pending"
+    },
+    {
+      "id": "C06",
+      "slug": "madhava_kerala_series",
+      "header": "chambers/c06_madhava_series.hpp",
+      "range": "P0751-P0900",
+      "parts_count": 150,
+      "status": "pending"
+    },
+    {
+      "id": "C07",
+      "slug": "sulba_shilpa_kitbash",
+      "header": "chambers/c07_sulba_shilpa.hpp",
+      "range": "P0901-P1050",
+      "parts_count": 150,
+      "status": "pending"
+    },
+    {
+      "id": "C08",
+      "slug": "melakarta_katapayadi_ubrl",
+      "header": "chambers/c08_melakarta_ubrl.hpp",
+      "range": "P1051-P1200",
+      "parts_count": 150,
+      "status": "pending"
+    },
+    {
+      "id": "C09",
+      "slug": "ghanapatha_ecc",
+      "header": "chambers/c09_ghanapatha_ecc.hpp",
+      "range": "P1201-P1350",
+      "parts_count": 150,
+      "status": "pending"
+    },
+    {
+      "id": "C10",
+      "slug": "kalachakra_10plane_mem",
+      "header": "chambers/c10_kalachakra_mem.hpp",
+      "range": "P1351-P1500",
+      "parts_count": 150,
+      "status": "pending"
+    },
+    {
+      "id": "C11",
+      "slug": "chanakya_vajra_safety",
+      "header": "chambers/c11_chanakya_vajra.hpp",
+      "range": "P1501-P1650",
+      "parts_count": 150,
+      "status": "pending"
+    },
+    {
+      "id": "C12",
+      "slug": "gluttony_master_lock",
+      "header": "chambers/c12_gluttony_lock.hpp",
+      "range": "P1651-P1800",
+      "parts_count": 150,
+      "status": "pending"
+    }
+  ]
+}
