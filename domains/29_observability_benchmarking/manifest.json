@@ -269,241 +269,261 @@
       "part_id": "D29P21",
       "slot": 21,
       "name": "Observability & Benchmarking Part 21",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d29_obs_b1.hpp"
     },
     {
       "part_id": "D29P22",
       "slot": 22,
       "name": "Observability & Benchmarking Part 22",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d29_obs_b1.hpp"
     },
     {
       "part_id": "D29P23",
       "slot": 23,
       "name": "Observability & Benchmarking Part 23",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d29_obs_b1.hpp"
     },
     {
       "part_id": "D29P24",
       "slot": 24,
       "name": "Observability & Benchmarking Part 24",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d29_obs_b1.hpp"
     },
     {
       "part_id": "D29P25",
       "slot": 25,
       "name": "Observability & Benchmarking Part 25",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d29_obs_b1.hpp"
     },
     {
       "part_id": "D29P26",
       "slot": 26,
       "name": "Observability & Benchmarking Part 26",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d29_obs_b1.hpp"
     },
     {
       "part_id": "D29P27",
       "slot": 27,
       "name": "Observability & Benchmarking Part 27",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d29_obs_b1.hpp"
     },
     {
       "part_id": "D29P28",
       "slot": 28,
       "name": "Observability & Benchmarking Part 28",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d29_obs_b1.hpp"
     },
     {
       "part_id": "D29P29",
       "slot": 29,
       "name": "Observability & Benchmarking Part 29",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d29_obs_b1.hpp"
     },
     {
       "part_id": "D29P30",
       "slot": 30,
       "name": "Observability & Benchmarking Part 30",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d29_obs_b1.hpp"
     },
     {
       "part_id": "D29P31",
       "slot": 31,
       "name": "Observability & Benchmarking Part 31",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d29_obs_b2.hpp"
     },
     {
       "part_id": "D29P32",
       "slot": 32,
       "name": "Observability & Benchmarking Part 32",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d29_obs_b2.hpp"
     },
     {
       "part_id": "D29P33",
       "slot": 33,
       "name": "Observability & Benchmarking Part 33",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d29_obs_b2.hpp"
     },
     {
       "part_id": "D29P34",
       "slot": 34,
       "name": "Observability & Benchmarking Part 34",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d29_obs_b2.hpp"
     },
     {
       "part_id": "D29P35",
       "slot": 35,
       "name": "Observability & Benchmarking Part 35",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d29_obs_b2.hpp"
     },
     {
       "part_id": "D29P36",
       "slot": 36,
       "name": "Observability & Benchmarking Part 36",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d29_obs_b2.hpp"
     },
     {
       "part_id": "D29P37",
       "slot": 37,
       "name": "Observability & Benchmarking Part 37",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d29_obs_b2.hpp"
     },
     {
       "part_id": "D29P38",
       "slot": 38,
       "name": "Observability & Benchmarking Part 38",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d29_obs_b2.hpp"
     },
     {
       "part_id": "D29P39",
       "slot": 39,
       "name": "Observability & Benchmarking Part 39",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d29_obs_b2.hpp"
     },
     {
       "part_id": "D29P40",
       "slot": 40,
       "name": "Observability & Benchmarking Part 40",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d29_obs_b2.hpp"
     },
     {
       "part_id": "D29P41",
