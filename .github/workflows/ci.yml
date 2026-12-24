@@ -111,3 +111,5 @@ jobs:
       - run: clang++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/20_reasoning/parts tests/test_p060_d20c.cpp -o build/test_p060_d20c && ./build/test_p060_d20c
       - run: clang++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/21_planning_agents/parts tests/test_p061_d21a.cpp -o build/test_p061_d21a && ./build/test_p061_d21a
       - run: clang++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/21_planning_agents/parts tests/test_p062_d21b.cpp -o build/test_p062_d21b && ./build/test_p062_d21b
+      - name: Phase 063 (D21-C)
+        run: mkdir -p build && g++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/21_planning_agents/parts tests/test_p063_d21c.cpp -o build/test_p063 && ./build/test_p063
