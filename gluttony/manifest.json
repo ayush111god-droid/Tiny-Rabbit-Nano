@@ -1,0 +1,37 @@
+{
+  "campaign": "GLUTTONY_5_MODEL_DISTILLATION",
+  "sd_budget_gib": 15,
+  "teachers": 5,
+  "stages": [
+    {
+      "phase": "P100",
+      "id": "G01",
+      "header": "gluttony/g01_teacher_roster.hpp",
+      "status": "verified"
+    },
+    {
+      "phase": "P101",
+      "id": "G02",
+      "header": "gluttony/g02_pramana_corpus_filter.hpp",
+      "status": "pending"
+    },
+    {
+      "phase": "P102",
+      "id": "G03",
+      "header": "gluttony/g03_bitnet_b158_packer.hpp",
+      "status": "pending"
+    },
+    {
+      "phase": "P103",
+      "id": "G04",
+      "header": "gluttony/g04_termux_lora_trainer.hpp",
+      "status": "pending"
+    },
+    {
+      "phase": "P104",
+      "id": "G05",
+      "header": "gluttony/g05_gluttony_campaign_lock.hpp",
+      "status": "pending"
+    }
+  ]
+}
