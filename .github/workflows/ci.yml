@@ -109,3 +109,4 @@ jobs:
       - run: clang++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/20_reasoning/parts tests/test_p058_d20a.cpp -o build/test_p058_d20a && ./build/test_p058_d20a
       - run: clang++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/20_reasoning/parts tests/test_p059_d20b.cpp -o build/test_p059_d20b && ./build/test_p059_d20b
       - run: clang++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/20_reasoning/parts tests/test_p060_d20c.cpp -o build/test_p060_d20c && ./build/test_p060_d20c
+      - run: clang++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/21_planning_agents/parts tests/test_p061_d21a.cpp -o build/test_p061_d21a && ./build/test_p061_d21a
