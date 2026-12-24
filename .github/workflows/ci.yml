@@ -107,3 +107,4 @@ jobs:
       - run: clang++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/19_long_context_management/parts tests/test_p056_d19b.cpp -o build/test_p056_d19b && ./build/test_p056_d19b
       - run: clang++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/19_long_context_management/parts tests/test_p057_d19c.cpp -o build/test_p057_d19c && ./build/test_p057_d19c
       - run: clang++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/20_reasoning/parts tests/test_p058_d20a.cpp -o build/test_p058_d20a && ./build/test_p058_d20a
+      - run: clang++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Idomains/20_reasoning/parts tests/test_p059_d20b.cpp -o build/test_p059_d20b && ./build/test_p059_d20b
