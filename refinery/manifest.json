@@ -2,7 +2,7 @@
   "layer": 2,
   "name": "GLUTTONY_1800_ANCIENT_INDIAN_REFINERY",
   "total_parts": 1800,
-  "verified_parts": 300,
+  "verified_parts": 600,
   "sd_budget_gb": 15,
   "chambers": [
     {
@@ -27,7 +27,7 @@
       "header": "chambers/c03_navya_nyaya.hpp",
       "range": "P0301-P0450",
       "parts_count": 150,
-      "status": "pending"
+      "status": "verified"
     },
     {
       "id": "C04",
@@ -35,7 +35,7 @@
       "header": "chambers/c04_catuskoti_syadvada.hpp",
       "range": "P0451-P0600",
       "parts_count": 150,
-      "status": "pending"
+      "status": "verified"
     },
     {
       "id": "C05",
