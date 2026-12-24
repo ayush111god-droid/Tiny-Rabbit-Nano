@@ -171,3 +171,5 @@ jobs:
         run: mkdir -p build && g++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Irefinery/chambers tests/test_p092_ref_c03_c04.cpp -o build/test_p092 && ./build/test_p092
       - name: Phase 093 (Refinery C05-C06)
         run: mkdir -p build && g++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Irefinery/chambers tests/test_p093_ref_c05_c06.cpp -o build/test_p093 && ./build/test_p093
+      - name: Phase 094 (Refinery C07-C08)
+        run: mkdir -p build && g++ -std=c++17 -O2 -Wall -Wextra -Werror -fno-exceptions -fno-rtti -Irefinery/chambers tests/test_p094_ref_c07_c08.cpp -o build/test_p094 && ./build/test_p094

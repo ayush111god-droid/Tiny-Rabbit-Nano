@@ -2,7 +2,7 @@
   "layer": 2,
   "name": "GLUTTONY_1800_ANCIENT_INDIAN_REFINERY",
   "total_parts": 1800,
-  "verified_parts": 900,
+  "verified_parts": 1200,
   "sd_budget_gb": 15,
   "chambers": [
     {
@@ -59,7 +59,7 @@
       "header": "chambers/c07_sulba_shilpa.hpp",
       "range": "P0901-P1050",
       "parts_count": 150,
-      "status": "pending"
+      "status": "verified"
     },
     {
       "id": "C08",
@@ -67,7 +67,7 @@
       "header": "chambers/c08_melakarta_ubrl.hpp",
       "range": "P1051-P1200",
       "parts_count": 150,
-      "status": "pending"
+      "status": "verified"
     },
     {
       "id": "C09",
