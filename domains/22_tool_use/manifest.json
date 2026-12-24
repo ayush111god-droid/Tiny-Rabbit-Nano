@@ -269,241 +269,261 @@
       "part_id": "D22P21",
       "slot": 21,
       "name": "Tool Use Part 21",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d22_tool_b1.hpp"
     },
     {
       "part_id": "D22P22",
       "slot": 22,
       "name": "Tool Use Part 22",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d22_tool_b1.hpp"
     },
     {
       "part_id": "D22P23",
       "slot": 23,
       "name": "Tool Use Part 23",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d22_tool_b1.hpp"
     },
     {
       "part_id": "D22P24",
       "slot": 24,
       "name": "Tool Use Part 24",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d22_tool_b1.hpp"
     },
     {
       "part_id": "D22P25",
       "slot": 25,
       "name": "Tool Use Part 25",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d22_tool_b1.hpp"
     },
     {
       "part_id": "D22P26",
       "slot": 26,
       "name": "Tool Use Part 26",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d22_tool_b1.hpp"
     },
     {
       "part_id": "D22P27",
       "slot": 27,
       "name": "Tool Use Part 27",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d22_tool_b1.hpp"
     },
     {
       "part_id": "D22P28",
       "slot": 28,
       "name": "Tool Use Part 28",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d22_tool_b1.hpp"
     },
     {
       "part_id": "D22P29",
       "slot": 29,
       "name": "Tool Use Part 29",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d22_tool_b1.hpp"
     },
     {
       "part_id": "D22P30",
       "slot": 30,
       "name": "Tool Use Part 30",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d22_tool_b1.hpp"
     },
     {
       "part_id": "D22P31",
       "slot": 31,
       "name": "Tool Use Part 31",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d22_tool_b2.hpp"
     },
     {
       "part_id": "D22P32",
       "slot": 32,
       "name": "Tool Use Part 32",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d22_tool_b2.hpp"
     },
     {
       "part_id": "D22P33",
       "slot": 33,
       "name": "Tool Use Part 33",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d22_tool_b2.hpp"
     },
     {
       "part_id": "D22P34",
       "slot": 34,
       "name": "Tool Use Part 34",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d22_tool_b2.hpp"
     },
     {
       "part_id": "D22P35",
       "slot": 35,
       "name": "Tool Use Part 35",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d22_tool_b2.hpp"
     },
     {
       "part_id": "D22P36",
       "slot": 36,
       "name": "Tool Use Part 36",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d22_tool_b2.hpp"
     },
     {
       "part_id": "D22P37",
       "slot": 37,
       "name": "Tool Use Part 37",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d22_tool_b2.hpp"
     },
     {
       "part_id": "D22P38",
       "slot": 38,
       "name": "Tool Use Part 38",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d22_tool_b2.hpp"
     },
     {
       "part_id": "D22P39",
       "slot": 39,
       "name": "Tool Use Part 39",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d22_tool_b2.hpp"
     },
     {
       "part_id": "D22P40",
       "slot": 40,
       "name": "Tool Use Part 40",
-      "status": "PLANNED",
+      "status": "verified",
       "part_file": "",
       "test_file": "",
       "benchmark": "",
       "failure_mode": "",
       "rollback_path": "",
-      "evidence": ""
+      "evidence": "",
+      "header": "parts/d22_tool_b2.hpp"
     },
     {
       "part_id": "D22P41",
