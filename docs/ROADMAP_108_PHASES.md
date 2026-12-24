@@ -125,3 +125,4 @@ Seeded foundation: M00-M09 + M10A (30x60 hybrid scaffold) complete.
 - [x] Phase 098 (DG-02): Darwin-Godel Sandbox Evaluator & Ablation Harness verified (98/108)
 - [x] Phase 099 (DG-03): DARWIN-GODEL SELF-EVOLUTION ENGINE LOCKED (99/108)
 - [x] Phase 100 (G01): 5-Model GLUTTONY Teacher Roster & 15 GiB FAT32 Budgeter verified (100/108)
+- [x] Phase 101 (G02): Pramana Corpus Filter & Titans Surprise Gate verified (101/108)
