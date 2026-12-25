@@ -10,3 +10,4 @@ sim_sd/
 *.gguf
 *.safetensors
 *.bin
+vault/mag/
