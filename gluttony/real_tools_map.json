@@ -1,7 +1,7 @@
 {
-  "installed_binaries_count": 54,
-  "installed_py_pkgs_count": 12,
-  "total_real_heavy_tools": 66,
+  "installed_binaries_count": 58,
+  "installed_py_pkgs_count": 91,
+  "total_real_heavy_tools": 149,
   "binaries": {
     "r2": {
       "type": "binary",
@@ -158,6 +158,16 @@
       "category": "security_net",
       "path": "/data/data/com.termux/files/usr/bin/ping"
     },
+    "yt-dlp": {
+      "type": "binary",
+      "category": "media_game_docs",
+      "path": "/data/data/com.termux/files/usr/bin/yt-dlp"
+    },
+    "qrencode": {
+      "type": "binary",
+      "category": "media_game_docs",
+      "path": "/data/data/com.termux/files/usr/bin/qrencode"
+    },
     "unzip": {
       "type": "binary",
       "category": "dev_data_hw",
@@ -272,9 +282,39 @@
       "type": "binary",
       "category": "dev_data_hw",
       "path": "/data/data/com.termux/files/usr/bin/dos2unix"
+    },
+    "esptool.py": {
+      "type": "binary",
+      "category": "dev_data_hw",
+      "path": "/data/data/com.termux/files/usr/bin/esptool.py"
+    },
+    "esptool": {
+      "type": "binary",
+      "category": "dev_data_hw",
+      "path": "/data/data/com.termux/files/usr/bin/esptool"
     }
   },
   "python_pkgs": {
+    "annotated-doc": {
+      "type": "python_pkg",
+      "version": "0.0.7"
+    },
+    "anyio": {
+      "type": "python_pkg",
+      "version": "4.16.0"
+    },
+    "arrow": {
+      "type": "python_pkg",
+      "version": "1.4.0"
+    },
+    "beautifulsoup4": {
+      "type": "python_pkg",
+      "version": "4.15.0"
+    },
+    "bitstring": {
+      "type": "python_pkg",
+      "version": "4.0.2"
+    },
     "certifi": {
       "type": "python_pkg",
       "version": "2026.11.20"
@@ -287,25 +327,181 @@
       "type": "python_pkg",
       "version": "3.5.3"
     },
+    "click": {
+      "type": "python_pkg",
+      "version": "8.5.1"
+    },
+    "colorama": {
+      "type": "python_pkg",
+      "version": "0.4.6"
+    },
+    "construct": {
+      "type": "python_pkg",
+      "version": "2.10.70"
+    },
     "cryptography": {
       "type": "python_pkg",
       "version": "51.0.1"
+    },
+    "dateparser": {
+      "type": "python_pkg",
+      "version": "0.1.0"
+    },
+    "defusedxml": {
+      "type": "python_pkg",
+      "version": "0.7.1"
+    },
+    "diskcache": {
+      "type": "python_pkg",
+      "version": "5.6.4"
+    },
+    "dnspython": {
+      "type": "python_pkg",
+      "version": "2.9.2"
+    },
+    "esptool": {
+      "type": "python_pkg",
+      "version": "5.7.0"
+    },
+    "et_xmlfile": {
+      "type": "python_pkg",
+      "version": "2.0.0"
+    },
+    "faker": {
+      "type": "python_pkg",
+      "version": "40.83.0"
+    },
+    "feedparser": {
+      "type": "python_pkg",
+      "version": "6.0.14"
+    },
+    "feedparser-sgmllib": {
+      "type": "python_pkg",
+      "version": "2.2.0"
+    },
+    "filelock": {
+      "type": "python_pkg",
+      "version": "4.7.0"
+    },
+    "flexcache": {
+      "type": "python_pkg",
+      "version": "0.3"
+    },
+    "flexparser": {
+      "type": "python_pkg",
+      "version": "0.4"
+    },
+    "fonttools": {
+      "type": "python_pkg",
+      "version": "4.69.1"
+    },
+    "fpdf2": {
+      "type": "python_pkg",
+      "version": "2.9.0"
+    },
+    "h11": {
+      "type": "python_pkg",
+      "version": "0.16.0"
+    },
+    "hexdump": {
+      "type": "python_pkg",
+      "version": "3.3"
+    },
+    "httpcore": {
+      "type": "python_pkg",
+      "version": "1.0.9"
+    },
+    "httpx": {
+      "type": "python_pkg",
+      "version": "0.29.0"
     },
     "idna": {
       "type": "python_pkg",
       "version": "3.22"
     },
+    "imageio": {
+      "type": "python_pkg",
+      "version": "2.39.0"
+    },
+    "jinja2": {
+      "type": "python_pkg",
+      "version": "3.1.6"
+    },
+    "loguru": {
+      "type": "python_pkg",
+      "version": "0.8.0"
+    },
+    "markdown": {
+      "type": "python_pkg",
+      "version": "3.11.5"
+    },
+    "markdown-it-py": {
+      "type": "python_pkg",
+      "version": "4.4.0"
+    },
+    "markupsafe": {
+      "type": "python_pkg",
+      "version": "3.0.4"
+    },
+    "mdurl": {
+      "type": "python_pkg",
+      "version": "0.1.2"
+    },
+    "mido": {
+      "type": "python_pkg",
+      "version": "1.3.3"
+    },
+    "mpmath": {
+      "type": "python_pkg",
+      "version": "1.3.0"
+    },
+    "mutagen": {
+      "type": "python_pkg",
+      "version": "1.48.1"
+    },
+    "networkx": {
+      "type": "python_pkg",
+      "version": "3.7"
+    },
     "numpy": {
       "type": "python_pkg",
       "version": "2.5.5"
+    },
+    "numpy-financial": {
+      "type": "python_pkg",
+      "version": "1.0.0"
+    },
+    "openpyxl": {
+      "type": "python_pkg",
+      "version": "3.1.5"
+    },
+    "opensimplex": {
+      "type": "python_pkg",
+      "version": "0.4.5.1"
+    },
+    "packaging": {
+      "type": "python_pkg",
+      "version": "26.4"
+    },
+    "pefile": {
+      "type": "python_pkg",
+      "version": "2024.8.26"
     },
     "pillow": {
       "type": "python_pkg",
       "version": "13.0.0"
     },
+    "pint": {
+      "type": "python_pkg",
+      "version": "0.26.2"
+    },
     "pip": {
       "type": "python_pkg",
       "version": "26.3.1"
+    },
+    "platformdirs": {
+      "type": "python_pkg",
+      "version": "4.16.0"
     },
     "pycoingecko": {
       "type": "python_pkg",
@@ -315,13 +511,153 @@
       "type": "python_pkg",
       "version": "3.12"
     },
+    "pydub": {
+      "type": "python_pkg",
+      "version": "0.25.1"
+    },
+    "pyelftools": {
+      "type": "python_pkg",
+      "version": "0.33"
+    },
+    "pygments": {
+      "type": "python_pkg",
+      "version": "2.21.1"
+    },
+    "pyjwt": {
+      "type": "python_pkg",
+      "version": "2.15.1"
+    },
+    "pyotp": {
+      "type": "python_pkg",
+      "version": "2.12.5"
+    },
+    "pypdf": {
+      "type": "python_pkg",
+      "version": "7.4.2"
+    },
+    "pyserial": {
+      "type": "python_pkg",
+      "version": "3.5"
+    },
+    "python-dateutil": {
+      "type": "python_pkg",
+      "version": "4.0.0"
+    },
+    "python-docx": {
+      "type": "python_pkg",
+      "version": "1.2.0"
+    },
+    "python-pptx": {
+      "type": "python_pkg",
+      "version": "1.0.2"
+    },
+    "python-whois": {
+      "type": "python_pkg",
+      "version": "0.9.6"
+    },
+    "qrcode": {
+      "type": "python_pkg",
+      "version": "8.3.1"
+    },
+    "reportlab": {
+      "type": "python_pkg",
+      "version": "5.2.0"
+    },
     "requests": {
       "type": "python_pkg",
       "version": "2.34.2"
     },
+    "requests-file": {
+      "type": "python_pkg",
+      "version": "3.0.1"
+    },
+    "rich": {
+      "type": "python_pkg",
+      "version": "15.0.0"
+    },
+    "schedule": {
+      "type": "python_pkg",
+      "version": "1.2.2"
+    },
+    "shellingham": {
+      "type": "python_pkg",
+      "version": "1.5.4"
+    },
+    "soupsieve": {
+      "type": "python_pkg",
+      "version": "4.1.6"
+    },
+    "svgwrite": {
+      "type": "python_pkg",
+      "version": "1.4.3"
+    },
+    "sympy": {
+      "type": "python_pkg",
+      "version": "1.14.0"
+    },
+    "ta": {
+      "type": "python_pkg",
+      "version": "0.11.0"
+    },
+    "tabulate": {
+      "type": "python_pkg",
+      "version": "0.10.0"
+    },
+    "tinydb": {
+      "type": "python_pkg",
+      "version": "4.9.0"
+    },
+    "tldextract": {
+      "type": "python_pkg",
+      "version": "5.4.0"
+    },
+    "toml": {
+      "type": "python_pkg",
+      "version": "0.10.2"
+    },
+    "tomli": {
+      "type": "python_pkg",
+      "version": "2.5.0"
+    },
+    "tqdm": {
+      "type": "python_pkg",
+      "version": "4.70.2"
+    },
+    "trimesh": {
+      "type": "python_pkg",
+      "version": "5.2.6"
+    },
+    "typer": {
+      "type": "python_pkg",
+      "version": "0.28.0"
+    },
+    "typing_extensions": {
+      "type": "python_pkg",
+      "version": "4.16.0"
+    },
+    "tzdata": {
+      "type": "python_pkg",
+      "version": "2026.6"
+    },
     "urllib3": {
       "type": "python_pkg",
       "version": "2.8.1"
+    },
+    "websockets": {
+      "type": "python_pkg",
+      "version": "17.4"
+    },
+    "wheel": {
+      "type": "python_pkg",
+      "version": "0.23.0"
+    },
+    "xlsxwriter": {
+      "type": "python_pkg",
+      "version": "3.3.7"
+    },
+    "yt-dlp": {
+      "type": "python_pkg",
+      "version": "2026.12.12"
     }
   },
   "missing_binaries": [
@@ -354,7 +690,6 @@
     "mogrify",
     "dot",
     "mediainfo",
-    "yt-dlp",
     "tesseract",
     "pdftotext",
     "pdfinfo",
@@ -362,7 +697,6 @@
     "pdfimages",
     "pandoc",
     "espeak",
-    "qrencode",
     "sqlite3",
     "jq",
     "rg",
@@ -378,8 +712,6 @@
     "node",
     "npm",
     "npx",
-    "bc",
-    "esptool.py",
-    "esptool"
+    "bc"
   ]
 }
