@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Tiny Rabbit Nano — Unified Offline AI Brain (v3.2)"""
-import ast, json, operator, re, struct, subprocess, sys, time
+"""Tiny Rabbit Nano — Unified AI Brain (v3.3: Real Binaries + Real Libs + GLUTTONY + Vault + GGUF)"""
+import ast, json, operator, re, shlex, struct, subprocess, sys, time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "gluttony"))
-import tool_hub
+import tool_hub, real_tools
 
 VAULT_BIN = ROOT / "vault" / "smriti" / "sutra_atoms.trbin"
 RUNTIME_CFG = ROOT / "agent" / "runtime_config.json"
@@ -32,8 +32,32 @@ def safe_math(expr: str):
         return round(v, 6) if isinstance(v, float) else v
     except Exception: return None
 
-def try_tool_call(query: str):
+def try_command(query: str):
     q, omap = query.strip(), tool_hub.load_map()
+    if q == "/status":
+        reg = real_tools.scan()
+        return {"layer": "STATUS", "real_binaries": reg["installed_binaries_count"],
+                "real_py_pkgs": reg["installed_py_pkgs_count"], "gluttony_tools": len(omap),
+                "grand_total_tools": reg["total_real_heavy_tools"] + len(omap)}
+    if q == "/real":
+        reg = real_tools.scan()
+        return {"layer": "L1_REAL", "binaries": sorted(reg["binaries"]), "py_pkgs": sorted(reg["python_pkgs"]),
+                "total": reg["total_real_heavy_tools"]}
+    if q.startswith("/bin "):
+        toks = shlex.split(q[5:].strip())
+        if not toks: return {"layer": "L1_BIN_ERR", "error": "Usage: /bin <binary> [args...]"}
+        return {"layer": "L1_BIN", **real_tools.run_bin(toks[0], toks[1:])}
+    if q.startswith("/quote "):
+        sym = q[7:].strip().upper()
+        try:
+            import yfinance as yf
+            hist = yf.Ticker(sym).history(period="5d")
+            if hist.empty: return {"layer": "L1_QUOTE", "symbol": sym, "error": "no data"}
+            last = hist.iloc[-1]
+            return {"layer": "L1_QUOTE", "symbol": sym, "close": round(float(last["Close"]), 4),
+                    "high": round(float(last["High"]), 4), "low": round(float(last["Low"]), 4)}
+        except Exception as e:
+            return {"layer": "L1_QUOTE_ERR", "symbol": sym, "error": str(e)}
     if q.startswith("/tools"):
         term = q[6:].strip().lower()
         if not term:
@@ -90,7 +114,7 @@ def route_gguf(query: str) -> dict:
     return {"layer": "L3_GGUF", "model": Path(mpath).name, "ms": round((time.perf_counter()-t0)*1000, 1), "answer": p.stdout.strip()[-600:]}
 
 def ask(query: str) -> dict:
-    t = try_tool_call(query)
+    t = try_command(query)
     if t is not None: return t
     mv = safe_math(query)
     if mv is not None: return {"layer": "L1_MATH", "result": mv}
@@ -105,7 +129,9 @@ def ask(query: str) -> dict:
 def main():
     if len(sys.argv) > 1:
         print(json.dumps(ask(" ".join(sys.argv[1:])), indent=2)); return
-    print(f"Tiny Rabbit Nano v3.2 | {len(tool_hub.load_map())} tools | /tools, /run, or fn(args)")
+    st = try_command("/status")
+    print(f"Tiny Rabbit Nano v3.3 | {st['grand_total_tools']} tools ({st['real_binaries']} bins + {st['real_py_pkgs']} libs + {st['gluttony_tools']} organs)")
+    print("Commands: /status | /real | /bin <cmd> [args] | /quote <SYM> | /tools [q] | /run <fn> '[args]' | fn(args)")
     while True:
         try: q = input("TR> ").strip()
         except (EOFError, KeyboardInterrupt): break

@@ -1,0 +1,207 @@
+{
+  "installed_binaries_count": 27,
+  "installed_py_pkgs_count": 3,
+  "total_real_heavy_tools": 30,
+  "binaries": {
+    "r2": {
+      "type": "binary",
+      "category": "reverse_eng",
+      "path": "/data/data/com.termux/files/usr/bin/r2"
+    },
+    "rabin2": {
+      "type": "binary",
+      "category": "reverse_eng",
+      "path": "/data/data/com.termux/files/usr/bin/rabin2"
+    },
+    "rahash2": {
+      "type": "binary",
+      "category": "reverse_eng",
+      "path": "/data/data/com.termux/files/usr/bin/rahash2"
+    },
+    "rasm2": {
+      "type": "binary",
+      "category": "reverse_eng",
+      "path": "/data/data/com.termux/files/usr/bin/rasm2"
+    },
+    "objdump": {
+      "type": "binary",
+      "category": "reverse_eng",
+      "path": "/data/data/com.termux/files/usr/bin/objdump"
+    },
+    "readelf": {
+      "type": "binary",
+      "category": "reverse_eng",
+      "path": "/data/data/com.termux/files/usr/bin/readelf"
+    },
+    "strings": {
+      "type": "binary",
+      "category": "reverse_eng",
+      "path": "/data/data/com.termux/files/usr/bin/strings"
+    },
+    "nm": {
+      "type": "binary",
+      "category": "reverse_eng",
+      "path": "/data/data/com.termux/files/usr/bin/nm"
+    },
+    "strip": {
+      "type": "binary",
+      "category": "reverse_eng",
+      "path": "/data/data/com.termux/files/usr/bin/strip"
+    },
+    "size": {
+      "type": "binary",
+      "category": "reverse_eng",
+      "path": "/data/data/com.termux/files/usr/bin/size"
+    },
+    "gdb": {
+      "type": "binary",
+      "category": "reverse_eng",
+      "path": "/data/data/com.termux/files/usr/bin/gdb"
+    },
+    "strace": {
+      "type": "binary",
+      "category": "reverse_eng",
+      "path": "/data/data/com.termux/files/usr/bin/strace"
+    },
+    "patchelf": {
+      "type": "binary",
+      "category": "reverse_eng",
+      "path": "/data/data/com.termux/files/usr/bin/patchelf"
+    },
+    "xxd": {
+      "type": "binary",
+      "category": "reverse_eng",
+      "path": "/data/data/com.termux/files/usr/bin/xxd"
+    },
+    "file": {
+      "type": "binary",
+      "category": "reverse_eng",
+      "path": "/data/data/com.termux/files/usr/bin/file"
+    },
+    "curl": {
+      "type": "binary",
+      "category": "security_net",
+      "path": "/data/data/com.termux/files/usr/bin/curl"
+    },
+    "ssh": {
+      "type": "binary",
+      "category": "security_net",
+      "path": "/data/data/com.termux/files/usr/bin/ssh"
+    },
+    "unzip": {
+      "type": "binary",
+      "category": "dev_data",
+      "path": "/data/data/com.termux/files/usr/bin/unzip"
+    },
+    "zstd": {
+      "type": "binary",
+      "category": "dev_data",
+      "path": "/data/data/com.termux/files/usr/bin/zstd"
+    },
+    "gh": {
+      "type": "binary",
+      "category": "dev_data",
+      "path": "/data/data/com.termux/files/usr/bin/gh"
+    },
+    "git": {
+      "type": "binary",
+      "category": "dev_data",
+      "path": "/data/data/com.termux/files/usr/bin/git"
+    },
+    "clang": {
+      "type": "binary",
+      "category": "dev_data",
+      "path": "/data/data/com.termux/files/usr/bin/clang"
+    },
+    "clang++": {
+      "type": "binary",
+      "category": "dev_data",
+      "path": "/data/data/com.termux/files/usr/bin/clang++"
+    },
+    "cmake": {
+      "type": "binary",
+      "category": "dev_data",
+      "path": "/data/data/com.termux/files/usr/bin/cmake"
+    },
+    "make": {
+      "type": "binary",
+      "category": "dev_data",
+      "path": "/data/data/com.termux/files/usr/bin/make"
+    },
+    "ninja": {
+      "type": "binary",
+      "category": "dev_data",
+      "path": "/data/data/com.termux/files/usr/bin/ninja"
+    },
+    "python3": {
+      "type": "binary",
+      "category": "dev_data",
+      "path": "/data/data/com.termux/files/usr/bin/python3"
+    }
+  },
+  "python_pkgs": {
+    "numpy": {
+      "type": "python_pkg",
+      "category": "trading_quant",
+      "origin": "/data/data/com.termux/files/usr/lib/python3.14/site-packages/numpy/__init__.py"
+    },
+    "PIL": {
+      "type": "python_pkg",
+      "category": "media_game_py",
+      "origin": "/data/data/com.termux/files/usr/lib/python3.14/site-packages/PIL/__init__.py"
+    },
+    "cryptography": {
+      "type": "python_pkg",
+      "category": "security_web_py",
+      "origin": "/data/data/com.termux/files/usr/lib/python3.14/site-packages/cryptography/__init__.py"
+    }
+  },
+  "missing_binaries": [
+    "nmap",
+    "openssl",
+    "exiftool",
+    "dig",
+    "nslookup",
+    "whois",
+    "nc",
+    "wget",
+    "gpg",
+    "socat",
+    "age",
+    "ffmpeg",
+    "ffprobe",
+    "sox",
+    "magick",
+    "convert",
+    "dot",
+    "mediainfo",
+    "yt-dlp",
+    "sqlite3",
+    "jq",
+    "rg",
+    "fd",
+    "fzf",
+    "bat",
+    "tree",
+    "htop",
+    "tmux",
+    "zip",
+    "7z",
+    "lz4",
+    "node",
+    "npm"
+  ],
+  "missing_py_pkgs": [
+    "yfinance",
+    "ta",
+    "ccxt",
+    "sympy",
+    "elftools",
+    "pefile",
+    "trimesh",
+    "pydub",
+    "requests",
+    "bs4",
+    "rich"
+  ]
+}
