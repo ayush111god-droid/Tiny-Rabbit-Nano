@@ -1,56 +1,55 @@
 #!/usr/bin/env python3
-import argparse, glob, hashlib, json, pathlib, shutil, subprocess, time
-
-GIB = 1024 ** 3; SD_CAP = 15 * GIB; T_CAP = 3 * GIB; C32K = 32768
-def align32k(n): return ((n + C32K - 1) // C32K) * C32K
-def temp_mc():
-    vs = []
-    for p in glob.glob("/sys/class/thermal/thermal_zone*/temp"):
-        try:
-            v = int(pathlib.Path(p).read_text().strip())
-            if 10000 <= v <= 100000: vs.append(v)
-        except Exception: pass
-    return max(vs) if vs else 36000
-def query(lbin, mp, prompt, thr):
-    p = subprocess.run([lbin, "-m", mp, "-p", prompt, "-n", "16", "-t", str(thr),
-                        "--temp", "0.0", "--no-display-prompt"], capture_output=True, text=True, timeout=60)
-    return (p.stdout or "").strip()
-def match(pred, exp):
-    lo, ex = pred.strip().lower(), exp.lower()
-    return ex == lo or ex in lo.split()[:6]
-def run(models, lbin, golden, out_dir, dry=False):
-    tasks = json.loads(pathlib.Path(golden).read_text())
-    out = pathlib.Path(out_dir); out.mkdir(parents=True, exist_ok=True)
-    seen, rep = set(), {"teachers": [], "total_sd_bytes": 0, "sd_cap_bytes": SD_CAP}
-    for i, mp in enumerate(models[:5], 1):
-        tm = temp_mc()
-        if tm > 45000 and not dry:
-            print(f"[THERMAL PAUSE {tm/1000:.1f}C] Cooling 15s..."); time.sleep(15)
-        thr = 2 if tm >= 41000 else 4
-        kept, ok_n = [], 0
-        for t in tasks:
-            pred = t["answer"] if dry else query(lbin, mp, t["prompt"], thr)
-            if match(pred, t["answer"]):
-                ok_n += 1
-                h = hashlib.sha256(f"{t['id']}:{t['answer']}".encode()).hexdigest()[:16]
-                if h not in seen:
-                    seen.add(h); kept.append({"id": t["id"], "domain": t["domain"], "ans": t["answer"], "teacher": i, "h": h})
-        pm = int((ok_n * 1000) / len(tasks))
-        pay = "\n".join(json.dumps(x) for x in kept) + ("\n" if kept else "")
-        (out / f"teacher_{i}_distilled.jsonl").write_text(pay)
-        aln = align32k(len(pay.encode()))
-        adm = (pm >= 850) and (aln <= T_CAP) and (rep["total_sd_bytes"] + aln <= SD_CAP)
-        if adm: rep["total_sd_bytes"] += aln
-        rep["teachers"].append({"id": i, "model": str(mp), "passed": ok_n, "total": len(tasks),
-                                "pramana_pm": pm, "new_facts": len(kept), "aligned_b": aln, "admitted": adm})
-        print(f"T{i} ({pathlib.Path(mp).name}): {ok_n}/{len(tasks)} ({pm/10:.1f}%) | new={len(kept)} | admitted={adm}")
-    (out / "campaign_report.json").write_text(json.dumps(rep, indent=2) + "\n")
-    print(f"Report saved | SD used: {rep['total_sd_bytes']} / {SD_CAP} B")
-if __name__ == "__main__":
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--models", nargs="+", default=["m1.gguf","m2.gguf","m3.gguf","m4.gguf","m5.gguf"])
-    ap.add_argument("--llama-bin", default=shutil.which("llama-cli") or "llama-cli")
-    ap.add_argument("--golden", default="agent/golden_50.json")
-    ap.add_argument("--out", default="gluttony/shards")
-    ap.add_argument("--dry-run", action="store_true")
-    a = ap.parse_args(); run(a.models, a.llama_bin, a.golden, a.out, a.dry_run)
+import argparse,hashlib,json,os,pathlib as P,subprocess as S,time
+def tmp():
+ for z in sorted(P.Path("/sys/class/thermal").glob("thermal_zone*/temp")):
+  try:
+   v=int(z.read_text().strip());v=v/1000 if v>200 else float(v)
+   if 15<v<110:return round(v,1)
+  except Exception:pass
+ return 35.0
+def pick_flags(lbin):
+ h=S.run([lbin,"--help"],capture_output=True,text=True,timeout=15)
+ txt=(h.stdout or "")+(h.stderr or "")
+ fl=["--temp","0.0"]
+ if "--no-display-prompt" in txt:fl.append("--no-display-prompt")
+ if "--single-turn" in txt:fl.append("--single-turn")
+ elif "-no-cnv" in txt:fl.append("-no-cnv")
+ return fl
+def ask(lbin,fl,mp,pr,thr):
+ cmd=[lbin,"-m",mp,"-p",pr,"-n","16","-t",str(thr)]+fl
+ p=S.run(cmd,stdin=S.DEVNULL,capture_output=True,text=True,timeout=90)
+ return (p.stdout or "").strip()
+def run(cfg_p,golden_p,out_d,limit,dry):
+ cfg=json.loads(P.Path(cfg_p).read_text())
+ lbin,mods=cfg.get("runner",""),cfg.get("models",[])
+ if not dry and not lbin:raise SystemExit("No runner in runtime_config.json. Build llama-cli & re-run auto_adapt.py")
+ tasks=json.loads(P.Path(golden_p).read_text())[:limit]
+ out=P.Path(out_d);out.mkdir(parents=True,exist_ok=True)
+ fl=[] if dry else pick_flags(lbin)
+ rep,seen={"ts":int(time.time()),"dry":dry,"limit":len(tasks),"teachers":[]},set()
+ for m in mods:
+  ok,lines=0,[]
+  for t in tasks:
+   tc=tmp()
+   while tc>=45.0:print(f"[THERMAL {tc}C] cooling 15s...");time.sleep(15);tc=tmp()
+   thr=2 if tc>=41.0 else max(2,min(4,cfg.get("cpu",4)//2))
+   pred=t["answer"] if dry else ask(lbin,fl,m["path"],t["prompt"],thr)
+   hit=t["answer"].lower() in pred.lower()
+   ok+=int(hit)
+   h=hashlib.sha256((t["prompt"]+"|"+pred).encode()).hexdigest()
+   if hit and h not in seen:
+    seen.add(h);lines.append(json.dumps({"id":t.get("id",0),"cat":t.get("cat",t.get("category","gen")),"prompt":t["prompt"],"resp":pred,"src":m["name"]}))
+  pct=round(100.0*ok/max(1,len(tasks)),1)
+  stem=P.Path(m["name"]).stem
+  (out/f"{stem}_distilled.jsonl").write_text("\n".join(lines)+("\n" if lines else ""))
+  row={"model":m["name"],"mb":m["mb"],"score":f"{ok}/{len(tasks)}","pct":pct,"gate":"PASS" if pct>=85.0 else "BELOW_GATE","kept":len(lines)}
+  rep["teachers"].append(row);print(json.dumps(row))
+ (out/"campaign_report.json").write_text(json.dumps(rep,indent=2))
+if __name__=="__main__":
+ ap=argparse.ArgumentParser()
+ ap.add_argument("--cfg",default="agent/runtime_config.json")
+ ap.add_argument("--golden",default="agent/golden_50.json")
+ ap.add_argument("--out",default="gluttony/shards")
+ ap.add_argument("--limit",type=int,default=50)
+ ap.add_argument("--dry-run",action="store_true")
+ a=ap.parse_args();run(a.cfg,a.golden,a.out,a.limit,a.dry_run)
