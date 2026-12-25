@@ -1,0 +1,1086 @@
+{
+  "total": 216,
+  "categories": 12,
+  "tools": [
+    {
+      "id": "T001",
+      "cat": "gguf_weight",
+      "name": "gguf_weight.parse_v2"
+    },
+    {
+      "id": "T002",
+      "cat": "gguf_weight",
+      "name": "gguf_weight.parse_v3"
+    },
+    {
+      "id": "T003",
+      "cat": "gguf_weight",
+      "name": "gguf_weight.dequant_f32"
+    },
+    {
+      "id": "T004",
+      "cat": "gguf_weight",
+      "name": "gguf_weight.dequant_f16"
+    },
+    {
+      "id": "T005",
+      "cat": "gguf_weight",
+      "name": "gguf_weight.dequant_q4_0"
+    },
+    {
+      "id": "T006",
+      "cat": "gguf_weight",
+      "name": "gguf_weight.dequant_q8_0"
+    },
+    {
+      "id": "T007",
+      "cat": "gguf_weight",
+      "name": "gguf_weight.dequant_q4_k"
+    },
+    {
+      "id": "T008",
+      "cat": "gguf_weight",
+      "name": "gguf_weight.absmean_b158"
+    },
+    {
+      "id": "T009",
+      "cat": "gguf_weight",
+      "name": "gguf_weight.pack_base3"
+    },
+    {
+      "id": "T010",
+      "cat": "gguf_weight",
+      "name": "gguf_weight.unpack_base3"
+    },
+    {
+      "id": "T011",
+      "cat": "gguf_weight",
+      "name": "gguf_weight.bitlinear_mv"
+    },
+    {
+      "id": "T012",
+      "cat": "gguf_weight",
+      "name": "gguf_weight.cosine_sim"
+    },
+    {
+      "id": "T013",
+      "cat": "gguf_weight",
+      "name": "gguf_weight.sqnr_db"
+    },
+    {
+      "id": "T014",
+      "cat": "gguf_weight",
+      "name": "gguf_weight.sparsity_calc"
+    },
+    {
+      "id": "T015",
+      "cat": "gguf_weight",
+      "name": "gguf_weight.tensor_bounds"
+    },
+    {
+      "id": "T016",
+      "cat": "gguf_weight",
+      "name": "gguf_weight.weight_fuse"
+    },
+    {
+      "id": "T017",
+      "cat": "gguf_weight",
+      "name": "gguf_weight.isotope_verify"
+    },
+    {
+      "id": "T018",
+      "cat": "gguf_weight",
+      "name": "gguf_weight.donor_purge"
+    },
+    {
+      "id": "T019",
+      "cat": "ancient_filter",
+      "name": "ancient_filter.panini_sutra"
+    },
+    {
+      "id": "T020",
+      "cat": "ancient_filter",
+      "name": "ancient_filter.anuvritti_dedup"
+    },
+    {
+      "id": "T021",
+      "cat": "ancient_filter",
+      "name": "ancient_filter.apavada_simhash"
+    },
+    {
+      "id": "T022",
+      "cat": "ancient_filter",
+      "name": "ancient_filter.pingala_entropy"
+    },
+    {
+      "id": "T023",
+      "cat": "ancient_filter",
+      "name": "ancient_filter.navya_pramana"
+    },
+    {
+      "id": "T024",
+      "cat": "ancient_filter",
+      "name": "ancient_filter.catuskoti_tag"
+    },
+    {
+      "id": "T025",
+      "cat": "ancient_filter",
+      "name": "ancient_filter.katapayadi_hash"
+    },
+    {
+      "id": "T026",
+      "cat": "ancient_filter",
+      "name": "ancient_filter.aryabhata_num"
+    },
+    {
+      "id": "T027",
+      "cat": "ancient_filter",
+      "name": "ancient_filter.madhava_sqnr"
+    },
+    {
+      "id": "T028",
+      "cat": "ancient_filter",
+      "name": "ancient_filter.sulba_ast"
+    },
+    {
+      "id": "T029",
+      "cat": "ancient_filter",
+      "name": "ancient_filter.melakarta_dom"
+    },
+    {
+      "id": "T030",
+      "cat": "ancient_filter",
+      "name": "ancient_filter.titans_surprise"
+    },
+    {
+      "id": "T031",
+      "cat": "ancient_filter",
+      "name": "ancient_filter.ghanapatha_crc"
+    },
+    {
+      "id": "T032",
+      "cat": "ancient_filter",
+      "name": "ancient_filter.kalachakra_ts"
+    },
+    {
+      "id": "T033",
+      "cat": "ancient_filter",
+      "name": "ancient_filter.chanakya_sec"
+    },
+    {
+      "id": "T034",
+      "cat": "ancient_filter",
+      "name": "ancient_filter.vajra_route"
+    },
+    {
+      "id": "T035",
+      "cat": "ancient_filter",
+      "name": "ancient_filter.stopword_strip"
+    },
+    {
+      "id": "T036",
+      "cat": "ancient_filter",
+      "name": "ancient_filter.triple_extract"
+    },
+    {
+      "id": "T037",
+      "cat": "code_adapt",
+      "name": "code_adapt.py_ast_scan"
+    },
+    {
+      "id": "T038",
+      "cat": "code_adapt",
+      "name": "code_adapt.cpp_sig_scan"
+    },
+    {
+      "id": "T039",
+      "cat": "code_adapt",
+      "name": "code_adapt.license_check"
+    },
+    {
+      "id": "T040",
+      "cat": "code_adapt",
+      "name": "code_adapt.plugin_tok"
+    },
+    {
+      "id": "T041",
+      "cat": "code_adapt",
+      "name": "code_adapt.plugin_quant"
+    },
+    {
+      "id": "T042",
+      "cat": "code_adapt",
+      "name": "code_adapt.plugin_seq"
+    },
+    {
+      "id": "T043",
+      "cat": "code_adapt",
+      "name": "code_adapt.plugin_ret"
+    },
+    {
+      "id": "T044",
+      "cat": "code_adapt",
+      "name": "code_adapt.plugin_tool"
+    },
+    {
+      "id": "T045",
+      "cat": "code_adapt",
+      "name": "code_adapt.clang_gate"
+    },
+    {
+      "id": "T046",
+      "cat": "code_adapt",
+      "name": "code_adapt.auto_rollback"
+    },
+    {
+      "id": "T047",
+      "cat": "code_adapt",
+      "name": "code_adapt.diff_patch"
+    },
+    {
+      "id": "T048",
+      "cat": "code_adapt",
+      "name": "code_adapt.symbol_count"
+    },
+    {
+      "id": "T049",
+      "cat": "code_adapt",
+      "name": "code_adapt.dep_audit"
+    },
+    {
+      "id": "T050",
+      "cat": "code_adapt",
+      "name": "code_adapt.header_guard"
+    },
+    {
+      "id": "T051",
+      "cat": "code_adapt",
+      "name": "code_adapt.unsafe_c_scan"
+    },
+    {
+      "id": "T052",
+      "cat": "code_adapt",
+      "name": "code_adapt.dead_code_find"
+    },
+    {
+      "id": "T053",
+      "cat": "code_adapt",
+      "name": "code_adapt.bench_runner"
+    },
+    {
+      "id": "T054",
+      "cat": "code_adapt",
+      "name": "code_adapt.slot_alloc"
+    },
+    {
+      "id": "T055",
+      "cat": "crypto_sec",
+      "name": "crypto_sec.sha256_hash"
+    },
+    {
+      "id": "T056",
+      "cat": "crypto_sec",
+      "name": "crypto_sec.aes256_ctr"
+    },
+    {
+      "id": "T057",
+      "cat": "crypto_sec",
+      "name": "crypto_sec.aes256_block"
+    },
+    {
+      "id": "T058",
+      "cat": "crypto_sec",
+      "name": "crypto_sec.crc32_seal"
+    },
+    {
+      "id": "T059",
+      "cat": "crypto_sec",
+      "name": "crypto_sec.crc16_ccitt"
+    },
+    {
+      "id": "T060",
+      "cat": "crypto_sec",
+      "name": "crypto_sec.hmac_verify"
+    },
+    {
+      "id": "T061",
+      "cat": "crypto_sec",
+      "name": "crypto_sec.key_zeroize"
+    },
+    {
+      "id": "T062",
+      "cat": "crypto_sec",
+      "name": "crypto_sec.secret_scan"
+    },
+    {
+      "id": "T063",
+      "cat": "crypto_sec",
+      "name": "crypto_sec.owner_lock"
+    },
+    {
+      "id": "T064",
+      "cat": "crypto_sec",
+      "name": "crypto_sec.ota_verify"
+    },
+    {
+      "id": "T065",
+      "cat": "crypto_sec",
+      "name": "crypto_sec.sandbox_gas"
+    },
+    {
+      "id": "T066",
+      "cat": "crypto_sec",
+      "name": "crypto_sec.wal_checksum"
+    },
+    {
+      "id": "T067",
+      "cat": "crypto_sec",
+      "name": "crypto_sec.nonce_gen"
+    },
+    {
+      "id": "T068",
+      "cat": "crypto_sec",
+      "name": "crypto_sec.const_time_eq"
+    },
+    {
+      "id": "T069",
+      "cat": "crypto_sec",
+      "name": "crypto_sec.salt_mix"
+    },
+    {
+      "id": "T070",
+      "cat": "crypto_sec",
+      "name": "crypto_sec.cert_pin"
+    },
+    {
+      "id": "T071",
+      "cat": "crypto_sec",
+      "name": "crypto_sec.mag_encrypt"
+    },
+    {
+      "id": "T072",
+      "cat": "crypto_sec",
+      "name": "crypto_sec.mag_decrypt"
+    },
+    {
+      "id": "T073",
+      "cat": "binary_pack",
+      "name": "binary_pack.chakra_hdr32"
+    },
+    {
+      "id": "T074",
+      "cat": "binary_pack",
+      "name": "binary_pack.slab_seek"
+    },
+    {
+      "id": "T075",
+      "cat": "binary_pack",
+      "name": "binary_pack.lz4_frame"
+    },
+    {
+      "id": "T076",
+      "cat": "binary_pack",
+      "name": "binary_pack.zlib_pack"
+    },
+    {
+      "id": "T077",
+      "cat": "binary_pack",
+      "name": "binary_pack.varint_enc"
+    },
+    {
+      "id": "T078",
+      "cat": "binary_pack",
+      "name": "binary_pack.varint_dec"
+    },
+    {
+      "id": "T079",
+      "cat": "binary_pack",
+      "name": "binary_pack.cobs_enc"
+    },
+    {
+      "id": "T080",
+      "cat": "binary_pack",
+      "name": "binary_pack.cobs_dec"
+    },
+    {
+      "id": "T081",
+      "cat": "binary_pack",
+      "name": "binary_pack.rle_zero"
+    },
+    {
+      "id": "T082",
+      "cat": "binary_pack",
+      "name": "binary_pack.bloom_add"
+    },
+    {
+      "id": "T083",
+      "cat": "binary_pack",
+      "name": "binary_pack.bloom_test"
+    },
+    {
+      "id": "T084",
+      "cat": "binary_pack",
+      "name": "binary_pack.hdc_2048"
+    },
+    {
+      "id": "T085",
+      "cat": "binary_pack",
+      "name": "binary_pack.hdc_hamming"
+    },
+    {
+      "id": "T086",
+      "cat": "binary_pack",
+      "name": "binary_pack.popcnt_fast"
+    },
+    {
+      "id": "T087",
+      "cat": "binary_pack",
+      "name": "binary_pack.bit_rank"
+    },
+    {
+      "id": "T088",
+      "cat": "binary_pack",
+      "name": "binary_pack.bit_unrank"
+    },
+    {
+      "id": "T089",
+      "cat": "binary_pack",
+      "name": "binary_pack.hex_dump"
+    },
+    {
+      "id": "T090",
+      "cat": "binary_pack",
+      "name": "binary_pack.endian_swap"
+    },
+    {
+      "id": "T091",
+      "cat": "math_symbolic",
+      "name": "math_symbolic.vedic_mul"
+    },
+    {
+      "id": "T092",
+      "cat": "math_symbolic",
+      "name": "math_symbolic.heron_sqrt"
+    },
+    {
+      "id": "T093",
+      "cat": "math_symbolic",
+      "name": "math_symbolic.bakhshali_rsqrt"
+    },
+    {
+      "id": "T094",
+      "cat": "math_symbolic",
+      "name": "math_symbolic.madhava_sin"
+    },
+    {
+      "id": "T095",
+      "cat": "math_symbolic",
+      "name": "math_symbolic.madhava_cos"
+    },
+    {
+      "id": "T096",
+      "cat": "math_symbolic",
+      "name": "math_symbolic.madhava_atan"
+    },
+    {
+      "id": "T097",
+      "cat": "math_symbolic",
+      "name": "math_symbolic.kuttaka_gcd"
+    },
+    {
+      "id": "T098",
+      "cat": "math_symbolic",
+      "name": "math_symbolic.chakravala"
+    },
+    {
+      "id": "T099",
+      "cat": "math_symbolic",
+      "name": "math_symbolic.mod_inv"
+    },
+    {
+      "id": "T100",
+      "cat": "math_symbolic",
+      "name": "math_symbolic.crt_pack"
+    },
+    {
+      "id": "T101",
+      "cat": "math_symbolic",
+      "name": "math_symbolic.fixed_q16"
+    },
+    {
+      "id": "T102",
+      "cat": "math_symbolic",
+      "name": "math_symbolic.matrix_add"
+    },
+    {
+      "id": "T103",
+      "cat": "math_symbolic",
+      "name": "math_symbolic.dot_prod"
+    },
+    {
+      "id": "T104",
+      "cat": "math_symbolic",
+      "name": "math_symbolic.l1_norm"
+    },
+    {
+      "id": "T105",
+      "cat": "math_symbolic",
+      "name": "math_symbolic.l2_norm"
+    },
+    {
+      "id": "T106",
+      "cat": "math_symbolic",
+      "name": "math_symbolic.softmax_int"
+    },
+    {
+      "id": "T107",
+      "cat": "math_symbolic",
+      "name": "math_symbolic.rmsnorm_fast"
+    },
+    {
+      "id": "T108",
+      "cat": "math_symbolic",
+      "name": "math_symbolic.prime_sieve"
+    },
+    {
+      "id": "T109",
+      "cat": "memory_vault",
+      "name": "memory_vault.smriti_put"
+    },
+    {
+      "id": "T110",
+      "cat": "memory_vault",
+      "name": "memory_vault.smriti_get"
+    },
+    {
+      "id": "T111",
+      "cat": "memory_vault",
+      "name": "memory_vault.mag_put"
+    },
+    {
+      "id": "T112",
+      "cat": "memory_vault",
+      "name": "memory_vault.mag_get"
+    },
+    {
+      "id": "T113",
+      "cat": "memory_vault",
+      "name": "memory_vault.episodic_log"
+    },
+    {
+      "id": "T114",
+      "cat": "memory_vault",
+      "name": "memory_vault.semantic_link"
+    },
+    {
+      "id": "T115",
+      "cat": "memory_vault",
+      "name": "memory_vault.proc_skill"
+    },
+    {
+      "id": "T116",
+      "cat": "memory_vault",
+      "name": "memory_vault.curiosity_add"
+    },
+    {
+      "id": "T117",
+      "cat": "memory_vault",
+      "name": "memory_vault.wal_append"
+    },
+    {
+      "id": "T118",
+      "cat": "memory_vault",
+      "name": "memory_vault.wal_replay"
+    },
+    {
+      "id": "T119",
+      "cat": "memory_vault",
+      "name": "memory_vault.golden_seed"
+    },
+    {
+      "id": "T120",
+      "cat": "memory_vault",
+      "name": "memory_vault.mitosis_clone"
+    },
+    {
+      "id": "T121",
+      "cat": "memory_vault",
+      "name": "memory_vault.loci_route"
+    },
+    {
+      "id": "T122",
+      "cat": "memory_vault",
+      "name": "memory_vault.decay_prune"
+    },
+    {
+      "id": "T123",
+      "cat": "memory_vault",
+      "name": "memory_vault.salience_rank"
+    },
+    {
+      "id": "T124",
+      "cat": "memory_vault",
+      "name": "memory_vault.graph_walk"
+    },
+    {
+      "id": "T125",
+      "cat": "memory_vault",
+      "name": "memory_vault.fts_search"
+    },
+    {
+      "id": "T126",
+      "cat": "memory_vault",
+      "name": "memory_vault.vault_compact"
+    },
+    {
+      "id": "T127",
+      "cat": "online_harvest",
+      "name": "online_harvest.gh_clone"
+    },
+    {
+      "id": "T128",
+      "cat": "online_harvest",
+      "name": "online_harvest.gh_api_meta"
+    },
+    {
+      "id": "T129",
+      "cat": "online_harvest",
+      "name": "online_harvest.hf_gguf_hunt"
+    },
+    {
+      "id": "T130",
+      "cat": "online_harvest",
+      "name": "online_harvest.hf_range_dl"
+    },
+    {
+      "id": "T131",
+      "cat": "online_harvest",
+      "name": "online_harvest.reddit_json"
+    },
+    {
+      "id": "T132",
+      "cat": "online_harvest",
+      "name": "online_harvest.arxiv_abs"
+    },
+    {
+      "id": "T133",
+      "cat": "online_harvest",
+      "name": "online_harvest.wiki_summary"
+    },
+    {
+      "id": "T134",
+      "cat": "online_harvest",
+      "name": "online_harvest.rss_fetch"
+    },
+    {
+      "id": "T135",
+      "cat": "online_harvest",
+      "name": "online_harvest.html_strip"
+    },
+    {
+      "id": "T136",
+      "cat": "online_harvest",
+      "name": "online_harvest.robots_check"
+    },
+    {
+      "id": "T137",
+      "cat": "online_harvest",
+      "name": "online_harvest.rate_limit"
+    },
+    {
+      "id": "T138",
+      "cat": "online_harvest",
+      "name": "online_harvest.etag_cache"
+    },
+    {
+      "id": "T139",
+      "cat": "online_harvest",
+      "name": "online_harvest.sha_resume"
+    },
+    {
+      "id": "T140",
+      "cat": "online_harvest",
+      "name": "online_harvest.inbox_watch"
+    },
+    {
+      "id": "T141",
+      "cat": "online_harvest",
+      "name": "online_harvest.archive_unpack"
+    },
+    {
+      "id": "T142",
+      "cat": "online_harvest",
+      "name": "online_harvest.url_sanitize"
+    },
+    {
+      "id": "T143",
+      "cat": "online_harvest",
+      "name": "online_harvest.json_stream"
+    },
+    {
+      "id": "T144",
+      "cat": "online_harvest",
+      "name": "online_harvest.jsonl_merge"
+    },
+    {
+      "id": "T145",
+      "cat": "esp32_hw",
+      "name": "esp32_hw.uart_921k"
+    },
+    {
+      "id": "T146",
+      "cat": "esp32_hw",
+      "name": "esp32_hw.vc02_115k"
+    },
+    {
+      "id": "T147",
+      "cat": "esp32_hw",
+      "name": "esp32_hw.vc02_sniff"
+    },
+    {
+      "id": "T148",
+      "cat": "esp32_hw",
+      "name": "esp32_hw.sd_mmc_1bit"
+    },
+    {
+      "id": "T149",
+      "cat": "esp32_hw",
+      "name": "esp32_hw.psram_pool"
+    },
+    {
+      "id": "T150",
+      "cat": "esp32_hw",
+      "name": "esp32_hw.gpio_guard"
+    },
+    {
+      "id": "T151",
+      "cat": "esp32_hw",
+      "name": "esp32_hw.pwm_drive"
+    },
+    {
+      "id": "T152",
+      "cat": "esp32_hw",
+      "name": "esp32_hw.i2c_scan"
+    },
+    {
+      "id": "T153",
+      "cat": "esp32_hw",
+      "name": "esp32_hw.spi_lock"
+    },
+    {
+      "id": "T154",
+      "cat": "esp32_hw",
+      "name": "esp32_hw.tmr_vote"
+    },
+    {
+      "id": "T155",
+      "cat": "esp32_hw",
+      "name": "esp32_hw.watchdog_hb"
+    },
+    {
+      "id": "T156",
+      "cat": "esp32_hw",
+      "name": "esp32_hw.en_rst_pulse"
+    },
+    {
+      "id": "T157",
+      "cat": "esp32_hw",
+      "name": "esp32_hw.triguna_sleep"
+    },
+    {
+      "id": "T158",
+      "cat": "esp32_hw",
+      "name": "esp32_hw.rtc_sync"
+    },
+    {
+      "id": "T159",
+      "cat": "esp32_hw",
+      "name": "esp32_hw.ap_webui"
+    },
+    {
+      "id": "T160",
+      "cat": "esp32_hw",
+      "name": "esp32_hw.ota_ab_swap"
+    },
+    {
+      "id": "T161",
+      "cat": "esp32_hw",
+      "name": "esp32_hw.brownout_chk"
+    },
+    {
+      "id": "T162",
+      "cat": "esp32_hw",
+      "name": "esp32_hw.cam_pwdn"
+    },
+    {
+      "id": "T163",
+      "cat": "multimodal",
+      "name": "multimodal.bmp_strip"
+    },
+    {
+      "id": "T164",
+      "cat": "multimodal",
+      "name": "multimodal.svg_emit"
+    },
+    {
+      "id": "T165",
+      "cat": "multimodal",
+      "name": "multimodal.girih_tile"
+    },
+    {
+      "id": "T166",
+      "cat": "multimodal",
+      "name": "multimodal.talamana_grid"
+    },
+    {
+      "id": "T167",
+      "cat": "multimodal",
+      "name": "multimodal.stl_mesh"
+    },
+    {
+      "id": "T168",
+      "cat": "multimodal",
+      "name": "multimodal.glb_pack"
+    },
+    {
+      "id": "T169",
+      "cat": "multimodal",
+      "name": "multimodal.sdf_normal"
+    },
+    {
+      "id": "T170",
+      "cat": "multimodal",
+      "name": "multimodal.wav_emit"
+    },
+    {
+      "id": "T171",
+      "cat": "multimodal",
+      "name": "multimodal.adpcm_4bit"
+    },
+    {
+      "id": "T172",
+      "cat": "multimodal",
+      "name": "multimodal.raga_synth"
+    },
+    {
+      "id": "T173",
+      "cat": "multimodal",
+      "name": "multimodal.diphone_join"
+    },
+    {
+      "id": "T174",
+      "cat": "multimodal",
+      "name": "multimodal.lipi_ocr"
+    },
+    {
+      "id": "T175",
+      "cat": "multimodal",
+      "name": "multimodal.kreeda_tile"
+    },
+    {
+      "id": "T176",
+      "cat": "multimodal",
+      "name": "multimodal.raycast_25d"
+    },
+    {
+      "id": "T177",
+      "cat": "multimodal",
+      "name": "multimodal.lut_grade"
+    },
+    {
+      "id": "T178",
+      "cat": "multimodal",
+      "name": "multimodal.sprite_pack"
+    },
+    {
+      "id": "T179",
+      "cat": "multimodal",
+      "name": "multimodal.frame_xor"
+    },
+    {
+      "id": "T180",
+      "cat": "multimodal",
+      "name": "multimodal.ui_schema"
+    },
+    {
+      "id": "T181",
+      "cat": "self_evolve",
+      "name": "self_evolve.map_elites"
+    },
+    {
+      "id": "T182",
+      "cat": "self_evolve",
+      "name": "self_evolve.ablation_test"
+    },
+    {
+      "id": "T183",
+      "cat": "self_evolve",
+      "name": "self_evolve.self_play"
+    },
+    {
+      "id": "T184",
+      "cat": "self_evolve",
+      "name": "self_evolve.ars_magna"
+    },
+    {
+      "id": "T185",
+      "cat": "self_evolve",
+      "name": "self_evolve.socratic_chk"
+    },
+    {
+      "id": "T186",
+      "cat": "self_evolve",
+      "name": "self_evolve.red_team_run"
+    },
+    {
+      "id": "T187",
+      "cat": "self_evolve",
+      "name": "self_evolve.fuzz_input"
+    },
+    {
+      "id": "T188",
+      "cat": "self_evolve",
+      "name": "self_evolve.oom_guard"
+    },
+    {
+      "id": "T189",
+      "cat": "self_evolve",
+      "name": "self_evolve.regress_suite"
+    },
+    {
+      "id": "T190",
+      "cat": "self_evolve",
+      "name": "self_evolve.score_delta"
+    },
+    {
+      "id": "T191",
+      "cat": "self_evolve",
+      "name": "self_evolve.e1801_host"
+    },
+    {
+      "id": "T192",
+      "cat": "self_evolve",
+      "name": "self_evolve.e1802_gluttony"
+    },
+    {
+      "id": "T193",
+      "cat": "self_evolve",
+      "name": "self_evolve.e1803_code"
+    },
+    {
+      "id": "T194",
+      "cat": "self_evolve",
+      "name": "self_evolve.e1804_crusher"
+    },
+    {
+      "id": "T195",
+      "cat": "self_evolve",
+      "name": "self_evolve.manifest_sync"
+    },
+    {
+      "id": "T196",
+      "cat": "self_evolve",
+      "name": "self_evolve.cli_dispatch"
+    },
+    {
+      "id": "T197",
+      "cat": "self_evolve",
+      "name": "self_evolve.report_emit"
+    },
+    {
+      "id": "T198",
+      "cat": "self_evolve",
+      "name": "self_evolve.git_sync"
+    },
+    {
+      "id": "T199",
+      "cat": "mobile_sys",
+      "name": "mobile_sys.cpu_probe"
+    },
+    {
+      "id": "T200",
+      "cat": "mobile_sys",
+      "name": "mobile_sys.ram_probe"
+    },
+    {
+      "id": "T201",
+      "cat": "mobile_sys",
+      "name": "mobile_sys.disk_probe"
+    },
+    {
+      "id": "T202",
+      "cat": "mobile_sys",
+      "name": "mobile_sys.temp_probe"
+    },
+    {
+      "id": "T203",
+      "cat": "mobile_sys",
+      "name": "mobile_sys.thermal_pause"
+    },
+    {
+      "id": "T204",
+      "cat": "mobile_sys",
+      "name": "mobile_sys.nice_19"
+    },
+    {
+      "id": "T205",
+      "cat": "mobile_sys",
+      "name": "mobile_sys.thread_scale"
+    },
+    {
+      "id": "T206",
+      "cat": "mobile_sys",
+      "name": "mobile_sys.ctx_scale"
+    },
+    {
+      "id": "T207",
+      "cat": "mobile_sys",
+      "name": "mobile_sys.storage_mode"
+    },
+    {
+      "id": "T208",
+      "cat": "mobile_sys",
+      "name": "mobile_sys.llama_srv_boot"
+    },
+    {
+      "id": "T209",
+      "cat": "mobile_sys",
+      "name": "mobile_sys.llama_srv_stop"
+    },
+    {
+      "id": "T210",
+      "cat": "mobile_sys",
+      "name": "mobile_sys.proc_reap"
+    },
+    {
+      "id": "T211",
+      "cat": "mobile_sys",
+      "name": "mobile_sys.termux_perm"
+    },
+    {
+      "id": "T212",
+      "cat": "mobile_sys",
+      "name": "mobile_sys.battery_chk"
+    },
+    {
+      "id": "T213",
+      "cat": "mobile_sys",
+      "name": "mobile_sys.ram_settle"
+    },
+    {
+      "id": "T214",
+      "cat": "mobile_sys",
+      "name": "mobile_sys.log_rotate"
+    },
+    {
+      "id": "T215",
+      "cat": "mobile_sys",
+      "name": "mobile_sys.env_check"
+    },
+    {
+      "id": "T216",
+      "cat": "mobile_sys",
+      "name": "mobile_sys.health_ping"
+    }
+  ]
+}
