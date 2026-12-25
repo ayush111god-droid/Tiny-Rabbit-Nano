@@ -12,7 +12,7 @@ p.write_text(f'#pragma once\n#include <cstdint>\nnamespace tr::evolved{{\n'
  f'struct GluttonyE1802{{\n'
  f' static constexpr uint32_t kTeachers={len(ts)},kPassed={passed},kDistilledRows={tot_kept},kTopPctX10={best_pct};\n'
  f' static constexpr const char* kTopTeacher="{best}";\n}};\n'
- f'inline bool e1802_check(){{return GluttonyE1802::kTeachers>=1 && GluttonyE1802::kTopPctX10<=1000;}}\n}}\n')
+ f'inline bool e1802_check(){{return GluttonyE1802::kTeachers>=1 && GluttonyE1802::kDistilledRows>=1 && GluttonyE1802::kTopPctX10>=500;}}\n}}\n')
 cc=U.which("clang++") or U.which("g++")
 st="no_compiler"
 if cc:

@@ -1,58 +1,64 @@
 {
-  "ts": 1798165814,
+  "ts": 1798168805,
   "top_teacher": "anchor.gguf",
-  "top_pct": 100.0,
-  "passed_gate": 6,
-  "total_distilled_rows": 5,
+  "top_pct": 66.7,
+  "passed_gate": 0,
+  "total_distilled_rows": 9,
   "cpp_evolve": "compiled_and_verified",
   "ranked": [
     {
       "model": "anchor.gguf",
       "mb": 1065.6,
-      "score": "5/5",
-      "pct": 100.0,
-      "gate": "PASS",
-      "kept": 5
-    },
-    {
-      "model": "ds-coder.gguf",
-      "mb": 833.1,
-      "score": "5/5",
-      "pct": 100.0,
-      "gate": "PASS",
-      "kept": 0
-    },
-    {
-      "model": "general.gguf",
-      "mb": 1006.7,
-      "score": "5/5",
-      "pct": 100.0,
-      "gate": "PASS",
-      "kept": 0
-    },
-    {
-      "model": "math.gguf",
-      "mb": 940.4,
-      "score": "5/5",
-      "pct": 100.0,
-      "gate": "PASS",
-      "kept": 0
+      "score": "2/3",
+      "pct": 66.7,
+      "errs": 0,
+      "gate": "BELOW_GATE",
+      "kept": 2
     },
     {
       "model": "science.gguf",
       "mb": 768.7,
-      "score": "5/5",
-      "pct": 100.0,
-      "gate": "PASS",
-      "kept": 0
+      "score": "2/3",
+      "pct": 66.7,
+      "errs": 0,
+      "gate": "BELOW_GATE",
+      "kept": 2
     },
     {
       "model": "vibe.gguf",
       "mb": 1065.6,
-      "score": "5/5",
-      "pct": 100.0,
-      "gate": "PASS",
-      "kept": 0
+      "score": "2/3",
+      "pct": 66.7,
+      "errs": 0,
+      "gate": "BELOW_GATE",
+      "kept": 2
+    },
+    {
+      "model": "ds-coder.gguf",
+      "mb": 833.1,
+      "score": "1/3",
+      "pct": 33.3,
+      "errs": 0,
+      "gate": "BELOW_GATE",
+      "kept": 1
+    },
+    {
+      "model": "general.gguf",
+      "mb": 1006.7,
+      "score": "1/3",
+      "pct": 33.3,
+      "errs": 0,
+      "gate": "BELOW_GATE",
+      "kept": 1
+    },
+    {
+      "model": "math.gguf",
+      "mb": 940.4,
+      "score": "1/3",
+      "pct": 33.3,
+      "errs": 0,
+      "gate": "BELOW_GATE",
+      "kept": 1
     }
   ]
 }

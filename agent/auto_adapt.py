@@ -23,9 +23,9 @@ def fgguf():
   if not r.exists():continue
   for dp,dns,fns in os.walk(r):
    if len(P.Path(dp).relative_to(r).parts)>=3:dns[:]=[]
-   dns[:]=[d for d in dns if not d.startswith(".")and d!="Android"]
+   dns[:]=[d for d in dns if not d.startswith(".")and d not in("Android","llama.cpp")]
    for fn in fns:
-    if fn.endswith(".gguf"):
+    if fn.endswith(".gguf") and os.path.getsize(P.Path(dp)/fn)>=100*1048576:
      fp=str(P.Path(dp)/fn);rl=os.path.realpath(fp)
      if rl not in seen:seen.add(rl);out.append({"name":fn,"path":fp,"mb":round(os.path.getsize(fp)/1048576,1)})
  return sorted(out,key=lambda x:x["name"])
