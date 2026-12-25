@@ -1,5 +1,5 @@
 {
-  "ts": 1798169283,
+  "ts": 1798169738,
   "findings": [
     {
       "sev": "LOW",
@@ -12,28 +12,18 @@
       "msg": "No real Ed25519/AES-256-CTR implementation in C++ headers (currently FNV-1a/XOR checksums)"
     },
     {
-      "sev": "MED",
-      "area": "hardware_uart",
-      "msg": "Blueprint specifies 921600 baud COBS+CRC16 inter-board UART; headers default to 115200"
-    },
-    {
       "sev": "HIGH",
       "area": "mobile_perf",
       "msg": "gluttony_runner reloads full 1GB GGUF per prompt via llama-cli; persistent llama-server per model gives 5-10x speedup & less RAM/heat"
-    },
-    {
-      "sev": "HIGH",
-      "area": "gluttony_data",
-      "msg": "50 empty responses leaked into distilled shards"
     }
   ],
   "stats": {
-    "hpp_count": 216,
+    "hpp_count": 219,
     "py_count": 5,
-    "phase_tests": 108,
+    "phase_tests": 109,
     "rollback_gate_rejects_bad_cpp": true,
-    "shard_files": 30,
-    "distilled_rows": 59,
-    "empty_rows": 50
+    "shard_files": 6,
+    "distilled_rows": 9,
+    "empty_rows": 0
   }
 }
