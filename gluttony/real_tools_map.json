@@ -1,7 +1,7 @@
 {
-  "installed_binaries_count": 27,
-  "installed_py_pkgs_count": 3,
-  "total_real_heavy_tools": 30,
+  "installed_binaries_count": 54,
+  "installed_py_pkgs_count": 12,
+  "total_real_heavy_tools": 66,
   "binaries": {
     "r2": {
       "type": "binary",
@@ -22,6 +22,31 @@
       "type": "binary",
       "category": "reverse_eng",
       "path": "/data/data/com.termux/files/usr/bin/rasm2"
+    },
+    "radiff2": {
+      "type": "binary",
+      "category": "reverse_eng",
+      "path": "/data/data/com.termux/files/usr/bin/radiff2"
+    },
+    "rafind2": {
+      "type": "binary",
+      "category": "reverse_eng",
+      "path": "/data/data/com.termux/files/usr/bin/rafind2"
+    },
+    "ragg2": {
+      "type": "binary",
+      "category": "reverse_eng",
+      "path": "/data/data/com.termux/files/usr/bin/ragg2"
+    },
+    "rarun2": {
+      "type": "binary",
+      "category": "reverse_eng",
+      "path": "/data/data/com.termux/files/usr/bin/rarun2"
+    },
+    "rax2": {
+      "type": "binary",
+      "category": "reverse_eng",
+      "path": "/data/data/com.termux/files/usr/bin/rax2"
     },
     "objdump": {
       "type": "binary",
@@ -53,6 +78,21 @@
       "category": "reverse_eng",
       "path": "/data/data/com.termux/files/usr/bin/size"
     },
+    "addr2line": {
+      "type": "binary",
+      "category": "reverse_eng",
+      "path": "/data/data/com.termux/files/usr/bin/addr2line"
+    },
+    "ar": {
+      "type": "binary",
+      "category": "reverse_eng",
+      "path": "/data/data/com.termux/files/usr/bin/ar"
+    },
+    "c++filt": {
+      "type": "binary",
+      "category": "reverse_eng",
+      "path": "/data/data/com.termux/files/usr/bin/c++filt"
+    },
     "gdb": {
       "type": "binary",
       "category": "reverse_eng",
@@ -78,6 +118,16 @@
       "category": "reverse_eng",
       "path": "/data/data/com.termux/files/usr/bin/file"
     },
+    "hexdump": {
+      "type": "binary",
+      "category": "reverse_eng",
+      "path": "/data/data/com.termux/files/usr/bin/hexdump"
+    },
+    "od": {
+      "type": "binary",
+      "category": "reverse_eng",
+      "path": "/data/data/com.termux/files/usr/bin/od"
+    },
     "curl": {
       "type": "binary",
       "category": "security_net",
@@ -88,94 +138,231 @@
       "category": "security_net",
       "path": "/data/data/com.termux/files/usr/bin/ssh"
     },
+    "scp": {
+      "type": "binary",
+      "category": "security_net",
+      "path": "/data/data/com.termux/files/usr/bin/scp"
+    },
+    "sftp": {
+      "type": "binary",
+      "category": "security_net",
+      "path": "/data/data/com.termux/files/usr/bin/sftp"
+    },
+    "ssh-keygen": {
+      "type": "binary",
+      "category": "security_net",
+      "path": "/data/data/com.termux/files/usr/bin/ssh-keygen"
+    },
+    "ping": {
+      "type": "binary",
+      "category": "security_net",
+      "path": "/data/data/com.termux/files/usr/bin/ping"
+    },
     "unzip": {
       "type": "binary",
-      "category": "dev_data",
+      "category": "dev_data_hw",
       "path": "/data/data/com.termux/files/usr/bin/unzip"
     },
     "zstd": {
       "type": "binary",
-      "category": "dev_data",
+      "category": "dev_data_hw",
       "path": "/data/data/com.termux/files/usr/bin/zstd"
+    },
+    "gzip": {
+      "type": "binary",
+      "category": "dev_data_hw",
+      "path": "/data/data/com.termux/files/usr/bin/gzip"
+    },
+    "bzip2": {
+      "type": "binary",
+      "category": "dev_data_hw",
+      "path": "/data/data/com.termux/files/usr/bin/bzip2"
+    },
+    "xz": {
+      "type": "binary",
+      "category": "dev_data_hw",
+      "path": "/data/data/com.termux/files/usr/bin/xz"
+    },
+    "tar": {
+      "type": "binary",
+      "category": "dev_data_hw",
+      "path": "/data/data/com.termux/files/usr/bin/tar"
     },
     "gh": {
       "type": "binary",
-      "category": "dev_data",
+      "category": "dev_data_hw",
       "path": "/data/data/com.termux/files/usr/bin/gh"
     },
     "git": {
       "type": "binary",
-      "category": "dev_data",
+      "category": "dev_data_hw",
       "path": "/data/data/com.termux/files/usr/bin/git"
     },
     "clang": {
       "type": "binary",
-      "category": "dev_data",
+      "category": "dev_data_hw",
       "path": "/data/data/com.termux/files/usr/bin/clang"
     },
     "clang++": {
       "type": "binary",
-      "category": "dev_data",
+      "category": "dev_data_hw",
       "path": "/data/data/com.termux/files/usr/bin/clang++"
+    },
+    "gcc": {
+      "type": "binary",
+      "category": "dev_data_hw",
+      "path": "/data/data/com.termux/files/usr/bin/gcc"
+    },
+    "g++": {
+      "type": "binary",
+      "category": "dev_data_hw",
+      "path": "/data/data/com.termux/files/usr/bin/g++"
     },
     "cmake": {
       "type": "binary",
-      "category": "dev_data",
+      "category": "dev_data_hw",
       "path": "/data/data/com.termux/files/usr/bin/cmake"
     },
     "make": {
       "type": "binary",
-      "category": "dev_data",
+      "category": "dev_data_hw",
       "path": "/data/data/com.termux/files/usr/bin/make"
     },
     "ninja": {
       "type": "binary",
-      "category": "dev_data",
+      "category": "dev_data_hw",
       "path": "/data/data/com.termux/files/usr/bin/ninja"
+    },
+    "pkg-config": {
+      "type": "binary",
+      "category": "dev_data_hw",
+      "path": "/data/data/com.termux/files/usr/bin/pkg-config"
     },
     "python3": {
       "type": "binary",
-      "category": "dev_data",
+      "category": "dev_data_hw",
       "path": "/data/data/com.termux/files/usr/bin/python3"
+    },
+    "pip": {
+      "type": "binary",
+      "category": "dev_data_hw",
+      "path": "/data/data/com.termux/files/usr/bin/pip"
+    },
+    "awk": {
+      "type": "binary",
+      "category": "dev_data_hw",
+      "path": "/data/data/com.termux/files/usr/bin/awk"
+    },
+    "sed": {
+      "type": "binary",
+      "category": "dev_data_hw",
+      "path": "/data/data/com.termux/files/usr/bin/sed"
+    },
+    "diff": {
+      "type": "binary",
+      "category": "dev_data_hw",
+      "path": "/data/data/com.termux/files/usr/bin/diff"
+    },
+    "patch": {
+      "type": "binary",
+      "category": "dev_data_hw",
+      "path": "/data/data/com.termux/files/usr/bin/patch"
+    },
+    "dos2unix": {
+      "type": "binary",
+      "category": "dev_data_hw",
+      "path": "/data/data/com.termux/files/usr/bin/dos2unix"
     }
   },
   "python_pkgs": {
-    "numpy": {
+    "certifi": {
       "type": "python_pkg",
-      "category": "trading_quant",
-      "origin": "/data/data/com.termux/files/usr/lib/python3.14/site-packages/numpy/__init__.py"
+      "version": "2026.11.20"
     },
-    "PIL": {
+    "cffi": {
       "type": "python_pkg",
-      "category": "media_game_py",
-      "origin": "/data/data/com.termux/files/usr/lib/python3.14/site-packages/PIL/__init__.py"
+      "version": "2.1.1"
+    },
+    "charset-normalizer": {
+      "type": "python_pkg",
+      "version": "3.5.3"
     },
     "cryptography": {
       "type": "python_pkg",
-      "category": "security_web_py",
-      "origin": "/data/data/com.termux/files/usr/lib/python3.14/site-packages/cryptography/__init__.py"
+      "version": "51.0.1"
+    },
+    "idna": {
+      "type": "python_pkg",
+      "version": "3.22"
+    },
+    "numpy": {
+      "type": "python_pkg",
+      "version": "2.5.5"
+    },
+    "pillow": {
+      "type": "python_pkg",
+      "version": "13.0.0"
+    },
+    "pip": {
+      "type": "python_pkg",
+      "version": "26.3.1"
+    },
+    "pycoingecko": {
+      "type": "python_pkg",
+      "version": "3.2.0"
+    },
+    "pycparser": {
+      "type": "python_pkg",
+      "version": "3.12"
+    },
+    "requests": {
+      "type": "python_pkg",
+      "version": "2.34.2"
+    },
+    "urllib3": {
+      "type": "python_pkg",
+      "version": "2.8.1"
     }
   },
   "missing_binaries": [
+    "hexedit",
+    "yara",
     "nmap",
     "openssl",
     "exiftool",
     "dig",
     "nslookup",
+    "host",
     "whois",
     "nc",
     "wget",
     "gpg",
     "socat",
     "age",
+    "aria2c",
+    "rsync",
+    "ip",
+    "ss",
     "ffmpeg",
     "ffprobe",
     "sox",
+    "play",
+    "rec",
     "magick",
     "convert",
+    "identify",
+    "mogrify",
     "dot",
     "mediainfo",
     "yt-dlp",
+    "tesseract",
+    "pdftotext",
+    "pdfinfo",
+    "pdftoppm",
+    "pdfimages",
+    "pandoc",
+    "espeak",
+    "qrencode",
     "sqlite3",
     "jq",
     "rg",
@@ -189,19 +376,10 @@
     "7z",
     "lz4",
     "node",
-    "npm"
-  ],
-  "missing_py_pkgs": [
-    "yfinance",
-    "ta",
-    "ccxt",
-    "sympy",
-    "elftools",
-    "pefile",
-    "trimesh",
-    "pydub",
-    "requests",
-    "bs4",
-    "rich"
+    "npm",
+    "npx",
+    "bc",
+    "esptool.py",
+    "esptool"
   ]
 }
