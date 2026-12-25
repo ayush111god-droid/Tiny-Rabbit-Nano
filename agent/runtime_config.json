@@ -1,0 +1,47 @@
+{
+  "ts": 1798165399,
+  "arch": "aarch64",
+  "cpu": 8,
+  "ram_mb": 7401,
+  "temp_c": 41.2,
+  "free_gb": 84.1,
+  "threads": 2,
+  "ctx": 2048,
+  "storage_mode": "INTERNAL_DYNAMIC_FS",
+  "cap_mb": 15360,
+  "runner": "",
+  "models": [
+    {
+      "name": "anchor.gguf",
+      "path": "/data/data/com.termux/files/home/storage/shared/Test Ai Models/anchor.gguf",
+      "mb": 1065.6
+    },
+    {
+      "name": "ds-coder.gguf",
+      "path": "/data/data/com.termux/files/home/storage/shared/Test Ai Models/ds-coder.gguf",
+      "mb": 833.1
+    },
+    {
+      "name": "general.gguf",
+      "path": "/data/data/com.termux/files/home/storage/shared/Test Ai Models/general.gguf",
+      "mb": 1006.7
+    },
+    {
+      "name": "math.gguf",
+      "path": "/data/data/com.termux/files/home/storage/shared/Test Ai Models/math.gguf",
+      "mb": 940.4
+    },
+    {
+      "name": "science.gguf",
+      "path": "/data/data/com.termux/files/home/storage/shared/Test Ai Models/science.gguf",
+      "mb": 768.7
+    },
+    {
+      "name": "vibe.gguf",
+      "path": "/data/data/com.termux/files/home/storage/shared/Test Ai Models/vibe.gguf",
+      "mb": 1065.6
+    }
+  ],
+  "pramana_pct": 85.0,
+  "cpp_evolve": "compiled_and_verified"
+}
