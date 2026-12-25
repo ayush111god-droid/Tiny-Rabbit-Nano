@@ -1,0 +1,328 @@
+{
+  "source": "/data/data/com.termux/files/home/llama.cpp",
+  "license": "MIT",
+  "files": 3180,
+  "lines": 249735,
+  "symbols": 7207,
+  "mapped_plugins": {
+    "ITokenizer": [
+      {
+        "file": "convert_hf_to_gguf.py",
+        "signals": [
+          "token",
+          "vocab"
+        ]
+      },
+      {
+        "file": "convert_hf_to_gguf_update.py",
+        "signals": [
+          "token",
+          "vocab",
+          "bpe",
+          "spm"
+        ]
+      },
+      {
+        "file": "convert_llama_ggml_to_gguf.py",
+        "signals": [
+          "token",
+          "vocab",
+          "spm",
+          "utf8",
+          "unicode"
+        ]
+      },
+      {
+        "file": "convert_lora_to_gguf.py",
+        "signals": [
+          "token",
+          "vocab"
+        ]
+      },
+      {
+        "file": "common/arg.cpp",
+        "signals": [
+          "token",
+          "spm"
+        ]
+      },
+      {
+        "file": "common/chat-tts-norm.cpp",
+        "signals": [
+          "utf8",
+          "unicode"
+        ]
+      },
+      {
+        "file": "common/chat.cpp",
+        "signals": [
+          "token",
+          "vocab"
+        ]
+      },
+      {
+        "file": "common/chat.h",
+        "signals": [
+          "token",
+          "vocab"
+        ]
+      }
+    ],
+    "IQuantKernel": [
+      {
+        "file": "convert_hf_to_gguf.py",
+        "signals": [
+          "quant",
+          "q8_0",
+          "gemm"
+        ]
+      },
+      {
+        "file": "convert_llama_ggml_to_gguf.py",
+        "signals": [
+          "quant",
+          "q4_0",
+          "q8_0"
+        ]
+      },
+      {
+        "file": "common/arg.cpp",
+        "signals": [
+          "quant",
+          "q4_0",
+          "q8_0",
+          "gemm"
+        ]
+      },
+      {
+        "file": "common/download.cpp",
+        "signals": [
+          "quant",
+          "q4_0",
+          "q8_0"
+        ]
+      },
+      {
+        "file": "conversion/base.py",
+        "signals": [
+          "quant",
+          "q8_0",
+          "matmul",
+          "gemm"
+        ]
+      },
+      {
+        "file": "conversion/deepseek.py",
+        "signals": [
+          "quant",
+          "q8_0",
+          "gemm"
+        ]
+      },
+      {
+        "file": "conversion/gemma.py",
+        "signals": [
+          "quant",
+          "gemm"
+        ]
+      },
+      {
+        "file": "conversion/hy_v4.py",
+        "signals": [
+          "quant",
+          "matmul"
+        ]
+      }
+    ],
+    "ISequenceEngine": [
+      {
+        "file": "convert_llama_ggml_to_gguf.py",
+        "signals": [
+          "attention",
+          "rope",
+          "transformer"
+        ]
+      },
+      {
+        "file": "convert_lora_to_gguf.py",
+        "signals": [
+          "rope",
+          "transformer",
+          "ssm"
+        ]
+      },
+      {
+        "file": "common/arg.cpp",
+        "signals": [
+          "attn",
+          "attention",
+          "rope",
+          "kv_cache"
+        ]
+      },
+      {
+        "file": "common/common.cpp",
+        "signals": [
+          "attn",
+          "attention",
+          "rope"
+        ]
+      },
+      {
+        "file": "common/common.h",
+        "signals": [
+          "attn",
+          "attention",
+          "rope"
+        ]
+      },
+      {
+        "file": "common/fit.cpp",
+        "signals": [
+          "attn",
+          "attention"
+        ]
+      },
+      {
+        "file": "common/speculative.cpp",
+        "signals": [
+          "attn",
+          "attention",
+          "rope",
+          "transformer"
+        ]
+      },
+      {
+        "file": "conversion/__init__.py",
+        "signals": [
+          "rope",
+          "mamba"
+        ]
+      }
+    ],
+    "IRetriever": [
+      {
+        "file": "common/arg.cpp",
+        "signals": [
+          "index",
+          "graph"
+        ]
+      },
+      {
+        "file": "common/common.cpp",
+        "signals": [
+          "index",
+          "graph"
+        ]
+      },
+      {
+        "file": "common/common.h",
+        "signals": [
+          "index",
+          "graph"
+        ]
+      },
+      {
+        "file": "common/json.cpp",
+        "signals": [
+          "index",
+          "wal"
+        ]
+      },
+      {
+        "file": "common/json.h",
+        "signals": [
+          "index",
+          "wal"
+        ]
+      },
+      {
+        "file": "common/sampling.cpp",
+        "signals": [
+          "index",
+          "graph"
+        ]
+      },
+      {
+        "file": "common/speculative.cpp",
+        "signals": [
+          "index",
+          "wal",
+          "graph"
+        ]
+      },
+      {
+        "file": "conversion/base.py",
+        "signals": [
+          "bloom",
+          "lsh",
+          "index",
+          "wal"
+        ]
+      }
+    ],
+    "IToolSkill": [
+      {
+        "file": "convert_hf_to_gguf_update.py",
+        "signals": [
+          "spi",
+          "http",
+          "sha256"
+        ]
+      },
+      {
+        "file": "common/arg.cpp",
+        "signals": [
+          "spi",
+          "web",
+          "http"
+        ]
+      },
+      {
+        "file": "common/chat-auto-parser-generator.cpp",
+        "signals": [
+          "http",
+          "render"
+        ]
+      },
+      {
+        "file": "common/chat.cpp",
+        "signals": [
+          "http",
+          "render"
+        ]
+      },
+      {
+        "file": "common/common.cpp",
+        "signals": [
+          "uart",
+          "http",
+          "render"
+        ]
+      },
+      {
+        "file": "common/common.h",
+        "signals": [
+          "http",
+          "render"
+        ]
+      },
+      {
+        "file": "common/download.cpp",
+        "signals": [
+          "http",
+          "sha256"
+        ]
+      },
+      {
+        "file": "conversion/base.py",
+        "signals": [
+          "http",
+          "sha256",
+          "render"
+        ]
+      }
+    ]
+  },
+  "cpp_evolve": "compiled_and_verified"
+}
