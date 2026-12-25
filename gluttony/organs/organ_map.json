@@ -26,5 +26,645 @@
     "origin": "ds-coder.gguf#try1",
     "test": "rle_encode('aaabbc')==[['a',3],['b',2],['c',1]] and rle_encode('')==[]",
     "ts": 1798195002
+  },
+  "tr_sma": {
+    "file": "gluttony/tools_pack/part2_trading.py",
+    "sha": "5a45b806dd01",
+    "origin": "gluttony_part2_trading",
+    "category": "trading_quant",
+    "test": "tr_sma([1,2,3,4,5], 3)==[2.0,3.0,4.0]",
+    "ts": 1798203067
+  },
+  "tr_ema": {
+    "file": "gluttony/tools_pack/part2_trading.py",
+    "sha": "5a45b806dd01",
+    "origin": "gluttony_part2_trading",
+    "category": "trading_quant",
+    "test": "len(tr_ema([10,11,12,13], 3))==4",
+    "ts": 1798203067
+  },
+  "tr_rsi": {
+    "file": "gluttony/tools_pack/part2_trading.py",
+    "sha": "5a45b806dd01",
+    "origin": "gluttony_part2_trading",
+    "category": "trading_quant",
+    "test": "tr_rsi([10,11,12,13,14,15], 3)==100.0",
+    "ts": 1798203067
+  },
+  "tr_macd": {
+    "file": "gluttony/tools_pack/part2_trading.py",
+    "sha": "5a45b806dd01",
+    "origin": "gluttony_part2_trading",
+    "category": "trading_quant",
+    "test": "'macd' in tr_macd([10,11,12,13,14,15])",
+    "ts": 1798203067
+  },
+  "tr_bollinger": {
+    "file": "gluttony/tools_pack/part2_trading.py",
+    "sha": "5a45b806dd01",
+    "origin": "gluttony_part2_trading",
+    "category": "trading_quant",
+    "test": "tr_bollinger([10,10,10], 3)['mid']==10.0",
+    "ts": 1798203067
+  },
+  "tr_atr": {
+    "file": "gluttony/tools_pack/part2_trading.py",
+    "sha": "5a45b806dd01",
+    "origin": "gluttony_part2_trading",
+    "category": "trading_quant",
+    "test": "tr_atr([12,13,14],[10,11,12],[11,12,13], 2)==2.0",
+    "ts": 1798203067
+  },
+  "tr_vwap": {
+    "file": "gluttony/tools_pack/part2_trading.py",
+    "sha": "5a45b806dd01",
+    "origin": "gluttony_part2_trading",
+    "category": "trading_quant",
+    "test": "tr_vwap([100,200],[1,3])==175.0",
+    "ts": 1798203067
+  },
+  "tr_pivot_points": {
+    "file": "gluttony/tools_pack/part2_trading.py",
+    "sha": "5a45b806dd01",
+    "origin": "gluttony_part2_trading",
+    "category": "trading_quant",
+    "test": "tr_pivot_points(110,90,100)['P']==100.0",
+    "ts": 1798203067
+  },
+  "tr_fib_retracement": {
+    "file": "gluttony/tools_pack/part2_trading.py",
+    "sha": "5a45b806dd01",
+    "origin": "gluttony_part2_trading",
+    "category": "trading_quant",
+    "test": "tr_fib_retracement(200,100)['50.0%']==150.0",
+    "ts": 1798203067
+  },
+  "tr_position_size": {
+    "file": "gluttony/tools_pack/part2_trading.py",
+    "sha": "5a45b806dd01",
+    "origin": "gluttony_part2_trading",
+    "category": "trading_quant",
+    "test": "tr_position_size(10000, 1, 100, 95)==20.0",
+    "ts": 1798203067
+  },
+  "tr_risk_reward": {
+    "file": "gluttony/tools_pack/part2_trading.py",
+    "sha": "5a45b806dd01",
+    "origin": "gluttony_part2_trading",
+    "category": "trading_quant",
+    "test": "tr_risk_reward(100, 95, 115)==3.0",
+    "ts": 1798203067
+  },
+  "tr_kelly_fraction": {
+    "file": "gluttony/tools_pack/part2_trading.py",
+    "sha": "5a45b806dd01",
+    "origin": "gluttony_part2_trading",
+    "category": "trading_quant",
+    "test": "tr_kelly_fraction(0.6, 2.0)==0.4",
+    "ts": 1798203067
+  },
+  "tr_max_drawdown": {
+    "file": "gluttony/tools_pack/part2_trading.py",
+    "sha": "5a45b806dd01",
+    "origin": "gluttony_part2_trading",
+    "category": "trading_quant",
+    "test": "tr_max_drawdown([100,120,90,110])==25.0",
+    "ts": 1798203067
+  },
+  "tr_sharpe_ratio": {
+    "file": "gluttony/tools_pack/part2_trading.py",
+    "sha": "5a45b806dd01",
+    "origin": "gluttony_part2_trading",
+    "category": "trading_quant",
+    "test": "tr_sharpe_ratio([0.01,0.02,0.015,0.018])>0",
+    "ts": 1798203067
+  },
+  "tr_cagr": {
+    "file": "gluttony/tools_pack/part2_trading.py",
+    "sha": "5a45b806dd01",
+    "origin": "gluttony_part2_trading",
+    "category": "trading_quant",
+    "test": "round(tr_cagr(100, 121, 2), 2)==10.0",
+    "ts": 1798203067
+  },
+  "tr_compound_interest": {
+    "file": "gluttony/tools_pack/part2_trading.py",
+    "sha": "5a45b806dd01",
+    "origin": "gluttony_part2_trading",
+    "category": "trading_quant",
+    "test": "tr_compound_interest(1000, 10, 1, 1)==1100.0",
+    "ts": 1798203067
+  },
+  "tr_emi_calc": {
+    "file": "gluttony/tools_pack/part2_trading.py",
+    "sha": "5a45b806dd01",
+    "origin": "gluttony_part2_trading",
+    "category": "trading_quant",
+    "test": "tr_emi_calc(12000, 0, 12)==1000.0",
+    "ts": 1798203067
+  },
+  "tr_sip_future_value": {
+    "file": "gluttony/tools_pack/part2_trading.py",
+    "sha": "5a45b806dd01",
+    "origin": "gluttony_part2_trading",
+    "category": "trading_quant",
+    "test": "tr_sip_future_value(1000, 0, 1)==12000.0",
+    "ts": 1798203067
+  },
+  "tr_pnl_pct": {
+    "file": "gluttony/tools_pack/part2_trading.py",
+    "sha": "5a45b806dd01",
+    "origin": "gluttony_part2_trading",
+    "category": "trading_quant",
+    "test": "tr_pnl_pct(100, 110, 'long')==10.0 and tr_pnl_pct(100, 90, 'short')==10.0",
+    "ts": 1798203067
+  },
+  "tr_liquidation_price": {
+    "file": "gluttony/tools_pack/part2_trading.py",
+    "sha": "5a45b806dd01",
+    "origin": "gluttony_part2_trading",
+    "category": "trading_quant",
+    "test": "tr_liquidation_price(100, 10, 'long', 0.0)==90.0",
+    "ts": 1798203067
+  },
+  "gd_aabb_3d_overlap": {
+    "file": "gluttony/tools_pack/part3_gamedev.py",
+    "sha": "3528a8220770",
+    "origin": "gluttony_part3_gamedev",
+    "category": "game_dev",
+    "test": "gd_aabb_3d_overlap([0,0,0,2,2,2],[1,1,1,3,3,3])==True",
+    "ts": 1798203067
+  },
+  "gd_sphere_overlap": {
+    "file": "gluttony/tools_pack/part3_gamedev.py",
+    "sha": "3528a8220770",
+    "origin": "gluttony_part3_gamedev",
+    "category": "game_dev",
+    "test": "gd_sphere_overlap([0,0,0],2,[3,0,0],2)==True",
+    "ts": 1798203067
+  },
+  "gd_ray_sphere_hit": {
+    "file": "gluttony/tools_pack/part3_gamedev.py",
+    "sha": "3528a8220770",
+    "origin": "gluttony_part3_gamedev",
+    "category": "game_dev",
+    "test": "gd_ray_sphere_hit([0,0,0],[0,0,1],[0,0,5],1)==4.0",
+    "ts": 1798203067
+  },
+  "gd_ray_plane_hit": {
+    "file": "gluttony/tools_pack/part3_gamedev.py",
+    "sha": "3528a8220770",
+    "origin": "gluttony_part3_gamedev",
+    "category": "game_dev",
+    "test": "gd_ray_plane_hit([0,5,0],[0,-1,0],[0,0,0],[0,1,0])==5.0",
+    "ts": 1798203067
+  },
+  "gd_quat_mul": {
+    "file": "gluttony/tools_pack/part3_gamedev.py",
+    "sha": "3528a8220770",
+    "origin": "gluttony_part3_gamedev",
+    "category": "game_dev",
+    "test": "gd_quat_mul([0,0,0,1],[0,0,0,1])==[0,0,0,1]",
+    "ts": 1798203067
+  },
+  "gd_quat_from_euler": {
+    "file": "gluttony/tools_pack/part3_gamedev.py",
+    "sha": "3528a8220770",
+    "origin": "gluttony_part3_gamedev",
+    "category": "game_dev",
+    "test": "gd_quat_from_euler(0,0,0)==[0.0,0.0,0.0,1.0]",
+    "ts": 1798203067
+  },
+  "gd_quat_slerp": {
+    "file": "gluttony/tools_pack/part3_gamedev.py",
+    "sha": "3528a8220770",
+    "origin": "gluttony_part3_gamedev",
+    "category": "game_dev",
+    "test": "gd_quat_slerp([0,0,0,1],[0,0,0,1],0.5)==[0.0,0.0,0.0,1.0]",
+    "ts": 1798203067
+  },
+  "gd_bezier_quad": {
+    "file": "gluttony/tools_pack/part3_gamedev.py",
+    "sha": "3528a8220770",
+    "origin": "gluttony_part3_gamedev",
+    "category": "game_dev",
+    "test": "gd_bezier_quad([0,0],[1,2],[2,0],0.5)==[1.0,1.0]",
+    "ts": 1798203067
+  },
+  "gd_bezier_cubic": {
+    "file": "gluttony/tools_pack/part3_gamedev.py",
+    "sha": "3528a8220770",
+    "origin": "gluttony_part3_gamedev",
+    "category": "game_dev",
+    "test": "gd_bezier_cubic([0,0],[0,1],[1,1],[1,0],0.0)==[0.0,0.0]",
+    "ts": 1798203067
+  },
+  "gd_value_noise_2d": {
+    "file": "gluttony/tools_pack/part3_gamedev.py",
+    "sha": "3528a8220770",
+    "origin": "gluttony_part3_gamedev",
+    "category": "game_dev",
+    "test": "0.0<=gd_value_noise_2d(1.5,2.5,42)<=1.0",
+    "ts": 1798203067
+  },
+  "gd_fbm_2d": {
+    "file": "gluttony/tools_pack/part3_gamedev.py",
+    "sha": "3528a8220770",
+    "origin": "gluttony_part3_gamedev",
+    "category": "game_dev",
+    "test": "0.0<=gd_fbm_2d(1.5,2.5,4,42)<=1.0",
+    "ts": 1798203067
+  },
+  "gd_astar_grid": {
+    "file": "gluttony/tools_pack/part3_gamedev.py",
+    "sha": "3528a8220770",
+    "origin": "gluttony_part3_gamedev",
+    "category": "game_dev",
+    "test": "len(gd_astar_grid([[0,0,0],[1,1,0],[0,0,0]],[0,0],[2,0]))==7",
+    "ts": 1798203067
+  },
+  "gd_projectile_range": {
+    "file": "gluttony/tools_pack/part3_gamedev.py",
+    "sha": "3528a8220770",
+    "origin": "gluttony_part3_gamedev",
+    "category": "game_dev",
+    "test": "gd_projectile_range(10,45,10)['range_m']==10.0",
+    "ts": 1798203067
+  },
+  "gd_elastic_1d": {
+    "file": "gluttony/tools_pack/part3_gamedev.py",
+    "sha": "3528a8220770",
+    "origin": "gluttony_part3_gamedev",
+    "category": "game_dev",
+    "test": "gd_elastic_1d(1,10,1,0)==[0.0,10.0]",
+    "ts": 1798203067
+  },
+  "gd_spring_damper": {
+    "file": "gluttony/tools_pack/part3_gamedev.py",
+    "sha": "3528a8220770",
+    "origin": "gluttony_part3_gamedev",
+    "category": "game_dev",
+    "test": "gd_spring_damper(0,0,10,50,8,0.1)[0]>0",
+    "ts": 1798203067
+  },
+  "gd_xp_for_level": {
+    "file": "gluttony/tools_pack/part3_gamedev.py",
+    "sha": "3528a8220770",
+    "origin": "gluttony_part3_gamedev",
+    "category": "game_dev",
+    "test": "gd_xp_for_level(4,100,1.5)==800",
+    "ts": 1798203067
+  },
+  "gd_damage_calc": {
+    "file": "gluttony/tools_pack/part3_gamedev.py",
+    "sha": "3528a8220770",
+    "origin": "gluttony_part3_gamedev",
+    "category": "game_dev",
+    "test": "gd_damage_calc(100,100,2.0)==100.0",
+    "ts": 1798203067
+  },
+  "gd_loot_roll": {
+    "file": "gluttony/tools_pack/part3_gamedev.py",
+    "sha": "3528a8220770",
+    "origin": "gluttony_part3_gamedev",
+    "category": "game_dev",
+    "test": "gd_loot_roll([['sword',10],['gold',90]],7) in ('sword','gold')",
+    "ts": 1798203067
+  },
+  "gd_fov_to_focal": {
+    "file": "gluttony/tools_pack/part3_gamedev.py",
+    "sha": "3528a8220770",
+    "origin": "gluttony_part3_gamedev",
+    "category": "game_dev",
+    "test": "round(gd_fov_to_focal(90,36),1)==18.0",
+    "ts": 1798203067
+  },
+  "gd_fps_frame_budget_ms": {
+    "file": "gluttony/tools_pack/part3_gamedev.py",
+    "sha": "3528a8220770",
+    "origin": "gluttony_part3_gamedev",
+    "category": "game_dev",
+    "test": "round(gd_fps_frame_budget_ms(60),2)==16.67",
+    "ts": 1798203067
+  },
+  "sec_password_entropy": {
+    "file": "gluttony/tools_pack/part4_sec_net.py",
+    "sha": "f902a039f69b",
+    "origin": "gluttony_part4_sec_net",
+    "category": "security_net",
+    "test": "sec_password_entropy('Tr!9xQ#2mZ8kP')['grade']=='strong'",
+    "ts": 1798203067
+  },
+  "sec_scan_secrets": {
+    "file": "gluttony/tools_pack/part4_sec_net.py",
+    "sha": "f902a039f69b",
+    "origin": "gluttony_part4_sec_net",
+    "category": "security_net",
+    "test": "'aws_key' in sec_scan_secrets('key=AKIAIOSFODNN7EXAMPLE')",
+    "ts": 1798203067
+  },
+  "sec_jwt_decode": {
+    "file": "gluttony/tools_pack/part4_sec_net.py",
+    "sha": "f902a039f69b",
+    "origin": "gluttony_part4_sec_net",
+    "category": "security_net",
+    "test": "sec_jwt_decode('eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJha20ifQ.sig')['payload']['sub']=='akm'",
+    "ts": 1798203067
+  },
+  "sec_totp_code": {
+    "file": "gluttony/tools_pack/part4_sec_net.py",
+    "sha": "f902a039f69b",
+    "origin": "gluttony_part4_sec_net",
+    "category": "security_net",
+    "test": "sec_totp_code('GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ', 59, 30, 8)=='94287082'",
+    "ts": 1798203067
+  },
+  "sec_hash_identify": {
+    "file": "gluttony/tools_pack/part4_sec_net.py",
+    "sha": "f902a039f69b",
+    "origin": "gluttony_part4_sec_net",
+    "category": "security_net",
+    "test": "'SHA-256' in sec_hash_identify('a'*64)",
+    "ts": 1798203067
+  },
+  "sec_defang_ioc": {
+    "file": "gluttony/tools_pack/part4_sec_net.py",
+    "sha": "f902a039f69b",
+    "origin": "gluttony_part4_sec_net",
+    "category": "security_net",
+    "test": "sec_defang_ioc('https://evil.com')=='hxxps://evil[.]com'",
+    "ts": 1798203067
+  },
+  "sec_refang_ioc": {
+    "file": "gluttony/tools_pack/part4_sec_net.py",
+    "sha": "f902a039f69b",
+    "origin": "gluttony_part4_sec_net",
+    "category": "security_net",
+    "test": "sec_refang_ioc('hxxps://evil[.]com')=='https://evil.com'",
+    "ts": 1798203067
+  },
+  "sec_extract_iocs": {
+    "file": "gluttony/tools_pack/part4_sec_net.py",
+    "sha": "f902a039f69b",
+    "origin": "gluttony_part4_sec_net",
+    "category": "security_net",
+    "test": "'1.2.3.4' in sec_extract_iocs('src=1.2.3.4')['ips']",
+    "ts": 1798203067
+  },
+  "sec_audit_http_headers": {
+    "file": "gluttony/tools_pack/part4_sec_net.py",
+    "sha": "f902a039f69b",
+    "origin": "gluttony_part4_sec_net",
+    "category": "security_net",
+    "test": "sec_audit_http_headers({'Strict-Transport-Security':'1'})['score']==20.0",
+    "ts": 1798203067
+  },
+  "sec_sanitize_filename": {
+    "file": "gluttony/tools_pack/part4_sec_net.py",
+    "sha": "f902a039f69b",
+    "origin": "gluttony_part4_sec_net",
+    "category": "security_net",
+    "test": "sec_sanitize_filename('../../etc/passwd')=='passwd'",
+    "ts": 1798203067
+  },
+  "sec_safe_url_check": {
+    "file": "gluttony/tools_pack/part4_sec_net.py",
+    "sha": "f902a039f69b",
+    "origin": "gluttony_part4_sec_net",
+    "category": "security_net",
+    "test": "sec_safe_url_check('https://example.com')==True and sec_safe_url_check('http://127.0.0.1')==False",
+    "ts": 1798203067
+  },
+  "sec_chmod_octal_to_rwx": {
+    "file": "gluttony/tools_pack/part4_sec_net.py",
+    "sha": "f902a039f69b",
+    "origin": "gluttony_part4_sec_net",
+    "category": "security_net",
+    "test": "sec_chmod_octal_to_rwx('755')=='rwxr-xr-x'",
+    "ts": 1798203067
+  },
+  "sec_chmod_rwx_to_octal": {
+    "file": "gluttony/tools_pack/part4_sec_net.py",
+    "sha": "f902a039f69b",
+    "origin": "gluttony_part4_sec_net",
+    "category": "security_net",
+    "test": "sec_chmod_rwx_to_octal('rwxr-xr-x')=='755'",
+    "ts": 1798203067
+  },
+  "net_subnet_info": {
+    "file": "gluttony/tools_pack/part4_sec_net.py",
+    "sha": "f902a039f69b",
+    "origin": "gluttony_part4_sec_net",
+    "category": "security_net",
+    "test": "net_subnet_info('192.168.4.0/24')['usable_hosts']==254",
+    "ts": 1798203067
+  },
+  "net_ip_classify": {
+    "file": "gluttony/tools_pack/part4_sec_net.py",
+    "sha": "f902a039f69b",
+    "origin": "gluttony_part4_sec_net",
+    "category": "security_net",
+    "test": "net_ip_classify('192.168.4.1')=='private' and net_ip_classify('8.8.8.8')=='public'",
+    "ts": 1798203067
+  },
+  "net_port_service": {
+    "file": "gluttony/tools_pack/part4_sec_net.py",
+    "sha": "f902a039f69b",
+    "origin": "gluttony_part4_sec_net",
+    "category": "security_net",
+    "test": "net_port_service(443)=='HTTPS'",
+    "ts": 1798203067
+  },
+  "net_parse_url": {
+    "file": "gluttony/tools_pack/part4_sec_net.py",
+    "sha": "f902a039f69b",
+    "origin": "gluttony_part4_sec_net",
+    "category": "security_net",
+    "test": "net_parse_url('https://a.com:8443/x?k=1')['port']==8443",
+    "ts": 1798203067
+  },
+  "net_bandwidth_time_s": {
+    "file": "gluttony/tools_pack/part4_sec_net.py",
+    "sha": "f902a039f69b",
+    "origin": "gluttony_part4_sec_net",
+    "category": "security_net",
+    "test": "net_bandwidth_time_s(100, 100)==8.0",
+    "ts": 1798203067
+  },
+  "net_ipv6_compress": {
+    "file": "gluttony/tools_pack/part4_sec_net.py",
+    "sha": "f902a039f69b",
+    "origin": "gluttony_part4_sec_net",
+    "category": "security_net",
+    "test": "net_ipv6_compress('2001:0db8:0000:0000:0000:0000:0000:0001')=='2001:db8::1'",
+    "ts": 1798203067
+  },
+  "net_domain_valid": {
+    "file": "gluttony/tools_pack/part4_sec_net.py",
+    "sha": "f902a039f69b",
+    "origin": "gluttony_part4_sec_net",
+    "category": "security_net",
+    "test": "net_domain_valid('github.com')==True and net_domain_valid('-bad.com')==False",
+    "ts": 1798203067
+  },
+  "ml_softmax": {
+    "file": "gluttony/tools_pack/part5_ai_media.py",
+    "sha": "3866c5a8d5ef",
+    "origin": "gluttony_part5_ai_media",
+    "category": "ai_ml_media",
+    "test": "round(sum(ml_softmax([1,2,3])), 4)==1.0",
+    "ts": 1798203067
+  },
+  "ml_sigmoid": {
+    "file": "gluttony/tools_pack/part5_ai_media.py",
+    "sha": "3866c5a8d5ef",
+    "origin": "gluttony_part5_ai_media",
+    "category": "ai_ml_media",
+    "test": "ml_sigmoid(0)==0.5",
+    "ts": 1798203067
+  },
+  "ml_relu": {
+    "file": "gluttony/tools_pack/part5_ai_media.py",
+    "sha": "3866c5a8d5ef",
+    "origin": "gluttony_part5_ai_media",
+    "category": "ai_ml_media",
+    "test": "ml_relu([-2,0,3])==[0.0,0.0,3.0]",
+    "ts": 1798203067
+  },
+  "ml_gelu": {
+    "file": "gluttony/tools_pack/part5_ai_media.py",
+    "sha": "3866c5a8d5ef",
+    "origin": "gluttony_part5_ai_media",
+    "category": "ai_ml_media",
+    "test": "ml_gelu(0)==0.0",
+    "ts": 1798203067
+  },
+  "ml_dot": {
+    "file": "gluttony/tools_pack/part5_ai_media.py",
+    "sha": "3866c5a8d5ef",
+    "origin": "gluttony_part5_ai_media",
+    "category": "ai_ml_media",
+    "test": "ml_dot([1,2,3],[4,5,6])==32.0",
+    "ts": 1798203067
+  },
+  "ml_l2_norm": {
+    "file": "gluttony/tools_pack/part5_ai_media.py",
+    "sha": "3866c5a8d5ef",
+    "origin": "gluttony_part5_ai_media",
+    "category": "ai_ml_media",
+    "test": "ml_l2_norm([3,4])==5.0",
+    "ts": 1798203067
+  },
+  "ml_cosine_sim": {
+    "file": "gluttony/tools_pack/part5_ai_media.py",
+    "sha": "3866c5a8d5ef",
+    "origin": "gluttony_part5_ai_media",
+    "category": "ai_ml_media",
+    "test": "ml_cosine_sim([1,0],[1,0])==1.0",
+    "ts": 1798203067
+  },
+  "ml_kl_divergence": {
+    "file": "gluttony/tools_pack/part5_ai_media.py",
+    "sha": "3866c5a8d5ef",
+    "origin": "gluttony_part5_ai_media",
+    "category": "ai_ml_media",
+    "test": "ml_kl_divergence([0.5,0.5],[0.5,0.5])==0.0",
+    "ts": 1798203067
+  },
+  "ml_cross_entropy": {
+    "file": "gluttony/tools_pack/part5_ai_media.py",
+    "sha": "3866c5a8d5ef",
+    "origin": "gluttony_part5_ai_media",
+    "category": "ai_ml_media",
+    "test": "ml_cross_entropy([0.1,0.9],1)<0.2",
+    "ts": 1798203067
+  },
+  "ml_quantize_int8": {
+    "file": "gluttony/tools_pack/part5_ai_media.py",
+    "sha": "3866c5a8d5ef",
+    "origin": "gluttony_part5_ai_media",
+    "category": "ai_ml_media",
+    "test": "ml_quantize_int8([0.0,1.0,-1.0])['q']==[0,127,-127]",
+    "ts": 1798203067
+  },
+  "ml_quantize_b158": {
+    "file": "gluttony/tools_pack/part5_ai_media.py",
+    "sha": "3866c5a8d5ef",
+    "origin": "gluttony_part5_ai_media",
+    "category": "ai_ml_media",
+    "test": "ml_quantize_b158([-1.0,0.0,1.0])['trits']==[-1,0,1]",
+    "ts": 1798203067
+  },
+  "ml_b158_matvec": {
+    "file": "gluttony/tools_pack/part5_ai_media.py",
+    "sha": "3866c5a8d5ef",
+    "origin": "gluttony_part5_ai_media",
+    "category": "ai_ml_media",
+    "test": "ml_b158_matvec([[1,-1,0]],[10,3,99],0.5)==[3.5]",
+    "ts": 1798203067
+  },
+  "ml_kmeans_1d": {
+    "file": "gluttony/tools_pack/part5_ai_media.py",
+    "sha": "3866c5a8d5ef",
+    "origin": "gluttony_part5_ai_media",
+    "category": "ai_ml_media",
+    "test": "len(ml_kmeans_1d([1,2,10,11],2))==2",
+    "ts": 1798203067
+  },
+  "ml_tfidf_score": {
+    "file": "gluttony/tools_pack/part5_ai_media.py",
+    "sha": "3866c5a8d5ef",
+    "origin": "gluttony_part5_ai_media",
+    "category": "ai_ml_media",
+    "test": "ml_tfidf_score(2,1,10)>0",
+    "ts": 1798203067
+  },
+  "ml_bm25_term": {
+    "file": "gluttony/tools_pack/part5_ai_media.py",
+    "sha": "3866c5a8d5ef",
+    "origin": "gluttony_part5_ai_media",
+    "category": "ai_ml_media",
+    "test": "ml_bm25_term(2,1,10,100,100)>0",
+    "ts": 1798203067
+  },
+  "ml_token_estimate": {
+    "file": "gluttony/tools_pack/part5_ai_media.py",
+    "sha": "3866c5a8d5ef",
+    "origin": "gluttony_part5_ai_media",
+    "category": "ai_ml_media",
+    "test": "ml_token_estimate('Tiny Rabbit Nano')==4",
+    "ts": 1798203067
+  },
+  "media_aspect_fit": {
+    "file": "gluttony/tools_pack/part5_ai_media.py",
+    "sha": "3866c5a8d5ef",
+    "origin": "gluttony_part5_ai_media",
+    "category": "ai_ml_media",
+    "test": "media_aspect_fit(1920,1080,960,960)==[960,540]",
+    "ts": 1798203067
+  },
+  "media_video_bitrate_kbps": {
+    "file": "gluttony/tools_pack/part5_ai_media.py",
+    "sha": "3866c5a8d5ef",
+    "origin": "gluttony_part5_ai_media",
+    "category": "ai_ml_media",
+    "test": "media_video_bitrate_kbps(10,60,128)>1000",
+    "ts": 1798203067
+  },
+  "media_srt_timestamp": {
+    "file": "gluttony/tools_pack/part5_ai_media.py",
+    "sha": "3866c5a8d5ef",
+    "origin": "gluttony_part5_ai_media",
+    "category": "ai_ml_media",
+    "test": "media_srt_timestamp(3661.5)=='01:01:01,500'",
+    "ts": 1798203067
+  },
+  "prod_pomodoro_plan": {
+    "file": "gluttony/tools_pack/part5_ai_media.py",
+    "sha": "3866c5a8d5ef",
+    "origin": "gluttony_part5_ai_media",
+    "category": "ai_ml_media",
+    "test": "prod_pomodoro_plan(60,25,5)['sessions']==2",
+    "ts": 1798203067
   }
 }
