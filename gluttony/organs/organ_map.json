@@ -1,0 +1,9 @@
+{
+  "prime_factors": {
+    "file": "gluttony/organs/prime_factors.py",
+    "sha": "967d8f52b5e9",
+    "origin": "ds-coder.gguf#try1",
+    "test": "prime_factors(360)==[2,2,2,3,3,5]",
+    "ts": 1798187108
+  }
+}
