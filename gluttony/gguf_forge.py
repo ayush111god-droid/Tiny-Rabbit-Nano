@@ -204,6 +204,62 @@ def merge_tensors(base: np.ndarray, others: list[tuple[np.ndarray, float]], mode
         den += np.where(mask, w, 0.0)
     return base + scale * np.where(den > 0.0, num / np.maximum(den, 1e-8), 0.0)
 
+
+def is_coherent_text(text: str) -> tuple[bool, str]:
+    s = (text or "").strip()
+    if len(s) < 8:
+        return False, "too_short"
+    run = 1
+    for i in range(1, len(s)):
+        if s[i] == s[i - 1]:
+            run += 1
+            if run >= 8:
+                return False, f"char_loop:{s[i]}"
+        else:
+            run = 1
+    uniq_ratio = len(set(s)) / max(1, len(s))
+    if len(s) >= 24 and uniq_ratio < 0.18:
+        return False, f"low_entropy_ratio:{uniq_ratio:.2f}"
+    non_ascii = sum(1 for c in s if ord(c) > 127) / max(1, len(s))
+    if non_ascii > 0.35:
+        return False, f"non_ascii_gibberish:{non_ascii:.2f}"
+    return True, "coherent"
+
+def check_subspace_alignment(anchor_path: Path, donor_path: Path, threshold: float = 0.85) -> dict:
+    a, d = parse_gguf(anchor_path), parse_gguf(donor_path)
+    probes = [t for t in ("blk.0.attn_q.weight", "blk.0.ffn_down.weight", "token_embd.weight")
+              if t in a["tensors"] and t in d["tensors"] and a["tensors"][t]["dims"] == d["tensors"][t]["dims"]]
+    if not probes:
+        return {"aligned": False, "mean_cos": 0.0, "reason": "no_matching_probe_tensors"}
+    scores = {}
+    with anchor_path.open("rb") as fa, donor_path.open("rb") as fd:
+        for t in probes:
+            cnt = min(65536, a["tensors"][t]["nelem"])
+            va = read_chunk_f32(fa, a, t, 0, cnt)
+            vd = read_chunk_f32(fd, d, t, 0, cnt)
+            scores[t] = round(float(np.dot(va, vd) / (np.linalg.norm(va) * np.linalg.norm(vd) + 1e-12)), 4)
+    mean_cos = round(sum(scores.values()) / len(scores), 4)
+    return {"aligned": mean_cos >= threshold, "mean_cos": mean_cos, "threshold": threshold, "probes": scores}
+
+def verify_coherence_llama(gguf_path: Path, llama_bin: Path | None = None) -> dict:
+    import subprocess
+    lb = llama_bin or (Path.home() / "llama.cpp/build/bin/llama-cli")
+    if not lb.exists():
+        return {"checked": False, "coherent": True, "reason": "llama_cli_not_found"}
+    cmd = ["nice", "-n", "19", str(lb), "-m", str(gguf_path), "-t", "2", "-c", "256", "-n", "48",
+           "--temp", "0.1", "--single-turn", "--simple-io", "-p", "What is 2 + 2? Answer briefly."]
+    try:
+        r = subprocess.run(cmd, capture_output=True, text=True, timeout=60)
+        out = (r.stdout or "").strip()[-300:]
+        ok, reason = is_coherent_text(out)
+        if not ok:
+            if gguf_path.exists():
+                gguf_path.unlink()
+            chakra.audit_log("FORGE_COHERENCE_ROLLBACK", {"file": gguf_path.name, "reason": reason})
+        return {"checked": True, "coherent": ok, "reason": reason, "sample": out[:160]}
+    except Exception as e:
+        return {"checked": True, "coherent": False, "reason": f"exec_error:{str(e)[:80]}"}
+
 def forge_gguf(anchor_path: Path, donor_specs: list[tuple[Path, float]], out_path: Path,
                mode: str = "ties", density: float = 0.65, chunk_elems: int = CHUNK_ELEMS, verbose: bool = True) -> dict:
     t0 = time.perf_counter()
@@ -345,23 +401,40 @@ def selftest() -> dict:
         parsed = parse_gguf(out_f)
         forge_ok = res.get("ok") and res.get("tied_fallbacks") == 1 and len(parsed["order"]) == 3
 
-    passed = (cos > 0.9998 and snr > 38.0 and q4_ok and q6_ok and forge_ok)
+    loop_ok, loop_reason = is_coherent_text("Solve step by: x = 5" + "+" * 40)
+    good_ok, _ = is_coherent_text("2 + 2 equals 4. Since 3x + 7 = 22, we have 3x = 15, so x = 5.")
+    gate_ok = (not loop_ok) and ("char_loop" in loop_reason) and good_ok
+    passed = (cos > 0.9998 and snr > 38.0 and q4_ok and q6_ok and forge_ok and gate_ok)
     return {"selftest_passed": passed, "q8_0_cos": round(cos, 6), "q8_0_snr_db": round(snr, 2),
-            "q4_k_verified": q4_ok, "q6_k_verified": q6_ok, "chunked_gguf_forge_verified": forge_ok}
+            "q4_k_verified": q4_ok, "q6_k_verified": q6_ok, "chunked_gguf_forge_verified": forge_ok,
+            "coherence_gate_verified": gate_ok}
 
 def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else "selftest"
     if cmd == "selftest":
         print(json.dumps(selftest(), indent=2))
     elif cmd == "forge-qwen2":
-        mode = sys.argv[2] if len(sys.argv) > 2 else "ties"
+        mode = sys.argv[2] if len(sys.argv) > 2 and not sys.argv[2].startswith("--") else "ties"
+        force = "--force" in sys.argv
         models_dir = Path("/data/data/com.termux/files/home/storage/shared/Test Ai Models")
+        anchor_p = models_dir / "anchor.gguf"
+        donors_in = [(models_dir / "math.gguf", 0.45), (models_dir / "vibe.gguf", 0.30)]
+        aligned_donors, rejected = [], []
+        for dp, w in donors_in:
+            chk = check_subspace_alignment(anchor_p, dp, threshold=0.85)
+            if chk["aligned"] or force:
+                aligned_donors.append((dp, w))
+            else:
+                rejected.append({"donor": dp.name, **chk})
+        if not aligned_donors:
+            chakra.audit_log("FORGE_SUBSPACE_REJECTED", {"rejected": [r["donor"] for r in rejected]})
+            print(json.dumps({"ok": False, "action": "BLOCKED_BY_SUDARSHAN_ALIGNMENT_GATE",
+                              "recommendation": "Use MoE Fusion (tiny_rabbit.py ask --llm) instead of merging diverged weights (cos < 0.85). Pass --force to override.",
+                              "rejected_donors": rejected}, indent=2))
+            return
         out_path = models_dir / f"tiny_rabbit_qwen2_{mode}_v1.gguf"
-        res = forge_gguf(
-            models_dir / "anchor.gguf",
-            [(models_dir / "math.gguf", 0.45), (models_dir / "vibe.gguf", 0.30)],
-            out_path, mode=mode, density=0.65, verbose=True
-        )
+        res = forge_gguf(anchor_p, aligned_donors, out_path, mode=mode, density=0.65, verbose=True)
+        res["coherence_gate"] = verify_coherence_llama(out_path)
         print(json.dumps(res, indent=2))
     else:
         print("Commands: selftest | forge-qwen2 [ties|slerp]")
