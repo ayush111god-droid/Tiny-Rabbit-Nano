@@ -75,7 +75,7 @@ def selftest() -> dict:
     r1 = fuse("solve: x^2 - 5*x + 6 = 0", allow_llm=False)
     r2 = fuse("diff: x^3 + 2*x", allow_llm=False)
     r3 = fuse("quarantine vitals healer", allow_llm=False)
-    r4 = fuse("latest 2027 quantum stock price unknown", allow_llm=False)
+    r4 = fuse("zxqv998811 nonexistent_offline_gap_probe", allow_llm=False)
     ok = (r1.get("answer")==["2","3"] and r1.get("confidence")==1.0 and r2.get("answer")=="3*x**2 + 2"
           and r3.get("mode")=="KB_GROUNDED" and r4.get("needs_online_shift") is True)
     return {"selftest_passed": ok, "sympy_solve": r1.get("answer"), "sympy_diff": r2.get("answer"),

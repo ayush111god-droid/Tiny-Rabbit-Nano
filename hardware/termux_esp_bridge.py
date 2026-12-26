@@ -71,11 +71,13 @@ def list_serial_ports() -> dict:
     ports = sorted(set(glob.glob("/dev/ttyUSB*") + glob.glob("/dev/ttyACM*")))
     pyserial_ok = False
     try:
-        import serial.tools.list_ports as lp
+        import serial  # noqa: F401
         pyserial_ok = True
-        for p in lp.comports():
-            if p.device not in ports:
-                ports.append(p.device)
+        if sys.platform != "android":
+            import serial.tools.list_ports as lp
+            for p in lp.comports():
+                if p.device not in ports:
+                    ports.append(p.device)
     except Exception:
         pass
     esptool_bin = shutil.which("esptool.py") or shutil.which("esptool")
