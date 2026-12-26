@@ -1,3 +1,4 @@
+#include "../sudarshan_crc.h"
 // Tiny Rabbit : Nano v3.1 — Board C (DevKit V1 #2: VC-02 Offline Voice + IO)
 // UART2 (GPIO16 RX / 17 TX, 115200, 1k series resistors) <-> VC-02 (B7/B6)
 // UART1 (GPIO25 RX / 26 TX, 921600, 1k series resistors) <-> Board B Bridge

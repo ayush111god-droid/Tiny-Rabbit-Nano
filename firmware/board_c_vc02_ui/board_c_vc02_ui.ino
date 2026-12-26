@@ -1,3 +1,5 @@
+#include "config.h"
+#include "../sudarshan_crc.h"
 #include <Arduino.h>
 #include <WiFi.h>
 #include <WebServer.h>
@@ -15,9 +17,10 @@ void handle_ping() { Serial1.print("PING\n"); server.sendHeader("Location", "/")
 void setup() {
   pinMode(kStopPin, INPUT_PULLUP);
   Serial.begin(115200);
+  Serial.setTimeout(TRN_SERIAL_TIMEOUT_MS);
   Serial1.begin(921600, SERIAL_8N1, 26, 25);
   Serial2.begin(115200, SERIAL_8N1, 16, 17);
-  WiFi.softAP("TinyRabbit-Nano", "akm31000");
+  WiFi.softAP(TRN_AP_SSID, TRN_AP_PASS);
   server.on("/", handle_root); server.on("/ping", handle_ping); server.begin();
   Serial.println("C:READY:AP=192.168.4.1");
 }

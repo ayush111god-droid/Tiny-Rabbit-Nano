@@ -1,3 +1,4 @@
+#include "../sudarshan_crc.h"
 // Tiny Rabbit : Nano v3.1 — Board B (DevKit V1 #1: Wi-Fi OFF Cluster Bridge)
 // UART1 (GPIO16 RX / 17 TX, 921600, 1k series resistors) <-> Board A (ESP32-CAM)
 // UART2 (GPIO25 RX / 26 TX, 921600, 1k series resistors) <-> Board C (VC-02 / IO)

@@ -1,3 +1,4 @@
+#include "../sudarshan_crc.h"
 #include <Arduino.h>
 #include "SD_MMC.h"
 #include "esp_camera.h"
@@ -20,6 +21,7 @@ static void send_frame(const char* msg) {
 void setup() {
   pinMode(PWDN_GPIO_NUM, OUTPUT); digitalWrite(PWDN_GPIO_NUM, HIGH);
   Serial.begin(kUartBaud);
+  Serial.setTimeout(TRN_SERIAL_TIMEOUT_MS);
   sd_ok = SD_MMC.begin("/sdcard", true);
   send_frame(sd_ok ? "A:READY:SD1BIT" : "A:WARN:NO_SD");
 }

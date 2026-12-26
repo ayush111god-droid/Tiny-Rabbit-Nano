@@ -1,3 +1,4 @@
+#include "../sudarshan_crc.h"
 // ============================================================================
 // Tiny Rabbit : Nano v3.1 — Milestone 3 Firmware (ESP32-CAM + 64GB FAT32 SD)
 // Owner Lock : Ayush Kumar Mandal (AKM)
@@ -115,6 +116,7 @@ static void handle_settings() {
 
 void setup() {
     Serial.begin(115200);
+  Serial.setTimeout(TRN_SERIAL_TIMEOUT_MS);
     delay(200);
 
     // Keep OV2640 camera powered down by default (prevents thermal throttling & brownout)
