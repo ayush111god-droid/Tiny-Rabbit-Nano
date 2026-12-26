@@ -1,0 +1,60 @@
+{
+  "version": 3,
+  "updated_at": "2026-12-26T12:58:56Z",
+  "nodes": {
+    "dvarapala_guard": {
+      "kind": "guard",
+      "module": "chakra",
+      "fn": "scan_dlp",
+      "enabled": true,
+      "critical": true,
+      "tiers": [
+        "ESP32",
+        "MOBILE_ARM64",
+        "DESKTOP_PRO"
+      ],
+      "runs": 3,
+      "fails": 0,
+      "avg_ms": 0.33
+    },
+    "chameleon_vitals": {
+      "kind": "vitals",
+      "module": "healer",
+      "fn": "sense_vitals",
+      "enabled": true,
+      "critical": true,
+      "tiers": [
+        "ESP32",
+        "MOBILE_ARM64",
+        "DESKTOP_PRO"
+      ],
+      "runs": 3,
+      "fails": 0,
+      "avg_ms": 0.0
+    },
+    "hybrid_core": {
+      "kind": "reasoner",
+      "module": "hybrid_shift",
+      "fn": "hybrid_ask",
+      "enabled": true,
+      "critical": true,
+      "tiers": [
+        "MOBILE_ARM64",
+        "DESKTOP_PRO"
+      ],
+      "runs": 3,
+      "fails": 0,
+      "avg_ms": 526.86
+    }
+  },
+  "edges": [
+    [
+      "dvarapala_guard",
+      "chameleon_vitals"
+    ],
+    [
+      "chameleon_vitals",
+      "hybrid_core"
+    ]
+  ]
+}
