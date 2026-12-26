@@ -11,3 +11,4 @@ sim_sd/
 *.safetensors
 *.bin
 vault/mag/
+vault/sudarshan/
