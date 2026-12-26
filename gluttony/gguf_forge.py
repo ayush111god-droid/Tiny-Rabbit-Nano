@@ -170,28 +170,39 @@ def blend_slerp(a: np.ndarray, b: np.ndarray, t: float) -> np.ndarray:
 def merge_tensors(base: np.ndarray, others: list[tuple[np.ndarray, float]], mode: str = "ties", density: float = 0.65) -> np.ndarray:
     if not others:
         return base
+    nb = float(np.linalg.norm(base)) + 1e-12
     if mode == "slerp":
         cur = base
         for arr, w in others:
-            cur = blend_slerp(cur, arr, w)
+            cos_sim = float(np.dot(base, arr) / (nb * (float(np.linalg.norm(arr)) + 1e-12)))
+            eff_w = w * max(0.0, cos_sim)
+            if eff_w > 1e-4:
+                cur = blend_slerp(cur, arr, eff_w)
         return cur
     deltas, weights = [], []
     for arr, w in others:
+        cos_sim = float(np.dot(base, arr) / (nb * (float(np.linalg.norm(arr)) + 1e-12)))
+        eff_w = w * max(0.0, cos_sim)
+        if eff_w < 0.02:
+            continue
         d = arr - base
         if density < 1.0 and d.size > 16:
             k = max(1, int(d.size * (1.0 - density)))
             thresh = float(np.partition(np.abs(d), k)[k])
             d = np.where(np.abs(d) >= thresh, d, 0.0)
         deltas.append(d)
-        weights.append(w)
+        weights.append(eff_w)
+    if not deltas:
+        return base
     elected = np.sign(sum(w * np.sign(d) for d, w in zip(deltas, weights)))
+    scale = min(0.35, sum(weights))
     num = np.zeros_like(base)
     den = np.zeros_like(base)
     for d, w in zip(deltas, weights):
         mask = (np.sign(d) == elected) & (d != 0.0)
         num += np.where(mask, w * d, 0.0)
         den += np.where(mask, w, 0.0)
-    return base + np.where(den > 0.0, num / np.maximum(den, 1e-8), 0.0)
+    return base + scale * np.where(den > 0.0, num / np.maximum(den, 1e-8), 0.0)
 
 def forge_gguf(anchor_path: Path, donor_specs: list[tuple[Path, float]], out_path: Path,
                mode: str = "ties", density: float = 0.65, chunk_elems: int = CHUNK_ELEMS, verbose: bool = True) -> dict:
