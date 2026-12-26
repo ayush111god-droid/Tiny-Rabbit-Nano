@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """SUDARSHAN CHAKRA — Phase 3: Dvarapala Zero-Trust Execution, Sandbox & Network Shield"""
-import ast, json, resource, shutil, subprocess, sys, urllib.request
+import ast, json, os, resource, shutil, subprocess, sys, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -29,11 +29,11 @@ def safe_run_bin(name: str, args: list, timeout: int = 30) -> dict:
             return {"ok": False, "blocked": True, "reason": f"dangerous_arg:{sa[:40]}"}
     p = shutil.which(name)
     if not p: return {"ok": False, "reason": f"not_found:{name}"}
-    def _lim():
+    def _bin_lim():
         try: resource.setrlimit(resource.RLIMIT_CPU, (15, 15))
         except Exception: pass
     try:
-        r = subprocess.run([p, *[str(a) for a in args]], shell=False, capture_output=True, text=True, timeout=timeout, preexec_fn=_lim)
+        r = subprocess.run([p, *[str(a) for a in args]], shell=False, capture_output=True, text=True, timeout=timeout, preexec_fn=_bin_lim)
         return {"ok": r.returncode==0, "rc": r.returncode, "bin": p, "stdout": r.stdout[:8192], "stderr": r.stderr[:2048]}
     except subprocess.TimeoutExpired:
         return {"ok": False, "reason": "timeout"}
@@ -63,13 +63,12 @@ def safe_exec_python(code: str, test_expr: str = "") -> dict:
         tchk = ast_audit(test_expr)
         if not tchk["safe"]: return {"ok": False, "blocked": True, **tchk}
     runner = code + "\n" + (f"assert bool({test_expr}), 'TEST_FAILED'\nprint('SANDBOX_PASS')\n" if test_expr else "print('SANDBOX_PASS')\n")
-    def _lim():
+    def _py_lim():
         try: resource.setrlimit(resource.RLIMIT_CPU, (3, 3))
         except Exception: pass
-        try: resource.setrlimit(resource.RLIMIT_AS, (256*1024*1024, 256*1024*1024))
-        except Exception: pass
+    safe_env = {k: os.environ[k] for k in ("LD_LIBRARY_PATH","PREFIX","ANDROID_ROOT","ANDROID_DATA") if k in os.environ}
     try:
-        r = subprocess.run([sys.executable, "-I", "-c", runner], env={}, capture_output=True, text=True, timeout=5, preexec_fn=_lim)
+        r = subprocess.run([sys.executable, "-I", "-c", runner], env=safe_env, capture_output=True, text=True, timeout=5, preexec_fn=_py_lim)
         return {"ok": r.returncode==0 and "SANDBOX_PASS" in r.stdout, "stdout": r.stdout.strip()[:1000], "stderr": r.stderr.strip()[:500]}
     except subprocess.TimeoutExpired:
         return {"ok": False, "reason": "sandbox_timeout"}
